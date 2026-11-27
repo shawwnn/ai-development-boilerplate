@@ -130,7 +130,7 @@ Statuses: Not started, Planned, In progress, Blocked, Implemented, Pending verif
 
 ## 20. Implementation standards
 
-Make focused, incremental changes; follow existing conventions and approved architecture. Each code-changing update must target approximately 150–200 estimated changed lines so it remains easy to inspect and review. If a task cannot reasonably fit that size, split it into independently verifiable updates and explain the exception when necessary. Label each update with its scope, estimate and review status, and structure it as a commit-sized unit with a clear commit message suggestion. Validate external input, handle failures, preserve required compatibility, reuse shared functionality and avoid unrelated changes or unnecessary dependencies. Use meaningful names and comments explaining non-obvious decisions. Do not hide defects with artificial workarounds. Review migrations and destructive changes before execution.
+Make focused, incremental changes; follow existing conventions and approved architecture. Each code-changing update must target approximately 150–200 estimated changed lines so it remains easy to inspect and review. If a proposed change is likely to exceed 200 lines, notify the owner before implementation, explain why it is large, and break it into smaller independently verifiable steps. Each step must be separately reviewable and saveable as its own commit-sized unit; do not bundle an oversized change into one commit merely to satisfy the task. If a step cannot reasonably fit the target, document the exception and obtain approval. Label each update with its scope, estimate, decomposition, review status and clear commit message suggestion. Validate external input, handle failures, preserve required compatibility, reuse shared functionality and avoid unrelated changes or unnecessary dependencies. Use meaningful names and comments explaining non-obvious decisions. Do not hide defects with artificial workarounds. Review migrations and destructive changes before execution.
 
 ## 21. Testing and human-assisted verification
 
@@ -144,7 +144,7 @@ Integrate security from discovery onward. Evaluate threat models, input validati
 
 ## 23. Git, change management and CI/CD
 
-Inspect working tree and preserve unrelated changes. Use focused diffs, approved branching strategy, meaningful commit messages and rollback procedures. Treat each 150–200-line code update as a clearly flagged, reviewable commit-sized unit; include its scope, estimated changed-line count, dependencies and verification status. Document breaking changes. Request explicit approval before every commit, push and deployment; the commit-sized flag is a review boundary and does not itself authorize creating a Git commit. Never force-push or perform destructive Git actions without authorization. Automate applicable formatting, lint, type checks, tests, builds and dependency/security scans in CI. Automated delivery must respect deployment approval policy.
+Inspect working tree and preserve unrelated changes. Use focused diffs, approved branching strategy, meaningful commit messages and rollback procedures. Treat each 150–200-line code update as a clearly flagged, reviewable commit-sized unit; include its scope, estimated changed-line count, dependencies and verification status. When work is too large, notify the owner, present the smaller sequence of steps, and keep each step in a separate reviewable commit. Document breaking changes. Request explicit approval before every commit, push and deployment; the commit-sized flag is a review boundary and does not itself authorize creating a Git commit. Never force-push or perform destructive Git actions without authorization. Automate applicable formatting, lint, type checks, tests, builds and dependency/security scans in CI. Automated delivery must respect deployment approval policy.
 
 ## 24. Deployment readiness
 
@@ -212,6 +212,8 @@ Keep reusable methodology separate from project-specific facts. Maintain documen
 
 Use case studies as durable, technology-agnostic records that can later support portfolios, interviews, retrospectives and future project decisions. Record the problem, solution and outcomes in a table, then add enough narrative to answer what changed, what the individual contributed and what was learned. Do not turn every case study into a perfect success story: preserve meaningful obstacles, trade-offs, uncertainty, partial results and remaining limitations.
 
+Whenever a meaningful change or commit results from the owner's argument, debate, correction, challenge to Codex, or resolution of a disagreement about scope, architecture, quality, risk or trade-offs, flag it as a **case-study candidate**. The flag is a prompt to preserve the context and review it later; it does not automatically make the change a finished case study. Record the decision, competing views, evidence, owner's reasoning, Codex's contribution, outcome and unresolved limitations when relevant.
+
 | Date | Context / problem | Solution or approach | Outcomes / evidence | Status |
 |---|---|---|---|---|
 | | | | | |
@@ -242,6 +244,10 @@ Use case studies as durable, technology-agnostic records that can later support 
 - What was imperfect or unfinished, and what would I do differently?
 - How did I balance individual ownership with the contributions of the team and other entities?
 - What principle or decision from this experience could I reuse elsewhere?
+
+**Case-study candidate flag:** [Yes / No]
+
+**Why it was flagged:** [Argument, debate, correction, trade-off, risk decision or other reusable learning]
 
 Status: Resolved, Pending, Partially resolved, Temporary workaround, Deferred or Alternative approach adopted.
 

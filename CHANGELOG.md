@@ -34,6 +34,7 @@ Copy this section for every update:
 - Files changed:
   - `PROJECT-RECIPE.md` — Expanded the case-study record and added a narrative/interview prompt template.
   - `README.md` — Added case studies to the principles and defaults.
+  - `CHANGELOG.md` — Recorded this update.
 - Dependencies: None
 - Verification:
   - Text inspection with `sed` — passed
@@ -42,6 +43,44 @@ Copy this section for every update:
 - Suggested commit message: `docs: add reusable case study framework`
 - Risks / limitations: Case-study evidence remains dependent on the accuracy and completeness of future project records.
 - Next action: Add individual case studies as projects or milestones produce reusable evidence.
+
+### 2026-11-27 — Update 003: Require decomposition of oversized changes
+
+- Status: Verified
+- Scope: Required notification and decomposition when a proposed change exceeds the 150–200-line review target.
+- Requirement / issue: User-requested smaller independently verifiable steps and separate commits for oversized work.
+- Estimated changed lines: Approximately 10 documentation lines across three files.
+- Files changed:
+  - `PROJECT-RECIPE.md` — Added owner notification, decomposition and separate-commit requirements.
+  - `README.md` — Updated the change-size policy.
+  - `CHANGELOG.md` — Recorded this update.
+- Dependencies: Update 001 change-size policy.
+- Verification:
+  - Text inspection with `sed` — passed
+- Review status: Reviewed
+- Commit flag: `commit-sized`
+- Suggested commit message: `docs: decompose oversized changes`
+- Risks / limitations: Line estimates are approximate; unusually coupled work may require an explicitly documented exception.
+- Next action: Notify the owner and propose a step sequence before implementing oversized work.
+
+### 2026-11-27 — Update 004: Flag debate-driven changes as case-study candidates
+
+- Status: Verified
+- Scope: Added a rule to flag meaningful changes shaped by arguments, debates, corrections or trade-off discussions with Codex as possible case studies.
+- Requirement / issue: User-requested capture of reusable learning from recurring discussions and decisions with Codex.
+- Estimated changed lines: Approximately 8 documentation lines across three files.
+- Files changed:
+  - `PROJECT-RECIPE.md` — Added the case-study-candidate rule and fields.
+  - `README.md` — Added the rule to the case-study policy.
+  - `CHANGELOG.md` — Recorded this update.
+- Dependencies: Existing case-study framework.
+- Verification:
+  - Text inspection with `sed` — passed
+- Review status: Reviewed
+- Commit flag: `commit-sized`
+- Suggested commit message: `docs: flag debate-driven case studies`
+- Risks / limitations: A flag is a review prompt, not proof that a complete case study or measurable outcome exists.
+- Next action: Add the flag whenever a meaningful Codex debate or correction shapes a change.
 
 ### 2026-11-27 — Update 001: Enforce review-sized changes
 
