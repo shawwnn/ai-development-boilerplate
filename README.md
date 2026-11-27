@@ -1,0 +1,115 @@
+# AI-Assisted Software Engineering Boilerplate
+
+A reusable, technology-agnostic engineering playbook for starting and maintaining software projects with AI coding agents such as Codex and Claude Code.
+
+## Background and purpose
+
+This repository originated from a desire to stop repeating the same engineering instructions every time a new project or AI conversation begins. The original development recipe was expanded to incorporate system-level thinking, software architecture, architectural and design patterns, engineering-oriented prompt design, context engineering, and phase-gated quality governance.
+
+The goal is not to prescribe one technology stack or implement every possible best practice. It is to evaluate relevant practices, choose the simplest justified solution, and preserve engineering decisions and verification evidence throughout the project lifecycle.
+
+The playbook is a synthesis of established software engineering practices and personal development policies, not a formally certified industry standard.
+
+## Repository contents
+
+| File | Purpose |
+|---|---|
+| README.md | Background, usage guide and starter prompts |
+| PROJECT-RECIPE.md | Complete v3.0 engineering methodology and governance |
+
+## Engineering principles
+
+- System-level thinking: map boundaries, workflows, inputs, outputs, dependencies and failures.
+- Software architecture: choose suitable architecture, component responsibilities, data models and API contracts before implementation.
+- Design patterns: evaluate appropriate patterns and document significant decisions without overengineering.
+- Spec-Driven Development: specify, clarify, plan, decompose, analyze, implement, verify and document.
+- SOLID, KISS, DRY, YAGNI, separation of concerns, high cohesion and low coupling where appropriate.
+- Single Source of Truth: avoid independently maintained copies of authoritative state and business rules.
+- Reusability: prefer modular, composable components, shared logic and standalone reusable button primitives.
+- Realistic scalability, maintainability, security, privacy and accessibility throughout development.
+- Context engineering: preserve project knowledge in repository documentation rather than relying on chat history.
+- Prompt design: translate approved requirements and architecture into precise implementation instructions.
+- Evidence-based verification: automated tests, mandatory phase-gated code review and human-assisted verification where needed.
+- Continuous documentation, deployment readiness, monitoring, recovery and maintenance.
+- Durable case studies: preserve context, personal contribution, team contributions, obstacles, imperfect success, outcomes and transferable lessons for future portfolios and interviews.
+
+## Personal development defaults
+
+| Consideration | Policy |
+|---|---|
+| New web applications | Evaluate and ask the owner to confirm React + Vite or Next.js; explain alternatives if neither fits |
+| UI library | shadcn/ui by default when compatible, unless otherwise specified |
+| Buttons | Standalone reusable base Button; compose feature-specific behavior as needed |
+| Shared logic | Single Source of Truth and appropriate reuse; avoid premature abstraction |
+| Phase gates | Review every code-changing phase; review specifications and decisions for planning-only phases |
+| Change size | Target approximately 150–200 estimated changed lines per code update; flag each update as a reviewable commit-sized unit |
+| Verification | Resolve blocking findings and complete required human verification before approval |
+| Git | Explicit approval before each commit and push; a commit-sized flag does not authorize committing |
+| Deployment | Explicit approval before deployment |
+| Architecture changes | Justification and approval for significant changes |
+| Case studies | Keep technology-agnostic records that separate personal impact from team or organizational outcomes and preserve obstacles and imperfect results |
+
+These are project-owner policies, not universal industry mandates. Apply the recipe proportionately to prototypes, portfolio MVPs, production systems and high-risk applications.
+
+## Development lifecycle
+
+Discovery and feasibility → System-level thinking → Specification and MVP → Technology selection → Architecture and patterns → Repository foundation → Implementation planning → Implementation → Automated verification → Code review and remediation → Human-assisted verification → Documentation and phase approval → Deployment → Maintenance.
+
+Repeat the implementation and verification cycle for each significant phase. AI self-review is not independent human review. Do not claim tests or verification that have not occurred.
+
+## Create the GitHub template repository (one time)
+
+1. Create an empty repository on GitHub named `ai-development-boilerplate` (public or private as preferred).
+2. Upload this README.md and PROJECT-RECIPE.md to the repository root and commit them.
+3. Open the repository's Settings → General and enable **Template repository**.
+4. Keep this repository as the canonical source for your reusable engineering methodology.
+
+## Start a new project (recommended)
+
+1. Open the template repository on GitHub.
+2. Select **Use this template → Create a new repository**.
+3. Enter the new project name and choose its visibility.
+4. Clone the newly created project repository to your Mac:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/YOUR-NEW-PROJECT.git
+cd YOUR-NEW-PROJECT
+```
+
+Replace the uppercase placeholders with your actual GitHub username and repository name. Open that folder in Codex or your preferred coding agent and submit the initialization prompt below.
+
+The new project has its own Git history and remote. Do not clone the boilerplate and accidentally push project code back to the template repository.
+
+## Master initialization prompt
+
+```text
+Read README.md and PROJECT-RECIPE.md in the repository root and use the recipe as the governing engineering playbook.
+
+Project idea: [Describe the application, target users and desired outcome.]
+
+Inspect the repository, determine the appropriate level of engineering rigor, and ask only for missing project-specific information. Apply system-level thinking, feasibility assessment, requirements engineering, software architecture, design pattern selection, SSOT, reusable components, security and realistic scalability. For a new web application, evaluate and ask me to confirm React + Vite or Next.js; default to shadcn/ui when compatible unless otherwise specified.
+
+Generate a concise AGENTS.md referencing PROJECT-RECIPE.md and the applicable project-specific specifications, architecture decisions, implementation phases, acceptance criteria and verification plans. Keep the recipe as the authoritative methodology rather than duplicating its rules.
+
+Challenge unsupported assumptions, explain significant trade-offs and recommend the simplest maintainable solution. Do not begin feature implementation before the required approvals. Follow mandatory phase-gated code review, automated testing, human-assisted verification, continuous documentation and Git/deployment approval policies. Do not require me to repeat established engineering standards.
+```
+
+## Continue a project in a new AI conversation
+
+```text
+Read AGENTS.md, PROJECT-RECIPE.md and the relevant project documentation. Inspect the current repository and working tree. Identify the current phase, approved scope, completed tasks, verification evidence, blockers and next action. Continue only within the approved scope and follow the phase-gate and Git approval policies.
+```
+
+## Use the recipe in an existing project
+
+Download or copy PROJECT-RECIPE.md from the template repository into the existing project's root. Preserve its existing README.md and AGENTS.md; update the latter to reference the recipe after reviewing conflicting instructions. Ask the coding agent to assess the existing architecture and propose an adoption plan rather than automatically restructuring the codebase.
+
+## Maintain and update the boilerplate
+
+Use `git pull` in your local clone of the **template repository** to retrieve later changes to the canonical recipe. GitHub repositories created from a template do not automatically receive future template updates. For existing projects, review changes to the canonical recipe and deliberately copy or merge the relevant updates; do not overwrite project-specific documentation or approved decisions silently.
+
+Keep project-specific requirements, credentials, proprietary code and implementation records out of the master template. Maintain the version number in PROJECT-RECIPE.md as the methodology evolves.
+
+## Core principle
+
+Think systematically. Specify clearly. Design intentionally. Reuse responsibly. Implement incrementally. Review every phase. Verify objectively. Document continuously. Maintain responsibly.
