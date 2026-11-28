@@ -140,7 +140,9 @@ For manual tests, provide preconditions, test data, steps, expected/actual resul
 
 ## 22. Security, privacy and supply chain
 
-Integrate security from discovery onward. Evaluate threat models, input validation, authentication, server-side authorization, least privilege, database access policies, secrets, encryption, secure file handling, rate limits, abuse prevention, data minimization, retention/deletion and safe logging. Review dependencies for necessity, compatibility, maintenance, licensing and vulnerabilities; use reproducible versions where appropriate. Avoid unrelated upgrades. Review applicable legal/compliance obligations without claiming compliance without evidence.
+Integrate security from discovery onward. Apply the repository's `SECURITY.md` checklist to every project and significant change. Evaluate threat models, input validation, authentication, server-side authorization, least privilege, database access policies, secrets, encryption, secure file handling, rate limits, abuse prevention, data minimization, retention/deletion and safe logging. Review dependencies for necessity, compatibility, maintenance, licensing and vulnerabilities; use reproducible versions where appropriate. Avoid unrelated upgrades. Review applicable legal/compliance obligations without claiming compliance without evidence.
+
+Security is a continuous risk-reduction and verification process, not a promise of 100% protection. Before implementation, deployment and release, record which controls were checked, which were not applicable, what evidence exists, and what residual risks require owner acceptance. If a secret, key, token, webhook signing secret or environment variable may have been exposed, stop treating it as trustworthy: notify the owner, revoke or disable it, rotate it, inspect use and access logs, remove it from code and artifacts, scan history and deployments, assess dependent systems, and document the incident and follow-up verification.
 
 ## 23. Git, change management and CI/CD
 

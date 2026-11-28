@@ -32,6 +32,7 @@ The playbook is a synthesis of established software engineering practices and pe
 - Evidence-based verification: automated tests, mandatory phase-gated code review and human-assisted verification where needed.
 - Continuous documentation, deployment readiness, monitoring, recovery and maintenance.
 - Durable case studies: preserve context, personal contribution, team contributions, obstacles, imperfect success, outcomes and transferable lessons for future portfolios and interviews.
+- Security-by-default: run the reusable `SECURITY.md` checklist for every project and significant change; treat exposed credentials as incidents requiring revocation, rotation, investigation and evidence.
 
 ## Personal development defaults
 
@@ -48,6 +49,7 @@ The playbook is a synthesis of established software engineering practices and pe
 | Deployment | Explicit approval before deployment |
 | Architecture changes | Justification and approval for significant changes |
 | Case studies | Keep technology-agnostic records that separate personal impact from team or organizational outcomes, preserve obstacles and imperfect results, and flag meaningful Codex debates or corrections as candidate entries |
+| Security | Use `SECURITY.md` for repeatable secret, dependency, access, CI/CD, deployment and incident-response checks; never claim 100% security |
 
 These are project-owner policies, not universal industry mandates. Apply the recipe proportionately to prototypes, portfolio MVPs, production systems and high-risk applications.
 

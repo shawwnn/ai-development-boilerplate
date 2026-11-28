@@ -25,6 +25,26 @@ Copy this section for every update:
 
 ## Version history
 
+### 2026-11-28 — Update 005: Add repeatable security controls and incident response
+
+- Status: Verified
+- Scope: Added a reusable security checklist and exposed-credential response process based on the recent provider-key incident scenario.
+- Requirement / issue: User-requested prevention and documentation of API-key, environment-variable, webhook-secret and provider-credential incidents.
+- Estimated changed lines: Approximately 75 documentation lines across four files.
+- Files changed:
+  - `SECURITY.md` — Added pre-release controls, credential exposure response, evidence record and references.
+  - `PROJECT-RECIPE.md` — Made `SECURITY.md` mandatory and clarified that security cannot be guaranteed at 100%.
+  - `README.md` — Added security-by-default guidance and policy.
+  - `CHANGELOG.md` — Recorded this update.
+- Dependencies: Existing repository security and verification policies.
+- Verification:
+  - `git diff --check` — passed
+- Review status: Pending verification
+- Commit flag: `commit-sized`
+- Suggested commit message: `docs: add security controls and incident response`
+- Risks / limitations: These controls reduce risk but cannot guarantee prevention of every compromise; project-specific threat modeling and provider capabilities still apply.
+- Next action: Run the checklist for each project and enable provider/repository controls such as secret scanning and push protection.
+
 ### 2026-11-27 — Update 002: Add reusable case-study documentation
 
 - Status: Verified
