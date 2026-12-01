@@ -25,6 +25,25 @@ Copy this section for every update:
 
 ## Version history
 
+### 2026-12-01 — Update 006: Enforce readable code and 200-line phase boundaries
+
+- Status: Verified
+- Scope: Added formatting, syntactic-validity and hard 200 changed-physical-line phase requirements.
+- Requirement / issue: User-requested readable code and clean phase boundaries without minifying or collapsing code to game the limit.
+- Estimated changed lines: Approximately 10 documentation lines across three files.
+- Files changed:
+  - `PROJECT-RECIPE.md` — Added formatting, phase-boundary and syntactic-validity requirements.
+  - `README.md` — Updated the change-size policy.
+  - `CHANGELOG.md` — Recorded this update.
+- Dependencies: Existing 150–200-line review and commit policy.
+- Verification:
+  - `git diff --check` — passed
+- Review status: Reviewed
+- Commit flag: `commit-sized`
+- Suggested commit message: `docs: enforce readable phased changes`
+- Risks / limitations: Physical-line counting must be applied to the actual diff; generated files and unavoidable exceptions require explicit documentation.
+- Next action: Apply the rule to every future implementation phase.
+
 ### 2026-11-28 — Update 005: Add repeatable security controls and incident response
 
 - Status: Verified

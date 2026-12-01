@@ -43,7 +43,7 @@ The playbook is a synthesis of established software engineering practices and pe
 | Buttons | Standalone reusable base Button; compose feature-specific behavior as needed |
 | Shared logic | Single Source of Truth and appropriate reuse; avoid premature abstraction |
 | Phase gates | Review every code-changing phase; review specifications and decisions for planning-only phases |
-| Change size | Target approximately 150–200 estimated changed lines per update; notify the owner and break oversized work into smaller independently verifiable commits |
+| Change size and formatting | Use readable, normally formatted code; never minify or collapse statements to game the limit. Keep each phase at no more than 200 changed physical lines, stop at a clean working boundary, and continue oversized work in the next phase/commit |
 | Verification | Resolve blocking findings and complete required human verification before approval |
 | Git | Explicit approval before each commit and push; a commit-sized flag does not authorize committing |
 | Deployment | Explicit approval before deployment |
