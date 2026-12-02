@@ -33,6 +33,7 @@ The playbook is a synthesis of established software engineering practices and pe
 - Continuous documentation, deployment readiness, monitoring, recovery and maintenance.
 - Durable case studies: preserve context, personal contribution, team contributions, obstacles, imperfect success, outcomes and transferable lessons for future portfolios and interviews.
 - Security-by-default: run the reusable `SECURITY.md` checklist for every project and significant change; treat exposed credentials as incidents requiring revocation, rotation, investigation and evidence.
+- User-story traceability: attach a user story to every documentation update, code change, commit, local change, feature branch and deployment, then trace it through verification, remote push and release evidence.
 
 ## Personal development defaults
 
@@ -44,12 +45,14 @@ The playbook is a synthesis of established software engineering practices and pe
 | Shared logic | Single Source of Truth and appropriate reuse; avoid premature abstraction |
 | Phase gates | Review every code-changing phase; review specifications and decisions for planning-only phases |
 | Change size and formatting | Use readable, normally formatted code; never minify or collapse statements to game the limit. Keep each phase at no more than 200 changed physical lines, stop at a clean working boundary, and continue oversized work in the next phase/commit |
+| Feature phases | Use a dedicated feature branch, document the overall plan and scalability, reuse existing code, keep components contract-based and independently understandable, enforce the configured line-width limit, and present 2–3 business options when owner clarification is needed |
 | Verification | Resolve blocking findings and complete required human verification before approval |
 | Git | Explicit approval before each commit and push; a commit-sized flag does not authorize committing |
 | Deployment | Explicit approval before deployment |
 | Architecture changes | Justification and approval for significant changes |
 | Case studies | Keep technology-agnostic records that separate personal impact from team or organizational outcomes, preserve obstacles and imperfect results, and flag meaningful Codex debates or corrections as candidate entries |
 | Security | Use `SECURITY.md` for repeatable secret, dependency, access, CI/CD, deployment and incident-response checks; never claim 100% security |
+| User stories | Every change and delivery unit must include a user story and trace local implementation through commit, remote push, verification and deployment or an explicit not-applicable status |
 
 These are project-owner policies, not universal industry mandates. Apply the recipe proportionately to prototypes, portfolio MVPs, production systems and high-risk applications.
 

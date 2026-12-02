@@ -25,6 +25,42 @@ Copy this section for every update:
 
 ## Version history
 
+### 2026-12-02 — Update 008: Require user-story traceability through delivery
+
+- Status: Verified
+- User story: As the project owner, I want every change and delivery unit linked to a user story, so that I can trace intent from documentation and implementation through local commit, remote push and deployment.
+- Scope: Added mandatory user-story traceability for documentation, code, local changes, commits, feature branches and deployments.
+- Estimated changed lines: Approximately 15 documentation lines across three files.
+- Files changed:
+  - `PROJECT-RECIPE.md` — Added story requirements, prompt traceability and a user-story record template.
+  - `README.md` — Added user-story governance and delivery policy.
+  - `CHANGELOG.md` — Recorded this update.
+- Verification:
+  - `git diff --check` — passed
+- Commit flag: `commit-sized`
+- Suggested commit message: `docs: require user story traceability`
+- Risks / limitations: Deployment evidence is marked not applicable for repositories with no deployable system; deployment still requires an approved target and explicit approval.
+- Next action: Include a user story before starting every future change.
+
+### 2026-12-01 — Update 007: Add phased feature and formatting standard
+
+- Status: Verified
+- Scope: Added feature-branch, planning, reuse, component-contract, line-width and business-clarification requirements.
+- Requirement / issue: User-requested standards for scalable phased implementation and readable code.
+- Estimated changed lines: Approximately 16 documentation lines across three files.
+- Files changed:
+  - `PROJECT-RECIPE.md` — Added the detailed phased feature implementation standard.
+  - `README.md` — Added the standard to the policy table.
+  - `CHANGELOG.md` — Recorded this update.
+- Dependencies: Existing 200-line phase and readable-code policies.
+- Verification:
+  - `git diff --check` — passed
+- Review status: Reviewed
+- Commit flag: `commit-sized`
+- Suggested commit message: `docs: add phased feature implementation standard`
+- Risks / limitations: The exact maximum line width must be selected by each project’s formatter and documented; this boilerplate does not force one language-specific value.
+- Next action: Select and configure the formatter line width when initializing each project.
+
 ### 2026-12-01 — Update 006: Enforce readable code and 200-line phase boundaries
 
 - Status: Verified

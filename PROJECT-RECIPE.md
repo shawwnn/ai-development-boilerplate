@@ -32,7 +32,7 @@ Map system boundaries, actors, external systems, inputs, validation, processing,
 
 ## 6. Requirements and MVP
 
-Define user stories, functional requirements, business rules, workflows, acceptance criteria, edge cases, assumptions and explicit exclusions. Assign requirement IDs where useful and trace requirements to tasks and tests. Prioritize P0 essential, P1 important, P2 future and out-of-scope features. Prefer a small usable MVP (approximately three core features when appropriate, not a fixed limit). Evaluate authentication, RBAC, navigation, search/filtering, reporting, notifications, settings, file handling and administration only when justified. Label unfinished functionality and simulated data clearly.
+Define user stories, functional requirements, business rules, workflows, acceptance criteria, edge cases, assumptions and explicit exclusions. Every documentation update, code change, local change, commit, feature branch and deployment must have a linked user story or change story, even when the work is infrastructure, security, maintenance or documentation. Assign story and requirement IDs where useful and trace them to tasks, files, commits, tests, remote pushes and deployment records. Prioritize P0 essential, P1 important, P2 future and out-of-scope features. Prefer a small usable MVP (approximately three core features when appropriate, not a fixed limit). Evaluate authentication, RBAC, navigation, search/filtering, reporting, notifications, settings, file handling and administration only when justified. Label unfinished functionality and simulated data clearly.
 
 ## 7. Non-functional requirements
 
@@ -87,7 +87,7 @@ Persist approved objectives, requirements, architecture, conventions, ADRs, plan
 
 ## 17. Engineering-oriented prompt design
 
-Every significant implementation instruction must identify objective, requirement IDs/context, approved architecture and patterns, relevant modules, component responsibilities, inputs/outputs, functional and technical requirements, constraints, exclusions, error handling, acceptance criteria and verification. Do not prescribe files or APIs that have not been inspected. Preserve architecture and shared components. Avoid broad uncontrolled prompts.
+Every significant implementation instruction must identify the user story, objective, requirement IDs/context, approved architecture and patterns, relevant modules, component responsibilities, inputs/outputs, functional and technical requirements, constraints, exclusions, error handling, acceptance criteria and verification. Do not prescribe files or APIs that have not been inspected. Preserve architecture and shared components. Avoid broad uncontrolled prompts.
 
 Reusable feature prompt:
 
@@ -130,7 +130,7 @@ Statuses: Not started, Planned, In progress, Blocked, Implemented, Pending verif
 
 ## 20. Implementation standards
 
-Make focused, incremental changes; follow existing conventions and approved architecture. Write readable, properly indented and normally formatted code regardless of language. Never minify code, collapse multiple statements into one line, or remove whitespace and line breaks to game the change-size limit. Each code-changing phase must contain no more than 200 changed physical lines and should target approximately 150–200 estimated changed lines so it remains easy to inspect and review. If a proposed change is likely to exceed 200 lines, notify the owner before implementation, explain why it is large, stop at a clean working boundary, and continue in the next independently verifiable phase. Each phase must remain syntactically valid, consistently formatted and easy to review; split complex one-liners into clear statements or small functions. Each phase must be separately reviewable and saveable as its own commit-sized unit; do not bundle an oversized change into one commit merely to satisfy the task. If a step cannot reasonably fit the target, document the exception and obtain approval. Label each update with its scope, estimate, decomposition, review status and clear commit message suggestion. Validate external input, handle failures, preserve required compatibility, reuse shared functionality and avoid unrelated changes or unnecessary dependencies. Use meaningful names and comments explaining non-obvious decisions. Do not hide defects with artificial workarounds. Review migrations and destructive changes before execution.
+Make focused, incremental changes; follow existing conventions and approved architecture. For feature work, create a dedicated Git feature branch and maintain documentation that explains the overall plan, scalability considerations, affected contracts, reusable existing code and phase sequence. Reuse existing components and call necessary shared features instead of duplicating them. Keep components cohesive and independently understandable: each component should satisfy its defined contract without needing to know the internal implementation of unrelated components. Write readable, properly indented and normally formatted code regardless of language. Never minify code, collapse multiple statements into one line, or remove whitespace and line breaks to game the change-size limit. Keep source-code lines within the project's configured maximum line width so code remains readable on a desktop without horizontal scrolling; document justified exceptions. Each code-changing phase must contain no more than 200 changed physical lines and should target approximately 150–200 estimated changed lines so it remains easy to inspect and review. If a proposed change is likely to exceed 200 lines, notify the owner before implementation, explain why it is large, stop at a clean working boundary, and continue in the next independently verifiable phase. Each phase must remain syntactically valid, consistently formatted and easy to review; split complex one-liners into clear statements or small functions. Each phase must be separately reviewable and saveable as its own commit-sized unit; do not bundle an oversized change into one commit merely to satisfy the task. If a business decision is needed during implementation, pause at a safe boundary and present two or three actionable options with trade-offs for owner clarification. If a step cannot reasonably fit the target, document the exception and obtain approval. Label each update with its scope, estimate, decomposition, review status and clear commit message suggestion. Validate external input, handle failures, preserve required compatibility, reuse shared functionality and avoid unrelated changes or unnecessary dependencies. Use meaningful names and comments explaining non-obvious decisions. Do not hide defects with artificial workarounds. Review migrations and destructive changes before execution.
 
 ## 21. Testing and human-assisted verification
 
@@ -189,6 +189,19 @@ docs/
 Keep reusable methodology separate from project-specific facts. Maintain documents alongside actual implementation; avoid unnecessary documentation overhead.
 
 ## 28. Reusable records
+
+### User story traceability record
+
+- Story ID / title:
+- As a [user / owner / operator / maintainer], I want [capability or change], so that [outcome or value].
+- Scope: [Documentation, code, security, maintenance, branch, commit, deployment or other]
+- Acceptance criteria:
+- Files and components affected:
+- Local change / commit:
+- Remote branch / commit / pull request:
+- Deployment target and release evidence: [Not applicable if no deployable system]
+- Verification evidence:
+- Status: Not started | In progress | Verified | Remote | Deployed | Deferred
 
 ### Engineering decision matrix
 
