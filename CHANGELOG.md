@@ -25,6 +25,19 @@ Copy this section for every update:
 
 ## Version history
 
+### 2026-12-03 — Update 011: Add scalable local agent governance
+
+- Status: Verified
+- User story: As the project owner, I want each new project to inherit local instructions and traceability records, so that my principles are applied consistently by Codex and other agents.
+- Scope: Added `AGENTS.md`, canonical `docs/CHANGELOG.md`, `docs/USER-STORIES.md` and `docs/VERIFICATION.md`, and linked them from the boilerplate documentation.
+- Estimated changed lines: Approximately 105 documentation lines across six files.
+- Verification: `git diff --check` — passed
+- Deployment: Not applicable; documentation-only repository.
+- Commit flag: `commit-sized`
+- Suggested commit message: `docs: add scalable local agent governance`
+- Risks / limitations: Automated CI enforcement remains a later phase.
+- Next action: Add automated checks that validate story and changelog records before merge.
+
 ### 2026-12-03 — Update 010: Add idempotency and deduplication guidance
 
 - Status: Verified

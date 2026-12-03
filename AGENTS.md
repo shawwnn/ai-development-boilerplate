@@ -1,0 +1,23 @@
+# Repository Instructions
+
+This repository is a reusable AI-assisted software engineering boilerplate. Read this file first, then read `PROJECT-RECIPE.md` and the relevant documents in `docs/` before making changes.
+
+## Mandatory change workflow
+
+1. Create or update a user story in `docs/USER-STORIES.md` before changing files.
+2. Identify the applicable principle, requirement, phase, risks and acceptance criteria.
+3. Inspect the repository and preserve unrelated work.
+4. Keep each implementation phase at no more than 200 changed physical lines. Stop at a clean working boundary when work is larger.
+5. Keep code readable, formatted, syntactically valid and within the project's configured line width.
+6. Update `docs/CHANGELOG.md` for every documentation, code, configuration, security, branch, commit or feature change.
+7. Run the relevant checks and record actual results in `docs/VERIFICATION.md` or the implementation record.
+8. Review the diff and changelog before reporting completion.
+9. Obtain explicit approval before committing, pushing or deploying.
+
+## Extensible principles
+
+Treat `PROJECT-RECIPE.md` as the methodology source of truth. When adding a new principle, give it a stable ID, define its intent, applicability, required evidence, verification method and exceptions. Update the README index and relevant templates without duplicating the full principle unnecessarily.
+
+## Delivery traceability
+
+Every change must link: user story → requirements and principles → files → local commit → remote branch or pull request → verification → deployment, or explicitly record that deployment is not applicable.

@@ -34,6 +34,7 @@ The playbook is a synthesis of established software engineering practices and pe
 - Durable case studies: preserve context, personal contribution, team contributions, obstacles, imperfect success, outcomes and transferable lessons for future portfolios and interviews.
 - Security-by-default: run the reusable `SECURITY.md` checklist for every project and significant change; treat exposed credentials as incidents requiring revocation, rotation, investigation and evidence.
 - User-story traceability: attach a user story to every documentation update, code change, commit, local change, feature branch and deployment, then trace it through verification, remote push and release evidence.
+- Project-local enforcement: new projects should copy `AGENTS.md`, `docs/CHANGELOG.md`, `docs/USER-STORIES.md` and `docs/VERIFICATION.md` so principles are available locally to agents and are not dependent on a remote link.
 - Deferred scope: record good-to-have and out-of-scope work in `DEFERRED-SCOPE.md` with the reason, boundary, value, risks, re-entry trigger and smallest next step.
 - Idempotency and deduplication: explicitly protect retryable and at-least-once operations from duplicate side effects using scoped keys, atomic enforcement, durable state, reconciliation and failure-path tests.
 

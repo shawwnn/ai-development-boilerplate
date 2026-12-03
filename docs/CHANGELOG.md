@@ -1,0 +1,35 @@
+# Project Change Log
+
+This is the canonical change log for projects created from this boilerplate. Every Codex change must add an entry before completion, including documentation-only, code, configuration, security, branch and feature changes.
+
+## Entry template
+
+### [YYYY-MM-DD] [CHANGE-ID] — [Short title]
+
+- User story: As a [role], I want [capability], so that [value].
+- Change type: Documentation | Code | Configuration | Security | Feature | Maintenance
+- Scope and summary:
+- Principle / requirement IDs:
+- Files and components:
+- Estimated changed physical lines: [maximum 200 per phase]
+- Local commit:
+- Remote branch / pull request:
+- Verification and evidence:
+- Deployment: [Deployed / Not applicable / Pending approval]
+- Status: Planned | In progress | Verified | Approved | Deferred
+- Risks, limitations and follow-up:
+
+## Version history
+
+### 2026-12-03 [CHANGE-001] — Establish local agent governance
+
+- User story: As the project owner, I want every new project to inherit enforceable instructions and traceability records, so that my principles remain usable and scalable across agents and repositories.
+- Change type: Documentation
+- Scope and summary: Added repository-local agent instructions, canonical project changelog, user-story records and verification records.
+- Principle / requirement IDs: Governance, user-story traceability, changelog verification
+- Files and components: `AGENTS.md`, `docs/CHANGELOG.md`, `docs/USER-STORIES.md`, `docs/VERIFICATION.md`
+- Estimated changed physical lines: 75
+- Verification and evidence: `git diff --check` passed
+- Deployment: Not applicable; documentation-only repository
+- Status: Verified
+- Risks, limitations and follow-up: Future principle additions must update the index and applicable templates.

@@ -186,6 +186,9 @@ AGENTS.md
 README.md
 PROJECT-RECIPE.md
 DEFERRED-SCOPE.md
+docs/CHANGELOG.md
+docs/USER-STORIES.md
+docs/VERIFICATION.md
 .env.example
 .gitignore
 docs/
