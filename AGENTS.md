@@ -18,6 +18,8 @@ This repository is a reusable AI-assisted software engineering boilerplate. Read
 
 Treat `PROJECT-RECIPE.md` as the methodology source of truth. When adding a new principle, give it a stable ID, define its intent, applicability, required evidence, verification method and exceptions. Update the README index and relevant templates without duplicating the full principle unnecessarily.
 
+When a new principle changes how an agent must plan, implement, verify, document, commit or deliver work, update this `AGENTS.md` in the same phase. Also update the relevant principle document, `docs/CHANGELOG.md`, `docs/USER-STORIES.md` and `docs/VERIFICATION.md`. Before reporting completion, verify the records, commit the complete change locally, and push the approved commit to the configured GitHub remote. If deployment is applicable, record its status and evidence; otherwise mark deployment not applicable.
+
 ## Delivery traceability
 
 Every change must link: user story → requirements and principles → files → local commit → remote branch or pull request → verification → deployment, or explicitly record that deployment is not applicable.

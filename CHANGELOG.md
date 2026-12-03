@@ -25,6 +25,19 @@ Copy this section for every update:
 
 ## Version history
 
+### 2026-12-03 — Update 012: Require AGENTS.md updates for new principles
+
+- Status: Verified
+- User story: As the project owner, I want new principles to update the agent instructions and be pushed with their documentation, so that Codex and other agents continue applying the latest rules in future projects.
+- Scope: Added a mandatory workflow for updating `AGENTS.md`, related records, local commits and the configured GitHub remote when a new principle changes agent behavior.
+- Estimated changed lines: Approximately 8 documentation lines across two files.
+- Verification: `git diff --check` — passed
+- Deployment: Not applicable; documentation-only repository.
+- Commit flag: `commit-sized`
+- Suggested commit message: `docs: sync agent instructions for new principles`
+- Risks / limitations: Remote push requires a configured remote and valid authorization; deployment remains project-dependent.
+- Next action: Apply this workflow whenever a new principle is introduced.
+
 ### 2026-12-03 — Update 011: Add scalable local agent governance
 
 - Status: Verified
