@@ -34,6 +34,7 @@ The playbook is a synthesis of established software engineering practices and pe
 - Durable case studies: preserve context, personal contribution, team contributions, obstacles, imperfect success, outcomes and transferable lessons for future portfolios and interviews.
 - Security-by-default: run the reusable `SECURITY.md` checklist for every project and significant change; treat exposed credentials as incidents requiring revocation, rotation, investigation and evidence.
 - User-story traceability: attach a user story to every documentation update, code change, commit, local change, feature branch and deployment, then trace it through verification, remote push and release evidence.
+- Deferred scope: record good-to-have and out-of-scope work in `DEFERRED-SCOPE.md` with the reason, boundary, value, risks, re-entry trigger and smallest next step.
 
 ## Personal development defaults
 
@@ -53,6 +54,7 @@ The playbook is a synthesis of established software engineering practices and pe
 | Case studies | Keep technology-agnostic records that separate personal impact from team or organizational outcomes, preserve obstacles and imperfect results, and flag meaningful Codex debates or corrections as candidate entries |
 | Security | Use `SECURITY.md` for repeatable secret, dependency, access, CI/CD, deployment and incident-response checks; never claim 100% security |
 | User stories | Every change and delivery unit must include a user story and trace local implementation through commit, remote push, verification and deployment or an explicit not-applicable status |
+| Deferred work | Document intentionally deferred or out-of-scope items so they remain bounded, reviewable and easy to resume without silently expanding the current release |
 
 These are project-owner policies, not universal industry mandates. Apply the recipe proportionately to prototypes, portfolio MVPs, production systems and high-risk applications.
 

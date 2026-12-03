@@ -25,6 +25,25 @@ Copy this section for every update:
 
 ## Version history
 
+### 2026-12-03 — Update 009: Add deferred-scope documentation
+
+- Status: Verified
+- User story: As the project owner, I want deferred and out-of-scope work recorded with clear re-entry conditions, so that valuable improvements can be resumed without expanding the current release unexpectedly.
+- Scope: Added a dedicated record for good-to-have and out-of-scope work, including boundaries, reasons, risks, dependencies and reconsideration triggers.
+- Estimated changed lines: Approximately 50 documentation lines across four files.
+- Files changed:
+  - `DEFERRED-SCOPE.md` — Added the deferred-scope record and release-review rules.
+  - `PROJECT-RECIPE.md` — Added the document to the standard documentation structure.
+  - `README.md` — Added deferred-scope policy and guidance.
+  - `CHANGELOG.md` — Recorded this update.
+- Verification:
+  - `git diff --check` — passed
+- Commit flag: `commit-sized`
+- Deployment: Not applicable; this repository contains documentation and no deployable application.
+- Suggested commit message: `docs: track deferred and out of scope work`
+- Risks / limitations: Deferred items still require fresh review before implementation because requirements, risks and dependencies may change.
+- Next action: Add project-specific deferred items during discovery and each release review.
+
 ### 2026-12-02 — Update 008: Require user-story traceability through delivery
 
 - Status: Verified

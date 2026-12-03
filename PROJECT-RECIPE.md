@@ -168,6 +168,7 @@ Create only applicable documents; combine them for smaller projects. Suggested s
 AGENTS.md
 README.md
 PROJECT-RECIPE.md
+DEFERRED-SCOPE.md
 .env.example
 .gitignore
 docs/
