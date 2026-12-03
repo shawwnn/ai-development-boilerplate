@@ -58,6 +58,23 @@ Evaluate recurring problems and appropriate patterns: Adapter, Repository, Strat
 
 When applicable, define entities, relationships, schema, types, keys, constraints, indexes, validation, ownership, access policies, migrations, retention, deletion, backup and recovery. Identify sensitive data. Define API/service interfaces, request and response formats, authentication, authorization, errors/status codes, pagination, limits, timeouts, retries, idempotency and versioning as needed. Isolate external providers where beneficial; verify actual contracts against documentation and real integration tests. Distinguish mocks from verified integrations.
 
+### Idempotency and deduplication
+
+For every operation that may be retried, replayed, delivered more than once or produce an externally visible side effect, explicitly decide whether idempotency or deduplication is required. A retry-safe operation must not create duplicate orders, payments, messages, records, jobs, notifications or other side effects when the same logical request is received more than once.
+
+- Define the idempotency or deduplication key, who creates it, its scope, its lifetime and the authoritative store.
+- Bind the key to the intended operation, authenticated actor, tenant and relevant request or payload fingerprint; do not allow an unrelated request to reuse a key silently.
+- Enforce uniqueness atomically at the persistence or coordination boundary so concurrent requests cannot both pass a check-then-write gap.
+- Decide the behavior for an in-progress request, a completed duplicate, a failed request, a mismatched payload and an expired key. Replay the original safe result where appropriate.
+- Make external side effects durable and recoverable: record whether the operation was accepted, completed, retried, compensated or permanently failed.
+- Use provider-supported idempotency mechanisms for external services and reconcile uncertain outcomes instead of blindly retrying.
+- Set retention and cleanup rules that match the maximum retry, replay and reconciliation window. Never expire a key while a duplicate could still cause harm.
+- Deduplicate queues and events using stable event IDs, consumer ownership and an acknowledged processing state. Design consumers to tolerate at-least-once delivery.
+- Avoid treating frontend disabling, in-memory flags or a client-only check as sufficient protection.
+- Test sequential duplicates, concurrent duplicates, retries after timeouts, reordered events, process restarts, partial failures, expiration and recovery.
+
+Record the decision, threat or failure mode, key design, atomicity mechanism, response behavior, retention period, cleanup process and verification evidence. Idempotency reduces duplicate effects; it does not replace authorization, validation, transactions, reconciliation, audit logging or business-level compensation.
+
 ## 12. Single source of truth and reusability
 
 - Assign authoritative ownership for business rules, application state, schemas, types, configuration, permissions, routes, API contracts, records, constants and design tokens.

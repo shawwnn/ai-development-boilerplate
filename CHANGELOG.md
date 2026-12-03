@@ -25,6 +25,24 @@ Copy this section for every update:
 
 ## Version history
 
+### 2026-12-03 — Update 010: Add idempotency and deduplication guidance
+
+- Status: Verified
+- User story: As a system owner, I want retryable requests and duplicate events handled safely, so that repeated delivery or uncertain outcomes do not create duplicate side effects.
+- Scope: Added technology-agnostic guidance for idempotency keys, deduplication keys, atomic enforcement, response replay, event delivery, retention, reconciliation and failure-path testing.
+- Estimated changed lines: Approximately 35 documentation lines across three files.
+- Files changed:
+  - `PROJECT-RECIPE.md` — Added the idempotency and deduplication standard to data modeling and API contracts.
+  - `README.md` — Added the concept to engineering principles and policy defaults.
+  - `CHANGELOG.md` — Recorded this update.
+- Verification:
+  - `git diff --check` — passed
+- Commit flag: `commit-sized`
+- Suggested commit message: `docs: add idempotency and deduplication guidance`
+- Deployment: Not applicable; this repository contains documentation and no deployable application.
+- Risks / limitations: The correct key scope, retention window and reconciliation strategy depend on each system’s business operation and provider guarantees.
+- Next action: Apply the checklist to every operation with retries, external side effects or at-least-once event delivery.
+
 ### 2026-12-03 — Update 009: Add deferred-scope documentation
 
 - Status: Verified

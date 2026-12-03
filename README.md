@@ -35,6 +35,7 @@ The playbook is a synthesis of established software engineering practices and pe
 - Security-by-default: run the reusable `SECURITY.md` checklist for every project and significant change; treat exposed credentials as incidents requiring revocation, rotation, investigation and evidence.
 - User-story traceability: attach a user story to every documentation update, code change, commit, local change, feature branch and deployment, then trace it through verification, remote push and release evidence.
 - Deferred scope: record good-to-have and out-of-scope work in `DEFERRED-SCOPE.md` with the reason, boundary, value, risks, re-entry trigger and smallest next step.
+- Idempotency and deduplication: explicitly protect retryable and at-least-once operations from duplicate side effects using scoped keys, atomic enforcement, durable state, reconciliation and failure-path tests.
 
 ## Personal development defaults
 
@@ -55,6 +56,7 @@ The playbook is a synthesis of established software engineering practices and pe
 | Security | Use `SECURITY.md` for repeatable secret, dependency, access, CI/CD, deployment and incident-response checks; never claim 100% security |
 | User stories | Every change and delivery unit must include a user story and trace local implementation through commit, remote push, verification and deployment or an explicit not-applicable status |
 | Deferred work | Document intentionally deferred or out-of-scope items so they remain bounded, reviewable and easy to resume without silently expanding the current release |
+| Idempotency | Define and verify deduplication for retryable requests, concurrent submissions, duplicate events, timeouts, restarts and partial failures |
 
 These are project-owner policies, not universal industry mandates. Apply the recipe proportionately to prototypes, portfolio MVPs, production systems and high-risk applications.
 
