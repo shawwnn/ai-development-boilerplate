@@ -12,8 +12,8 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - Principle / requirement IDs:
 - Files and components:
 - Estimated changed physical lines: [maximum 200 per phase]
-- Local commit:
-- Remote branch / pull request:
+- Local commit: `3607b94`
+- Remote branch / pull request: `main` → `origin/main` (push pending)
 - Verification and evidence:
 - Deployment: [Deployed / Not applicable / Pending approval]
 - Status: Planned | In progress | Verified | Approved | Deferred
