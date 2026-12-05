@@ -35,6 +35,7 @@ The playbook is a synthesis of established software engineering practices and pe
 - Security-by-default: run the reusable `SECURITY.md` checklist for every project and significant change; treat exposed credentials as incidents requiring revocation, rotation, investigation and evidence.
 - User-story traceability: attach a user story to every documentation update, code change, commit, local change, feature branch and deployment, then trace it through verification, remote push and release evidence.
 - Project-local enforcement: new projects should copy `AGENTS.md`, `docs/CHANGELOG.md`, `docs/USER-STORIES.md` and `docs/VERIFICATION.md` so principles are available locally to agents and are not dependent on a remote link.
+- PWA readiness: assess installability, manifest, service worker, offline/degraded states, updates, accessibility, security and device behavior for applicable web projects.
 - Deferred scope: record good-to-have and out-of-scope work in `DEFERRED-SCOPE.md` with the reason, boundary, value, risks, re-entry trigger and smallest next step.
 - Idempotency and deduplication: explicitly protect retryable and at-least-once operations from duplicate side effects using scoped keys, atomic enforcement, durable state, reconciliation and failure-path tests.
 
@@ -47,7 +48,9 @@ The playbook is a synthesis of established software engineering practices and pe
 | Buttons | Standalone reusable base Button; compose feature-specific behavior as needed |
 | Shared logic | Single Source of Truth and appropriate reuse; avoid premature abstraction |
 | Phase gates | Review every code-changing phase; review specifications and decisions for planning-only phases |
-| Change size and formatting | Use readable, normally formatted code; never minify or collapse statements to game the limit. Keep each phase at no more than 200 changed physical lines, stop at a clean working boundary, and continue oversized work in the next phase/commit |
+| Change size and formatting | Use readable, normally formatted code with a 100-character maximum line width; never minify or collapse statements. Keep each phase at no more than 200 changed physical lines and continue oversized work in the next phase/commit |
+| File and function size | Prefer 150–200 physical lines per file; files over 250 lines require explanation. Prefer functions of approximately 30 lines or fewer and split only when clarity improves |
+| Components and functions | Keep them cohesive, contract-based, implementation-agnostic and reusable across compatible contexts; define inputs, outputs, errors and side effects, and use adapters when contracts differ |
 | Feature phases | Use a dedicated feature branch, document the overall plan and scalability, reuse existing code, keep components contract-based and independently understandable, enforce the configured line-width limit, and present 2–3 business options when owner clarification is needed |
 | Verification | Resolve blocking findings and complete required human verification before approval |
 | Git | Explicit approval before each commit and push; a commit-sized flag does not authorize committing |

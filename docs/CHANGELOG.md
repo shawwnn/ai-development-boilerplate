@@ -21,6 +21,19 @@ This is the canonical change log for projects created from this boilerplate. Eve
 
 ## Version history
 
+### 2026-12-05 [CHANGE-002] — Standardize readable, reusable and PWA-ready implementation
+
+- User story: As the project owner, I want consistent line width, phase, file, function, component and PWA rules, so that projects remain readable, maintainable and adaptable across compatible contexts.
+- Change type: Documentation
+- Scope and summary: Formalized the approved 100-character line width, 200 changed-line phase limit, file/function guidance, contract-based component rules and PWA readiness requirements.
+- Principle / requirement IDs: Readability, phased delivery, cohesion, contracts, reusability, PWA readiness
+- Files and components: `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `docs/USER-STORIES.md`, `docs/VERIFICATION.md`, `docs/CHANGELOG.md`
+- Estimated changed physical lines: 125
+- Verification and evidence: `git diff --check` passed; documentation reviewed for consistency.
+- Deployment: Not applicable; documentation-only repository
+- Status: Verified
+- Risks, limitations and follow-up: Formatter and CI enforcement remain project-initialization work.
+
 ### 2026-12-03 [CHANGE-001] — Establish local agent governance
 
 - User story: As the project owner, I want every new project to inherit enforceable instructions and traceability records, so that my principles remain usable and scalable across agents and repositories.
