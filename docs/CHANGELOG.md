@@ -21,6 +21,21 @@ This is the canonical change log for projects created from this boilerplate. Eve
 
 ## Version history
 
+### 2026-12-05 [CHANGE-003] — Add governance validation baseline
+
+- User story: US-003 — Enforce reusable governance verification.
+- Change type: Configuration
+- Scope and summary: Add a portable local validator, GitHub Actions entry point and formatter baseline; reconcile security verification and document technology-specific deferrals.
+- Principle / requirement IDs: Governance, traceability, readable implementation, evidence-based verification, deferred scope
+- Files and components: Governance validator, CI workflow, `.editorconfig`, README, changelog, user stories, verification and deferred-scope records
+- Estimated changed physical lines: Within the 200-line phase limit.
+- Local commit: Pending explicit approval
+- Remote branch / pull request: Pending explicit approval
+- Verification and evidence: Recorded in `docs/VERIFICATION.md` CHANGE-003.
+- Deployment: Not applicable; documentation and CI configuration only
+- Status: Verified
+- Risks, limitations and follow-up: Technology-specific formatter and test adapters remain deferred until a generated project selects its stack.
+
 ### 2026-12-05 [CHANGE-002] — Standardize readable, reusable and PWA-ready implementation
 
 - User story: As the project owner, I want consistent line width, phase, file, function, component and PWA rules, so that projects remain readable, maintainable and adaptable across compatible contexts.

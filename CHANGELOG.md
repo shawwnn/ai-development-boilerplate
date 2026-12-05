@@ -157,7 +157,7 @@ Copy this section for every update:
 - Dependencies: Existing repository security and verification policies.
 - Verification:
   - `git diff --check` — passed
-- Review status: Pending verification
+- Review status: Reviewed; evidence recorded in `docs/VERIFICATION.md` CHANGE-003
 - Commit flag: `commit-sized`
 - Suggested commit message: `docs: add security controls and incident response`
 - Risks / limitations: These controls reduce risk but cannot guarantee prevention of every compromise; project-specific threat modeling and provider capabilities still apply.

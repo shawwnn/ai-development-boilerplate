@@ -16,6 +16,9 @@ The playbook is a synthesis of established software engineering practices and pe
 |---|---|
 | README.md | Background, usage guide and starter prompts |
 | PROJECT-RECIPE.md | Complete v3.0 engineering methodology and governance |
+| Quality controls | `.editorconfig`, validator script and GitHub Actions workflow |
+
+Run `bash scripts/validate-governance.sh` before requesting review. The workflow uses the same command in CI. The boilerplate intentionally does not select a language-specific formatter or test runner; generated projects must add those adapters during initialization.
 
 ## Engineering principles
 
@@ -69,6 +72,10 @@ These are project-owner policies, not universal industry mandates. Apply the rec
 Discovery and feasibility → System-level thinking → Specification and MVP → Technology selection → Architecture and patterns → Repository foundation → Implementation planning → Implementation → Automated verification → Code review and remediation → Human-assisted verification → Documentation and phase approval → Deployment → Maintenance.
 
 Repeat the implementation and verification cycle for each significant phase. AI self-review is not independent human review. Do not claim tests or verification that have not occurred.
+
+## Repository quality checks
+
+The repository includes a dependency-free governance validator and a GitHub Actions workflow. The validator checks required governance files, traceability records, reconciled review markers, whitespace and 100-character lines in common source-code files. Markdown, lockfiles and JSON are excluded from the source-width check where long lines can be intentional.
 
 ## Create the GitHub template repository (one time)
 

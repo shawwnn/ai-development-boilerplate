@@ -34,3 +34,18 @@ Record actual checks for each phase. Do not claim a check that was not run.
 - Manual checks: Reviewed `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md` and templates for consistent limits and contract wording.
 - Remaining risks: Formatter and CI enforcement are not yet configured for projects created from the boilerplate.
 - Status: Verified
+
+### 2026-12-05 [CHANGE-003] — Add governance validation baseline
+
+- User story: US-003
+- Scope: Add local governance validation, CI entry point, formatter baseline and reconciled records.
+- Commands and checks:
+  - `bash -n scripts/validate-governance.sh` — passed
+  - `bash scripts/validate-governance.sh` — passed
+  - `ruby -e 'require "yaml"; YAML.load_file(".github/workflows/validate-governance.yml")'` — passed
+  - `git diff --check` — passed
+  - `git fsck --full --no-reflogs` — passed; only unreachable tree snapshots were reported
+- Manual checks and evidence: Reviewed the workflow, `.editorconfig`, validator, security review marker and deferred records.
+- Findings and remediation: Replaced the historical pending security review marker with a reviewed status and linked evidence.
+- Remaining risks: Live GitHub security settings and technology-specific formatter/test adapters remain deferred in `DEFERRED-SCOPE.md`.
+- Status: Verified
