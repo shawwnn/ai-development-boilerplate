@@ -38,6 +38,22 @@ Define user stories, functional requirements, business rules, workflows, accepta
 
 Define measurable targets where practical for performance, latency, throughput, reliability, availability, security, privacy, accessibility, usability, compatibility, portability, scalability, maintainability, recoverability and operating costs. Identify realistic load and failure assumptions; do not promise untested capacity.
 
+### Bounded data-loading guardrails
+
+For any table, list, pagination, infinite-scroll, refresh or expansion control that loads or
+retains data, define and verify resource limits before implementation. Treat repeated interaction
+as a normal failure mode. The 100-action scenario is a stress test, not permission for unbounded
+growth.
+
+- Limit in-flight requests, duplicate requests, retries, timeouts and request size.
+- Limit retained cache entries; use 20 result sets as a starting example, not a universal value.
+- Limit retained rows or items, DOM nodes and client memory.
+- Cancel or ignore stale requests; evict old data or stop loading at a defined limit.
+- Define server query, rate, CPU, memory and database-load boundaries.
+- Record idempotency, cache invalidation, failure behavior and observability.
+- Test 100 rapid clicks, refreshes, scrolls or expansions and record actual results.
+- Prefer a shared query/cache policy when several features need the same controls.
+
 ## 8. Technology and frontend selection
 
 Evaluate frontend, backend, database, authentication, storage, state management, validation, API layer, background processing, external services, testing, hosting, monitoring, version control and development tools. Compare web/mobile/desktop, client/server processing, SQL/NoSQL, monorepo/separate repositories, managed/self-hosted, synchronous/asynchronous, local/cloud and mock/real integration approaches.
@@ -237,6 +253,19 @@ Keep reusable methodology separate from project-specific facts. Maintain documen
 - Deployment target and release evidence: [Not applicable if no deployable system]
 - Verification evidence:
 - Status: Not started | In progress | Verified | Remote | Deployed | Deferred
+
+### Bounded data-loading record
+
+- Feature and user story:
+- Loading triggers and repeated-action scenario:
+- Maximum in-flight and duplicate requests:
+- Timeout, retry and cancellation limits:
+- Cache limit and invalidation boundary: [for example, 20 result sets]
+- Maximum retained rows, items or DOM nodes:
+- Client memory and server resource limits:
+- Idempotency and stale-response behavior:
+- 100-action stress-test command, result and evidence:
+- Observability and remaining risks:
 
 ### Engineering decision matrix
 

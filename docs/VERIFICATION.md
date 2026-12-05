@@ -50,3 +50,17 @@ Record actual checks for each phase. Do not claim a check that was not run.
 - Remaining risks: Live GitHub security settings and technology-specific formatter/test adapters remain deferred in `DEFERRED-SCOPE.md`.
 - Reviewer / approval: Owner approved commit `87d2c0f`; pushed to `origin/main`.
 - Status: Verified
+
+### 2026-12-05 [CHANGE-004] — Add bounded data-loading guardrails
+
+- User story: US-004
+- Scope: Add the written guardrail rule, reusable record and traceability updates.
+- Commands and checks:
+  - `git diff --check` — passed
+  - `bash -n scripts/validate-governance.sh` — passed
+  - `bash scripts/validate-governance.sh` — passed
+- Manual checks and evidence: Reviewed the recipe, README, records and changelog for consistent limits and scope.
+- Findings and remediation: No findings; the change is documentation-only and remains within the 200-line phase limit.
+- Remaining risks: The 20-result example is not a universal memory threshold; project-specific limits remain required.
+- Reviewer / approval: Owner approved implementation, commit and push.
+- Status: Verified

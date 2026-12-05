@@ -21,6 +21,21 @@ This is the canonical change log for projects created from this boilerplate. Eve
 
 ## Version history
 
+### 2026-12-05 [CHANGE-004] — Add bounded data-loading guardrails
+
+- User story: US-004 — Require bounded data-loading guardrails.
+- Change type: Documentation
+- Scope and summary: Added technology-neutral limits for repeated data loading, including request, cache, retained-data, DOM, memory and server-load boundaries, plus a 100-action stress test.
+- Principle / requirement IDs: System-level thinking, non-functional requirements, realistic scalability, idempotency and deduplication, observability, evidence-based verification
+- Files and components: `PROJECT-RECIPE.md`, `README.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, root `CHANGELOG.md`
+- Estimated changed physical lines: Within the 200-line phase limit.
+- Local commit:
+- Remote branch / pull request:
+- Verification and evidence: `git diff --check`, `bash -n scripts/validate-governance.sh` and `bash scripts/validate-governance.sh` passed.
+- Deployment: Not applicable; documentation-only repository.
+- Status: Verified
+- Risks, limitations and follow-up: The 20-result example is a starting point, not a universal memory limit. Each project must define and verify its own numeric caps.
+
 ### 2026-12-05 [CHANGE-003] — Add governance validation baseline
 
 - User story: US-003 — Enforce reusable governance verification.

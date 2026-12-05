@@ -25,6 +25,30 @@ Copy this section for every update:
 
 ## Version history
 
+### 2026-12-05 — Update 013: Add bounded data-loading guardrails
+
+- Status: Verified
+- User story: US-004 — Require bounded data-loading guardrails.
+- Scope: Add a technology-neutral rule for limiting repeated data loading and resource growth.
+- Requirement / issue: Prevent excessive client memory, DOM growth, cache growth, server calls and database load.
+- Estimated changed lines: Within the 200-line phase limit.
+- Files changed:
+  - `PROJECT-RECIPE.md` — Added guardrails and a reusable data-loading record.
+  - `README.md` — Added the principle and default guidance.
+  - `docs/USER-STORIES.md` — Added US-004.
+  - `docs/CHANGELOG.md` — Recorded the canonical change.
+  - `docs/VERIFICATION.md` — Recorded verification evidence.
+- Dependencies: Existing scalability, idempotency, observability and verification guidance.
+- Verification:
+  - `git diff --check` — passed
+  - `bash -n scripts/validate-governance.sh` — passed
+  - `bash scripts/validate-governance.sh` — passed
+- Review status: Reviewed; no findings.
+- Commit flag: `commit-sized`
+- Suggested commit message: `docs: add bounded data-loading guardrails`
+- Risks / limitations: The 20-result example is not a universal memory threshold; projects must set limits appropriate to their data and devices.
+- Next action: Commit and push with owner approval; deployment is not applicable.
+
 ### 2026-12-03 — Update 012: Require AGENTS.md updates for new principles
 
 - Status: Verified

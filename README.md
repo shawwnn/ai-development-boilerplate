@@ -30,6 +30,7 @@ Run `bash scripts/validate-governance.sh` before requesting review. The workflow
 - Single Source of Truth: avoid independently maintained copies of authoritative state and business rules.
 - Reusability: prefer modular, composable components, shared logic and standalone reusable button primitives.
 - Realistic scalability, maintainability, security, privacy and accessibility throughout development.
+- Bounded data loading: limit requests, retries, cache, retained data, DOM growth, memory and server load; test 100 rapid actions.
 - Context engineering: preserve project knowledge in repository documentation rather than relying on chat history.
 - Prompt design: translate approved requirements and architecture into precise implementation instructions.
 - Evidence-based verification: automated tests, mandatory phase-gated code review and human-assisted verification where needed.
@@ -50,6 +51,7 @@ Run `bash scripts/validate-governance.sh` before requesting review. The workflow
 | UI library | shadcn/ui by default when compatible, unless otherwise specified |
 | Buttons | Standalone reusable base Button; compose feature-specific behavior as needed |
 | Shared logic | Single Source of Truth and appropriate reuse; avoid premature abstraction |
+| Data loading | Define resource caps, use 20 cached result sets as an example starting point, and test 100 rapid actions |
 | Phase gates | Review every code-changing phase; review specifications and decisions for planning-only phases |
 | Change size and formatting | Use readable, normally formatted code with a 100-character maximum line width; never minify or collapse statements. Keep each phase at no more than 200 changed physical lines and continue oversized work in the next phase/commit |
 | File and function size | Prefer 150–200 physical lines per file; files over 250 lines require explanation. Prefer functions of approximately 30 lines or fewer and split only when clarity improves |

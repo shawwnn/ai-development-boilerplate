@@ -14,7 +14,7 @@ Record the intent behind every change and link it to requirements, principles, c
 - Files or components:
 - Local commit:
 - Remote branch / pull request:
-- Verification evidence:
+- Verification evidence: `docs/VERIFICATION.md` CHANGE-004; governance validation passed.
 - Deployment status:
 - Status: Draft | Approved | In progress | Verified | Deferred | Rejected
 
@@ -46,4 +46,18 @@ Record the intent behind every change and link it to requirements, principles, c
 - Remote branch / pull request: `origin/main` (no pull request)
 - Verification evidence: `docs/VERIFICATION.md` CHANGE-003; local validator and Git checks passed.
 - Deployment status: Not applicable; documentation and CI configuration only
+- Status: Verified
+
+### [US-004] Require bounded data-loading guardrails
+
+- As the project owner, I want every data-loading feature to define resource limits, so that repeated user actions cannot cause uncontrolled memory, DOM, client-cache, server, or database growth.
+- Context and problem: A user may click, refresh, scroll, or expand a result view repeatedly. The boilerplate needs a simple, technology-neutral rule that requires explicit limits and a burst-interaction test.
+- Applicable principles: System-level thinking, non-functional requirements, realistic scalability, idempotency and deduplication, observability, evidence-based verification
+- Acceptance criteria: The recipe requires explicit limits for requests, retries, cache, retained data, DOM growth, memory, and server usage; uses 20 cached result sets as an example cap; requires a 100-action stress test; and requires the limits and results to be recorded.
+- Scope and exclusions: Documentation and reusable record guidance only. No language-specific runtime helper, application code, or universal memory threshold is added.
+- Files or components: `PROJECT-RECIPE.md`, `README.md`, root and docs changelogs, user stories and verification records
+- Local commit:
+- Remote branch / pull request:
+- Verification evidence:
+- Deployment status: Not applicable; documentation-only repository
 - Status: Verified
