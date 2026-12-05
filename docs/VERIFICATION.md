@@ -59,6 +59,10 @@ Record actual checks for each phase. Do not claim a check that was not run.
   - `git diff --check` — passed
   - `bash -n scripts/validate-governance.sh` — passed
   - `bash scripts/validate-governance.sh` — passed
+  - `ruby -e 'require "yaml"; YAML.load_file(".github/workflows/validate-governance.yml")'` — passed
+  - `git ls-remote origin refs/heads/main` — passed; matched local `HEAD` at `86d080e`
+  - `git diff --quiet HEAD origin/main` — passed; local and remote trees matched
+  - Typecheck, build and tests — not applicable; documentation and CI configuration only
 - Manual checks and evidence: Reviewed the recipe, README, records and changelog for consistent limits and scope.
 - Findings and remediation: No findings; the change is documentation-only and remains within the 200-line phase limit.
 - Remaining risks: The 20-result example is not a universal memory threshold; project-specific limits remain required.
