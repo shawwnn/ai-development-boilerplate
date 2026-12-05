@@ -48,4 +48,5 @@ Record actual checks for each phase. Do not claim a check that was not run.
 - Manual checks and evidence: Reviewed the workflow, `.editorconfig`, validator, security review marker and deferred records.
 - Findings and remediation: Replaced the historical pending security review marker with a reviewed status and linked evidence.
 - Remaining risks: Live GitHub security settings and technology-specific formatter/test adapters remain deferred in `DEFERRED-SCOPE.md`.
+- Reviewer / approval: Owner approved commit `87d2c0f`; pushed to `origin/main`.
 - Status: Verified

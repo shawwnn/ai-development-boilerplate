@@ -42,8 +42,8 @@ Record the intent behind every change and link it to requirements, principles, c
 - Acceptance criteria: A local validator checks required governance files and record structure; CI runs it; `.editorconfig` establishes the 100-character baseline; security verification is reconciled; technology-specific limits remain explicitly deferred.
 - Scope and exclusions: This phase covers repository-agnostic checks and documentation. It does not select a language formatter, enable remote repository settings, or add application tests.
 - Files or components: `scripts/validate-governance.sh`, `.github/workflows/validate-governance.yml`, `.editorconfig`, governance records and README guidance
-- Local commit: Pending explicit approval
-- Remote branch / pull request: Pending explicit approval
+- Local commit: `87d2c0f`
+- Remote branch / pull request: `origin/main` (no pull request)
 - Verification evidence: `docs/VERIFICATION.md` CHANGE-003; local validator and Git checks passed.
 - Deployment status: Not applicable; documentation and CI configuration only
 - Status: Verified

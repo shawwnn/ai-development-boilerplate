@@ -29,8 +29,8 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - Principle / requirement IDs: Governance, traceability, readable implementation, evidence-based verification, deferred scope
 - Files and components: Governance validator, CI workflow, `.editorconfig`, README, changelog, user stories, verification and deferred-scope records
 - Estimated changed physical lines: Within the 200-line phase limit.
-- Local commit: Pending explicit approval
-- Remote branch / pull request: Pending explicit approval
+- Local commit: `87d2c0f`
+- Remote branch / pull request: `origin/main` (no pull request)
 - Verification and evidence: Recorded in `docs/VERIFICATION.md` CHANGE-003.
 - Deployment: Not applicable; documentation and CI configuration only
 - Status: Verified
