@@ -47,7 +47,7 @@ Copy this section for every update:
 - Commit flag: `commit-sized`
 - Suggested commit message: `docs: add bounded data-loading guardrails`
 - Risks / limitations: The 20-result example is not a universal memory threshold; projects must set limits appropriate to their data and devices.
-- Next action: Commit and push with owner approval; deployment is not applicable.
+- Next action: Pushed to `origin/main`; deployment is not applicable.
 
 ### 2026-12-03 — Update 012: Require AGENTS.md updates for new principles
 

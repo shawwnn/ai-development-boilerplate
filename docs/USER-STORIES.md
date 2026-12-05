@@ -13,7 +13,7 @@ Record the intent behind every change and link it to requirements, principles, c
 - Scope and exclusions:
 - Files or components:
 - Local commit: `3607b94`
-- Remote branch / pull request: `main` → `origin/main` (push pending)
+- Remote branch / pull request: `main` → `origin/main`
 - Verification evidence: `docs/VERIFICATION.md` CHANGE-004; governance validation passed.
 - Deployment status:
 - Status: Draft | Approved | In progress | Verified | Deferred | Rejected

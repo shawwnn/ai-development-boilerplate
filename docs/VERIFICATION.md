@@ -62,5 +62,5 @@ Record actual checks for each phase. Do not claim a check that was not run.
 - Manual checks and evidence: Reviewed the recipe, README, records and changelog for consistent limits and scope.
 - Findings and remediation: No findings; the change is documentation-only and remains within the 200-line phase limit.
 - Remaining risks: The 20-result example is not a universal memory threshold; project-specific limits remain required.
-- Reviewer / approval: Owner approved implementation, commit and push; local commit `3607b94` created.
+- Reviewer / approval: Owner approved implementation, commits `3607b94` and `79cb635`; pushed to `origin/main`.
 - Status: Verified
