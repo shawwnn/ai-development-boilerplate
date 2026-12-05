@@ -35,6 +35,25 @@ Record actual checks for each phase. Do not claim a check that was not run.
 - Remaining risks: Formatter and CI enforcement are not yet configured for projects created from the boilerplate.
 - Status: Verified
 
+### 2026-12-06 [CHANGE-005] — Route design work to a dedicated guidance document
+
+- User story: US-005
+- Commands and checks:
+  - `git diff --check` — passed
+- Manual checks: Confirm `AGENTS.md` routes design work to `docs/DESIGN.md`; confirm the recipe and README identify the design source of truth.
+- Remaining risks: Other agents may require their own instruction-file adapters; visual design still requires human review where judgment is material.
+- Status: Verified
+
+### 2026-12-06 [CHANGE-006] — Standardize shared page spacing and shell alignment
+
+- User story: US-006
+- Commands and checks:
+  - `git diff --check` — passed
+  - `bash scripts/validate-governance.sh` — passed
+- Manual checks: Confirm the guidance uses one shell source of truth, avoids route-specific outer padding, and defines responsive starting values.
+- Remaining risks: The exact spacing values must be validated against the project’s approved reference page and visual review.
+- Status: Verified
+
 ### 2026-12-05 [CHANGE-003] — Add governance validation baseline
 
 - User story: US-003

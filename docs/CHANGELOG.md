@@ -21,6 +21,32 @@ This is the canonical change log for projects created from this boilerplate. Eve
 
 ## Version history
 
+### 2026-12-06 [CHANGE-005] — Route design work to a dedicated guidance document
+
+- User story: As the project owner, I want design guidance separated from general agent instructions, so that design principles are easier to maintain and reliably loaded for design-related work.
+- Change type: Documentation
+- Scope and summary: Added `docs/DESIGN.md` and routing instructions so design-specific guidance is loaded when UI/UX, accessibility, responsive or design-system work is planned.
+- Principle / requirement IDs: Documentation routing, design system, accessibility, component contracts
+- Files and components: `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `docs/DESIGN.md`, `docs/USER-STORIES.md`, `docs/VERIFICATION.md`
+- Estimated changed physical lines: 95
+- Verification and evidence: `git diff --check` passed; routing and source-of-truth references reviewed.
+- Deployment: Not applicable; documentation-only repository
+- Status: Verified
+- Risks, limitations and follow-up: Other agents may require their own instruction-file adapters; visual design still requires human review where judgment is material.
+
+### 2026-12-06 [CHANGE-006] — Standardize shared page spacing and shell alignment
+
+- User story: As a product owner, I want all routes to inherit one responsive shell-spacing system, so that navigation, titles and content remain aligned as new pages are added.
+- Change type: Documentation
+- Scope and summary: Added a shared-shell spacing guardrail, responsive starting values, implementation sequence and acceptance criteria.
+- Principle / requirement IDs: Design source of truth, responsive layout, reusable components, contract-based composition
+- Files and components: `docs/DESIGN.md`, `docs/USER-STORIES.md`, `docs/VERIFICATION.md`, `docs/CHANGELOG.md`
+- Estimated changed physical lines: 35
+- Verification and evidence: `git diff --check` and `bash scripts/validate-governance.sh` passed; guidance reviewed for one shell source of truth and responsive starting values.
+- Deployment: Not applicable; documentation-only repository
+- Status: Verified
+- Risks, limitations and follow-up: Validate values against the selected reference page and human visual review before using them in an application.
+
 ### 2026-12-05 [CHANGE-004] — Add bounded data-loading guardrails
 
 - User story: US-004 — Require bounded data-loading guardrails.

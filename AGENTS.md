@@ -25,3 +25,10 @@ Keep files cohesive and reasonably small: prefer 150–200 physical lines per fi
 ## Delivery traceability
 
 Every change must link: user story → requirements and principles → files → local commit → remote branch or pull request → verification → deployment, or explicitly record that deployment is not applicable.
+
+## Documentation routing
+
+- For UI, UX, visual design, responsive behavior, accessibility or design-system work, read `docs/DESIGN.md` before planning or changing files.
+- For the overall engineering methodology, read `PROJECT-RECIPE.md`.
+- For security work, read `SECURITY.md`.
+- For deferred or out-of-scope work, read `DEFERRED-SCOPE.md`.

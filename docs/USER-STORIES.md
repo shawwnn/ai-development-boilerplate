@@ -34,6 +34,20 @@ Record the intent behind every change and link it to requirements, principles, c
 - Acceptance criteria: 100-character source width; 200 changed lines per phase; 150–200-line file preference; 250-line explanation threshold; 30-line function preference; contract-based components; PWA checklist for applicable web projects.
 - Status: Verified
 
+### [US-005] Route design work to a dedicated guidance document
+
+- As the project owner, I want design guidance separated from general agent instructions, so that design principles are easier to maintain and reliably loaded for design-related work.
+- Applicable principles: Documentation routing, design system, accessibility, component contracts
+- Acceptance criteria: `docs/DESIGN.md` exists; `AGENTS.md` routes design work to it; `PROJECT-RECIPE.md` and `README.md` link to it; design verification is recorded.
+- Status: Verified
+
+### [US-006] Standardize shared page spacing and shell alignment
+
+- As a product owner, I want all routes to inherit one responsive shell-spacing system, so that navigation, titles and content remain aligned as new pages are added.
+- Applicable principles: Design source of truth, responsive layout, reusable components, contract-based composition
+- Acceptance criteria: One approved reference page; one shared shell-spacing token or class; no route-specific outer-padding patches; 16/24/32/48px starting guidance reviewed against the project; all required breakpoints verified.
+- Status: Verified
+
 ### [US-003] Enforce reusable governance verification
 
 - As the project owner, I want local governance checks and a formatter baseline, so that generated projects start with enforceable quality and traceability controls.

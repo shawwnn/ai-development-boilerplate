@@ -116,9 +116,7 @@ Record the decision, threat or failure mode, key design, atomicity mechanism, re
 
 ## 13. UI/UX and standalone components
 
-Define information architecture, user journeys, pages, navigation, responsive layouts, accessibility and loading, empty, error, success and permission states. Avoid misleading nonfunctional controls. Use reusable, composable components and centralized design tokens for color, typography, spacing, radius, shadows, breakpoints, variants and themes where appropriate.
-
-Buttons must use a standalone reusable base Button component (prefer the shadcn/ui Button when applicable). Support appropriate primary, secondary, outline, ghost, destructive, icon, loading and disabled variants/states. Preserve semantic button behavior, accessible names, keyboard interaction and focus states. Feature-specific buttons may compose the base component; keep domain logic outside generic primitives. Do not create a separate file for every trivial button. Apply the same composability principle to other shared UI primitives.
+For UI, UX, visual design, responsive behavior, accessibility and design-system work, read and apply `docs/DESIGN.md`. Keep `docs/DESIGN.md` as the detailed design source of truth and keep this section as the routing requirement. Design decisions remain subject to the user story, approved architecture, accessibility needs and human review where visual judgment is material.
 
 ## 14. Anti-pattern prevention
 
@@ -216,6 +214,7 @@ AGENTS.md
 README.md
 PROJECT-RECIPE.md
 DEFERRED-SCOPE.md
+docs/DESIGN.md
 docs/CHANGELOG.md
 docs/USER-STORIES.md
 docs/VERIFICATION.md
