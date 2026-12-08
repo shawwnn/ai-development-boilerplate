@@ -54,6 +54,16 @@ Record actual checks for each phase. Do not claim a check that was not run.
 - Remaining risks: The exact spacing values must be validated against the project’s approved reference page and visual review.
 - Status: Verified
 
+### 2026-12-08 [CHANGE-007] — Add reusable UX flow verification
+
+- User story: US-007
+- Commands and checks:
+  - `git diff --check` — passed
+  - `bash scripts/validate-governance.sh` — passed
+- Manual checks: Confirm the checklist covers flow completion, next action, decision context, editable work, failure recovery and small-screen edge cases.
+- Remaining risks: Actual interaction counts and visual results require project-specific human-assisted verification.
+- Status: Verified
+
 ### 2026-12-05 [CHANGE-003] — Add governance validation baseline
 
 - User story: US-003

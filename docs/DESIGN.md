@@ -51,3 +51,21 @@ Acceptance criteria:
 - [ ] PWA install, launch and degraded behavior is checked when the project is PWA-ready.
 
 Record evidence, known limitations, unresolved design decisions and required human review in `docs/VERIFICATION.md`.
+
+## Reusable UX checklist
+
+- [ ] Trace the full flow from the user's starting point until they can confirm completion. Count required taps, text entries, scrolls and waits separately.
+- [ ] Make the next action obvious for the current state. If progress is blocked, explain why and provide a recovery path.
+- [ ] Put decision-making information and actions together at the point of choice. Keep alternatives within reach and ensure the primary flow fits on a small screen.
+- [ ] Keep work editable and commitment explicit. Let users review and go back before saving, preserve valid input after failure, and save related changes together.
+- [ ] Test a narrow screen, an open keyboard, incomplete input, no available options and a failed save. Confirm users can recover without starting over.
+
+## UX verification record
+
+- User story:
+- Starting point and completion state:
+- Required taps / text entries / scrolls / waits:
+- Narrow-screen and keyboard-open results:
+- Incomplete-input, empty-state and failed-save results:
+- Recovery behavior and preserved input:
+- Human review and evidence:

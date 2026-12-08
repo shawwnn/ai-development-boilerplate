@@ -47,6 +47,19 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - Status: Verified
 - Risks, limitations and follow-up: Validate values against the selected reference page and human visual review before using them in an application.
 
+### 2026-12-08 [CHANGE-007] — Add reusable UX flow verification
+
+- User story: As a product owner, I want every important user flow checked from start to completion, so that users can understand the next action, recover from failure and finish tasks on small screens.
+- Change type: Documentation
+- Scope and summary: Added a reusable UX checklist and verification record for complete flows, decision context, editable work, failure recovery and responsive edge cases.
+- Principle / requirement IDs: UX flow, accessibility, responsive design, recoverability, human-assisted verification
+- Files and components: `docs/DESIGN.md`, `docs/USER-STORIES.md`, `docs/VERIFICATION.md`, `docs/CHANGELOG.md`
+- Estimated changed physical lines: 25
+- Verification and evidence: `git diff --check` and `bash scripts/validate-governance.sh` passed; checklist content reviewed.
+- Deployment: Not applicable; documentation-only repository
+- Status: Verified
+- Risks, limitations and follow-up: Actual interaction counts and visual results require project-specific human-assisted verification.
+
 ### 2026-12-05 [CHANGE-004] — Add bounded data-loading guardrails
 
 - User story: US-004 — Require bounded data-loading guardrails.

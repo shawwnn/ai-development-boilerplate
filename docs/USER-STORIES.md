@@ -48,6 +48,13 @@ Record the intent behind every change and link it to requirements, principles, c
 - Acceptance criteria: One approved reference page; one shared shell-spacing token or class; no route-specific outer-padding patches; 16/24/32/48px starting guidance reviewed against the project; all required breakpoints verified.
 - Status: Verified
 
+### [US-007] Standardize reusable UX flow verification
+
+- As a product owner, I want every important user flow checked from start to completion, so that users can understand the next action, recover from failure and finish tasks on small screens.
+- Applicable principles: UX flow, accessibility, responsive design, recoverability, human-assisted verification
+- Acceptance criteria: Full flow is traced; actions and waits are counted; blocked states explain recovery; input is preserved after failure; narrow-screen, keyboard-open, incomplete-input, empty-state and failed-save cases are tested.
+- Status: Verified
+
 ### [US-003] Enforce reusable governance verification
 
 - As the project owner, I want local governance checks and a formatter baseline, so that generated projects start with enforceable quality and traceability controls.
