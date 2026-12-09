@@ -18,6 +18,20 @@ Record actual checks for each phase. Do not claim a check that was not run.
 
 ## Initial verification
 
+### 2026-12-09 [CHANGE-008] — Revise source width and implementation phase target
+
+- User story: US-008
+- Scope: Update the source-width baseline and phase-gate guidance while clarifying that approximately 50 changed source-code lines is a target, not a hard ceiling.
+- Commands and checks:
+  - `git diff --check` — passed
+  - `bash -n scripts/validate-governance.sh` — passed
+  - `bash scripts/validate-governance.sh` — passed
+- Manual checks: Confirm `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `.editorconfig`, the validator and governance records use the new 120-character and approximately 50-line target consistently.
+- Findings and remediation: No findings. Historical 100/200 references remain in prior changelog and verification entries as historical records; current templates and policy references use 120/approximately 50.
+- Remaining risks: The phase target is not automatically counted; implementation phases still require explicit planning, review and documented exceptions when cohesion or atomicity warrants a larger change.
+- Reviewer / approval: Owner requested the policy update; commit, push and deployment approval were not requested.
+- Status: Verified
+
 ### 2026-12-03 [CHANGE-001] — Establish local agent governance
 
 - Commands and checks:

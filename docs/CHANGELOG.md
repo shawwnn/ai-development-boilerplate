@@ -11,7 +11,7 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - Scope and summary:
 - Principle / requirement IDs:
 - Files and components:
-- Estimated changed physical lines: [maximum 200 per phase]
+- Estimated changed physical lines: [approximately 50 changed source-code lines per implementation phase; explain exceptions]
 - Local commit: `3607b94`
 - Remote branch / pull request: `main` → `origin/main`
 - Verification and evidence:
@@ -20,6 +20,21 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - Risks, limitations and follow-up:
 
 ## Version history
+
+### 2026-12-09 [CHANGE-008] — Revise source width and implementation phase target
+
+- User story: US-008 — Adopt a 120-character width and approximately 50-line phase target.
+- Change type: Documentation
+- Scope and summary: Updated the repository guidance and portable validator from a 100-character source width and 200-line phase limit to a 120-character maximum and an approximately 50-line source-code phase target. Clarified that the target is not a hard ceiling and must not be gamed through minification, padding or artificial splitting.
+- Principle / requirement IDs: Readability, phased delivery, evidence-based verification, maintainability
+- Files and components: `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `.editorconfig`, `scripts/validate-governance.sh`, governance records and changelogs
+- Estimated changed physical lines: Documentation and configuration change; implementation source-code target not applicable to this update.
+- Local commit:
+- Remote branch / pull request:
+- Verification and evidence: `git diff --check`, `bash -n scripts/validate-governance.sh` and `bash scripts/validate-governance.sh` passed; policy references reviewed and recorded in `docs/VERIFICATION.md` CHANGE-008.
+- Deployment: Not applicable; documentation and governance configuration only
+- Status: Verified
+- Risks, limitations and follow-up: The approximately 50-line target requires phase planning and review; it is not automatically counted by the validator.
 
 ### 2026-12-06 [CHANGE-005] — Route design work to a dedicated guidance document
 

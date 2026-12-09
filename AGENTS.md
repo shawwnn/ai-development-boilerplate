@@ -7,8 +7,8 @@ This repository is a reusable AI-assisted software engineering boilerplate. Read
 1. Create or update a user story in `docs/USER-STORIES.md` before changing files.
 2. Identify the applicable principle, requirement, phase, risks and acceptance criteria.
 3. Inspect the repository and preserve unrelated work.
-4. Keep each implementation phase at no more than 200 changed physical lines. Stop at a clean working boundary when work is larger.
-5. Keep human-written source code readable, formatted, syntactically valid and within a 100-character maximum line width. Document justified exceptions for generated files, lockfiles, snapshots, migrations and vendor code.
+4. Target approximately 50 changed source-code lines per implementation phase. If the work exceeds that target, stop at a clean working boundary and continue in another phase. The target is not a hard ceiling: document justified cohesion or atomicity exceptions, and never minify, pad or artificially split work to game it.
+5. Keep human-written source code readable, formatted, syntactically valid and within a 120-character maximum line width. Document justified exceptions for generated files, lockfiles, snapshots, migrations and vendor code.
 6. Update `docs/CHANGELOG.md` for every documentation, code, configuration, security, branch, commit or feature change.
 7. Run the relevant checks and record actual results in `docs/VERIFICATION.md` or the implementation record.
 8. Review the diff and changelog before reporting completion.

@@ -11,7 +11,7 @@ Copy this section for every update:
 - Status: Planned | In progress | Pending verification | Verified | Approved | Deferred
 - Scope: [What this update changes]
 - Requirement / issue: [ID or short reference]
-- Estimated changed lines: [150–200 target; explain exceptions]
+- Estimated changed lines: [approximately 50 changed source-code lines per implementation phase; explain exceptions]
 - Files changed:
   - `[path]` — [summary]
 - Dependencies: [Previous update, task or external dependency; write “None” if applicable]
@@ -24,6 +24,30 @@ Copy this section for every update:
 - Next action: [Next update or approval needed]
 
 ## Version history
+
+### 2026-12-09 — Update 014: Revise source width and implementation phase target
+
+- Status: Verified
+- User story: US-008 — Adopt a 120-character width and approximately 50-line phase target.
+- Scope: Update agent guidance, engineering recipe, README, editor baseline, validator and governance records to use a 120-character source width and an approximately 50-line source-code phase target.
+- Requirement / issue: Keep implementation phases small and independently reviewable without treating the target as a hard ceiling or encouraging artificial code changes.
+- Estimated changed lines: Documentation and configuration change; implementation source-code target not applicable to this update.
+- Files changed:
+  - `AGENTS.md` — Updated the phase-gate target and source-width rule.
+  - `PROJECT-RECIPE.md` — Defined the target, clean phase boundaries and documented exceptions.
+  - `README.md` — Updated policy and validator descriptions.
+  - `.editorconfig` and `scripts/validate-governance.sh` — Updated the 120-character baseline and check.
+  - Governance records and changelogs — Added traceability and verification evidence.
+- Dependencies: Existing readable-code, phased-delivery and governance requirements.
+- Verification:
+  - `git diff --check` — passed
+  - `bash -n scripts/validate-governance.sh` — passed
+  - `bash scripts/validate-governance.sh` — passed
+- Review status: Reviewed; no findings
+- Commit flag: `commit-sized`
+- Suggested commit message: `docs: revise phase target and source width`
+- Risks / limitations: The approximately 50-line target is a planning/review target, not an automated hard ceiling; larger cohesive work requires a documented exception or another phase.
+- Next action: Obtain explicit approval before committing, pushing or deploying; deployment is not applicable.
 
 ### 2026-12-05 — Update 013: Add bounded data-loading guardrails
 

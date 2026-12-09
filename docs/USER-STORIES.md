@@ -31,7 +31,21 @@ Record the intent behind every change and link it to requirements, principles, c
 
 - As the project owner, I want consistent line width, phase, file, function, component and PWA rules, so that projects remain readable, maintainable and adaptable across compatible contexts.
 - Applicable principles: Readability, phased delivery, cohesion, contracts, reusability, PWA readiness
-- Acceptance criteria: 100-character source width; 200 changed lines per phase; 150–200-line file preference; 250-line explanation threshold; 30-line function preference; contract-based components; PWA checklist for applicable web projects.
+- Acceptance criteria: 100-character source width; 200 changed lines per phase; 150–200-line file preference; 250-line explanation threshold; 30-line function preference; contract-based components; PWA checklist for applicable web projects. Historical baseline superseded by US-008 for current width and phase-target policy.
+- Status: Verified
+
+### [US-008] Adopt a 120-character width and approximately 50-line phase target
+
+- As the project owner, I want implementation phases to target approximately 50 changed source-code lines, so that each phase remains easy to review without turning the target into a mechanical ceiling.
+- Context and problem: The prior 100-character and 200-line guidance does not match the owner’s current phase-gating practice. The new rule must encourage small, independently verifiable phases without rewarding minification, artificial splitting or padding.
+- Applicable principles: Readability, phased delivery, evidence-based verification, maintainability
+- Acceptance criteria: Human-written source lines use a 120-character maximum; implementation phases target approximately 50 changed source-code lines; work that exceeds the target continues in another cleanly verifiable phase unless a documented cohesion or atomicity exception is approved; no minification, artificial splitting or padding is used to meet the target; the editor baseline and source validator use 120 characters.
+- Scope and exclusions: Update repository guidance, templates, records and the portable source-width check. This does not impose a universal language formatter or count documentation lines as implementation code.
+- Files or components: `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `.editorconfig`, `scripts/validate-governance.sh`, governance records and changelogs
+- Local commit:
+- Remote branch / pull request:
+- Verification evidence: `docs/VERIFICATION.md` CHANGE-008; `git diff --check`, `bash -n scripts/validate-governance.sh` and `bash scripts/validate-governance.sh` passed; policy references reviewed.
+- Deployment status: Not applicable; documentation and governance configuration only
 - Status: Verified
 
 ### [US-005] Route design work to a dedicated guidance document
@@ -60,7 +74,7 @@ Record the intent behind every change and link it to requirements, principles, c
 - As the project owner, I want local governance checks and a formatter baseline, so that generated projects start with enforceable quality and traceability controls.
 - Context and problem: The boilerplate documented governance requirements but did not yet validate its records or provide a portable formatting baseline.
 - Applicable principles: Governance, traceability, readable implementation, evidence-based verification, deferred scope
-- Acceptance criteria: A local validator checks required governance files and record structure; CI runs it; `.editorconfig` establishes the 100-character baseline; security verification is reconciled; technology-specific limits remain explicitly deferred.
+- Acceptance criteria: A local validator checks required governance files and record structure; CI runs it; `.editorconfig` establishes the 120-character baseline; security verification is reconciled; technology-specific limits remain explicitly deferred. The original 100-character baseline was superseded by US-008.
 - Scope and exclusions: This phase covers repository-agnostic checks and documentation. It does not select a language formatter, enable remote repository settings, or add application tests.
 - Files or components: `scripts/validate-governance.sh`, `.github/workflows/validate-governance.yml`, `.editorconfig`, governance records and README guidance
 - Local commit: `87d2c0f`

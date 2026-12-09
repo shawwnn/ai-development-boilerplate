@@ -54,7 +54,7 @@ Run `bash scripts/validate-governance.sh` before requesting review. The workflow
 | Shared logic | Single Source of Truth and appropriate reuse; avoid premature abstraction |
 | Data loading | Define resource caps, use 20 cached result sets as an example starting point, and test 100 rapid actions |
 | Phase gates | Review every code-changing phase; review specifications and decisions for planning-only phases |
-| Change size and formatting | Use readable, normally formatted code with a 100-character maximum line width; never minify or collapse statements. Keep each phase at no more than 200 changed physical lines and continue oversized work in the next phase/commit |
+| Change size and formatting | Use readable, normally formatted code with a 120-character maximum line width; never minify or collapse statements. Target approximately 50 changed source-code lines per implementation phase and continue larger work in the next phase at a clean boundary. The target is not a hard ceiling; document justified cohesion or atomicity exceptions. |
 | File and function size | Prefer 150–200 physical lines per file; files over 250 lines require explanation. Prefer functions of approximately 30 lines or fewer and split only when clarity improves |
 | Components and functions | Keep them cohesive, contract-based, implementation-agnostic and reusable across compatible contexts; define inputs, outputs, errors and side effects, and use adapters when contracts differ |
 | Design guidance | Keep detailed design and UI/UX rules in `docs/DESIGN.md` and route to it from `AGENTS.md` |
@@ -79,7 +79,7 @@ Repeat the implementation and verification cycle for each significant phase. AI 
 
 ## Repository quality checks
 
-The repository includes a dependency-free governance validator and a GitHub Actions workflow. The validator checks required governance files, traceability records, reconciled review markers, whitespace and 100-character lines in common source-code files. Markdown, lockfiles and JSON are excluded from the source-width check where long lines can be intentional.
+The repository includes a dependency-free governance validator and a GitHub Actions workflow. The validator checks required governance files, traceability records, reconciled review markers, whitespace and 120-character lines in common source-code files. Markdown, lockfiles and JSON are excluded from the source-width check where long lines can be intentional.
 
 ## Create the GitHub template repository (one time)
 

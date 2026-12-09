@@ -46,7 +46,7 @@ require_text docs/CHANGELOG.md '- User story:'
 require_text docs/CHANGELOG.md '- Verification and evidence:'
 require_text docs/VERIFICATION.md '## Initial verification'
 require_text docs/VERIFICATION.md '### 2026-12-05 [CHANGE-003]'
-require_text .editorconfig 'max_line_length = 100'
+require_text .editorconfig 'max_line_length = 120'
 
 if grep -Fq -- '- Review status: Pending verification' CHANGELOG.md; then
   printf 'Unreconciled pending review remains in CHANGELOG.md\n' >&2
@@ -65,8 +65,8 @@ while IFS= read -r -d '' path; do
   case " $source_extensions " in
     *" $extension "*)
       if ! awk -v path="$path" '
-        length($0) > 100 {
-          print path ":" NR ": line exceeds 100 characters"
+        length($0) > 120 {
+          print path ":" NR ": line exceeds 120 characters"
           bad = 1
         }
         END { exit bad }
