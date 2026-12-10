@@ -54,6 +54,7 @@ Run `bash scripts/validate-governance.sh` before requesting review. The workflow
 | Shared logic | Single Source of Truth and appropriate reuse; avoid premature abstraction |
 | Data loading | Define resource caps, use 20 cached result sets as an example starting point, and test 100 rapid actions |
 | Phase gates | Review every code-changing phase; review specifications and decisions for planning-only phases |
+| Learning handoffs | End each implementation phase with a concise recap of changes, jargon, architecture, approach and verification; offer “Explain further” or an optional A/B quiz |
 | Change size and formatting | Use readable, normally formatted code with a 120-character maximum line width; never minify or collapse statements. Target approximately 50 changed source-code lines per implementation phase and continue larger work in the next phase at a clean boundary. The target is not a hard ceiling; document justified cohesion or atomicity exceptions. |
 | File and function size | Prefer 150–200 physical lines per file; files over 250 lines require explanation. Prefer functions of approximately 30 lines or fewer and split only when clarity improves |
 | Components and functions | Keep them cohesive, contract-based, implementation-agnostic and reusable across compatible contexts; define inputs, outputs, errors and side effects, and use adapters when contracts differ |

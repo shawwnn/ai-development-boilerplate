@@ -48,6 +48,20 @@ Record the intent behind every change and link it to requirements, principles, c
 - Deployment status: Not applicable; documentation and governance configuration only
 - Status: Verified
 
+### [US-009] Make implementation handoffs concise and teachable
+
+- As a learning project owner, I want each implementation phase to end with a concise recap and an option to request more detail, so that I can understand and explain the code without being overwhelmed.
+- Context and problem: The owner is continuously learning and wants jargon, architecture, approach and implementation decisions explained in plain language. Long explanations should be opt-in, and a short A/B quiz may be offered to reinforce understanding.
+- Applicable principles: Context engineering, human accountability, evidence-based verification, maintainability
+- Acceptance criteria: Phase handoffs lead with a concise recap; explain the implemented behavior, key jargon, architecture and approach briefly; provide an explicit option such as “Explain further”; offer a short answerable-by-A-or-B quiz when useful; surface uncertainty or questionable assumptions instead of treating the owner’s request as infallible; never imply understanding or verification that did not occur.
+- Scope and exclusions: Update agent guidance, the methodology and governance records. This does not require a quiz for every phase or replace technical verification with a quiz.
+- Files or components: `AGENTS.md`, `PROJECT-RECIPE.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`
+- Local commit:
+- Remote branch / pull request:
+- Verification evidence: `docs/VERIFICATION.md` CHANGE-009; `git diff --check`, `bash -n scripts/validate-governance.sh` and `bash scripts/validate-governance.sh` passed; handoff guidance reviewed.
+- Deployment status: Not applicable; documentation-only governance update
+- Status: In progress
+
 ### [US-005] Route design work to a dedicated guidance document
 
 - As the project owner, I want design guidance separated from general agent instructions, so that design principles are easier to maintain and reliably loaded for design-related work.

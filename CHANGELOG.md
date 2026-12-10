@@ -25,6 +25,29 @@ Copy this section for every update:
 
 ## Version history
 
+### 2026-12-10 — Update 015: Add concise learning-oriented phase handoffs
+
+- Status: In progress
+- User story: US-009 — Make implementation handoffs concise and teachable.
+- Scope: Require concise end-of-phase recaps with brief explanations of jargon, architecture, approach and verification, plus optional deeper explanation or an A/B quiz.
+- Requirement / issue: Help the owner learn and explain implemented code without defaulting to long, overwhelming handoffs or trusting unexamined assumptions.
+- Estimated changed lines: Documentation-only change; implementation source-code target not applicable.
+- Files changed:
+  - `AGENTS.md` — Added the mandatory learning-oriented handoff.
+  - `PROJECT-RECIPE.md` — Added the methodology and implementation-report guidance.
+  - `README.md` — Added the policy index entry.
+  - Governance records and changelogs — Added traceability and verification evidence.
+- Dependencies: Existing context engineering, human accountability and verification requirements.
+- Verification:
+  - `git diff --check` — passed
+  - `bash -n scripts/validate-governance.sh` — passed
+  - `bash scripts/validate-governance.sh` — passed
+- Review status: Not reviewed
+- Commit flag: `commit-sized`
+- Suggested commit message: `docs: add concise learning handoffs`
+- Risks / limitations: Optional quizzes reinforce understanding but do not replace tests, review or other verification.
+- Next action: Run checks, review the diff and obtain approval before committing.
+
 ### 2026-12-09 — Update 014: Revise source width and implementation phase target
 
 - Status: Verified

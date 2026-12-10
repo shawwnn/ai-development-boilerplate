@@ -18,6 +18,20 @@ Record actual checks for each phase. Do not claim a check that was not run.
 
 ## Initial verification
 
+### 2026-12-10 [CHANGE-009] — Add concise learning-oriented phase handoffs
+
+- User story: US-009
+- Scope: Add concise, learning-oriented end-of-phase reporting with optional deeper explanation or an A/B quiz.
+- Commands and checks:
+  - `git diff --check` — passed
+  - `bash -n scripts/validate-governance.sh` — passed
+  - `bash scripts/validate-governance.sh` — passed
+- Manual checks: Confirmed `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md` and governance records require concise recaps, brief teaching and optional expansion without replacing verification.
+- Findings and remediation: No findings.
+- Remaining risks: The owner’s understanding cannot be inferred from a quiz; longer explanations remain available when requested.
+- Reviewer / approval:
+- Status: Verified
+
 ### 2026-12-09 [CHANGE-008] — Revise source width and implementation phase target
 
 - User story: US-008

@@ -21,6 +21,21 @@ This is the canonical change log for projects created from this boilerplate. Eve
 
 ## Version history
 
+### 2026-12-10 [CHANGE-009] — Add concise learning-oriented phase handoffs
+
+- User story: US-009 — Make implementation handoffs concise and teachable.
+- Change type: Documentation
+- Scope and summary: Added a learning-oriented handoff requirement that leads with a concise recap, briefly explains jargon, architecture and approach, and offers optional deeper explanation or an A/B quiz.
+- Principle / requirement IDs: Context engineering, human accountability, evidence-based verification, maintainability
+- Files and components: `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, root `CHANGELOG.md`
+- Estimated changed physical lines: Documentation-only change; implementation source-code target not applicable.
+- Local commit:
+- Remote branch / pull request:
+- Verification and evidence: `git diff --check`, `bash -n scripts/validate-governance.sh` and `bash scripts/validate-governance.sh` passed; handoff guidance reviewed and recorded in `docs/VERIFICATION.md` CHANGE-009.
+- Deployment: Not applicable; documentation-only governance update
+- Status: In progress
+- Risks, limitations and follow-up: The A/B quiz is optional and supplements, but does not replace, technical verification.
+
 ### 2026-12-09 [CHANGE-008] — Revise source width and implementation phase target
 
 - User story: US-008 — Adopt a 120-character width and approximately 50-line phase target.

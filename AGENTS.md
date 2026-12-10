@@ -13,6 +13,7 @@ This repository is a reusable AI-assisted software engineering boilerplate. Read
 7. Run the relevant checks and record actual results in `docs/VERIFICATION.md` or the implementation record.
 8. Review the diff and changelog before reporting completion.
 9. Obtain explicit approval before committing, pushing or deploying.
+10. End every implementation phase with a concise, learning-oriented handoff: recap what changed, briefly explain key jargon, architecture and approach, and offer “Explain further” or an optional A/B quiz instead of defaulting to a long explanation. Surface uncertainty and questionable assumptions; never claim understanding or verification that did not occur.
 
 ## Extensible principles
 

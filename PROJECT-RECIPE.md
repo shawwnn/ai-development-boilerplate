@@ -130,6 +130,10 @@ Establish Git, remote repository, README.md, AGENTS.md, PROJECT-RECIPE.md, .giti
 
 Persist approved objectives, requirements, architecture, conventions, ADRs, plans, current status, completed/pending tasks, known issues and verification evidence in repository documentation. Keep AGENTS.md concise and link to relevant documents. Load only relevant context for each task. Start fresh AI conversations for major phases when useful; maintain session handoffs with current branch, work status, decisions, blockers, verification and next action. Treat repository evidence as authoritative for implementation state, not conversation claims.
 
+### Learning-oriented phase handoffs
+
+At the end of every implementation phase, lead the chat handoff with a concise recap before offering more detail. Briefly cover what changed, the key jargon, the architecture and the implementation approach. Offer an explicit “Explain further” option so longer teaching is opt-in. When useful, offer a short quiz answerable with A or B. Treat the owner’s assumptions as provisional, surface uncertainty and corrections, and never replace actual verification with a quiz or claim understanding that was not demonstrated.
+
 ## 17. Engineering-oriented prompt design
 
 Every significant implementation instruction must identify the user story, objective, requirement IDs/context, approved architecture and patterns, relevant modules, component responsibilities, inputs/outputs, functional and technical requirements, constraints, exclusions, error handling, acceptance criteria and verification. Do not prescribe files or APIs that have not been inspected. Preserve architecture and shared components. Avoid broad uncontrolled prompts.
@@ -347,7 +351,7 @@ Approved requirements and acceptance criteria satisfied; relevant automated chec
 
 ## 31. AI implementation report
 
-Report objective, changes and rationale, files affected, decisions made without explicit guidance, tests executed and actual results, code review findings, remediation, risks, blockers, limitations, pending manual verification, current status and recommended next action. Distinguish implementation, verification, approval and deployment.
+Report objective, changes and rationale, files affected, decisions made without explicit guidance, tests executed and actual results, code review findings, remediation, risks, blockers, limitations, pending manual verification, current status and recommended next action. Start with the concise learning-oriented phase handoff described in section 16, then offer optional deeper explanation or an A/B quiz. Distinguish implementation, verification, approval and deployment.
 
 ## 32. Master initialization directive
 
