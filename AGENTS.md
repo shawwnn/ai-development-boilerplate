@@ -1,7 +1,7 @@
 # Repository Instructions
 
 This repository is a reusable AI-assisted software engineering boilerplate. Read this file first, then read
-`PROJECT-RECIPE.md` and the relevant project documents before making changes.
+`PROJECT-RECIPE.md`, `Handoff.md` and the relevant project documents before making changes.
 
 ## Authority and working context
 
@@ -48,6 +48,17 @@ This repository is a reusable AI-assisted software engineering boilerplate. Read
 10. End each implementation phase with a concise learning-oriented handoff: recap the change, explain key jargon,
     architecture and approach briefly, and offer “Explain further” or an optional A/B quiz.
 
+## Agent handoff and documentation records
+
+- `Handoff.md` is the agent-facing current-work record. Every agent must read it before acting and update it with a
+  concise report of the latest completed work, files changed, verification, current status, blockers or risks and the
+  next action before handing work to another agent or ending an implementation phase.
+- `docs/CHANGELOG.md` is the human-facing project history. Keep it updated for every change, but do not use it as a
+  substitute for the operational handoff in `Handoff.md`.
+- Every bug fix or error resolution must have one searchable entry under `docs/bug-fixes/`. Record the specific
+  problem, reason or root cause, fix, affected files, verification, status and related records. Use the library
+  instructions and template there; do not invent an entry for a bug that was not actually investigated or fixed.
+
 ## Reusable implementation guardrails
 
 - Prefer cohesive files of 150–200 physical lines; explain files over 250 lines. Prefer functions of about 30 lines.
@@ -79,3 +90,5 @@ approved phase. Before reporting that phase complete, follow the approved commit
 - Security, privacy, secrets, dependencies, access, CI/CD or incidents: `SECURITY.md`.
 - Deferred or out-of-scope work: `DEFERRED-SCOPE.md`.
 - Current requirements, plans, decisions, implementation status and evidence: the relevant files under `docs/`.
+- Agent handoff: read and update `Handoff.md` for current work status and next action.
+- Bug-fix library: read `docs/bug-fixes/README.md` and use `docs/bug-fixes/BUG-FIX-TEMPLATE.md` for each fix.

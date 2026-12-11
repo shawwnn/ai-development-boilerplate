@@ -128,7 +128,13 @@ Establish Git, remote repository, README.md, AGENTS.md, PROJECT-RECIPE.md, .giti
 
 ## 16. Context engineering
 
-Persist approved objectives, requirements, architecture, conventions, ADRs, plans, current status, completed/pending tasks, known issues and verification evidence in repository documentation. Keep AGENTS.md concise and link to relevant documents. Load only relevant context for each task. Start fresh AI conversations for major phases when useful; maintain session handoffs with current branch, work status, decisions, blockers, verification and next action. Treat repository evidence as authoritative for implementation state, not conversation claims.
+Persist approved objectives, requirements, architecture, conventions, ADRs, plans, current status, completed/pending
+tasks, known issues and verification evidence in repository documentation. Keep AGENTS.md concise and link to relevant
+documents. Load only relevant context for each task. Start fresh AI conversations for major phases when useful. Treat
+`Handoff.md` as the agent-facing session handoff: read it before acting and update it with current work, decisions,
+blockers, verification and next action. Treat `docs/CHANGELOG.md` as the human-facing project history, not as a
+substitute for the operational handoff. Record each actual bug fix or error resolution as a searchable entry under
+`docs/bug-fixes/`. Treat repository evidence as authoritative for implementation state, not conversation claims.
 
 ### Learning-oriented phase handoffs
 
@@ -223,6 +229,7 @@ Create only applicable documents; combine them for smaller projects. Suggested s
 
 ```text
 AGENTS.md
+Handoff.md
 README.md
 PROJECT-RECIPE.md
 DEFERRED-SCOPE.md
@@ -243,8 +250,8 @@ docs/
   TESTING.md
   SECURITY.md
   DEPLOYMENT.md
-  SESSION-HANDOFF.md
   CHANGELOG.md
+  bug-fixes/
   CASE-STUDIES.md
 ```
 

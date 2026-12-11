@@ -18,6 +18,27 @@ Record actual checks for each phase. Do not claim a check that was not run.
 
 ## Initial verification
 
+### 2026-12-11 [CHANGE-013] — Separate agent handoffs from human change history and add bug-fix records
+
+- User story: US-013
+- Scope: Add an explicit agent-facing `Handoff.md` route, distinguish it from the human-facing changelog, and create a
+  searchable `docs/bug-fixes` library with reusable entry guidance.
+- Commands and checks:
+  - `git diff --check` — passed
+  - `bash -n scripts/validate-governance.sh` — passed
+  - `bash scripts/validate-governance.sh` — passed
+  - `test -f Handoff.md && test -f docs/bug-fixes/README.md && test -f docs/bug-fixes/BUG-FIX-TEMPLATE.md` — passed
+- Manual checks and evidence: Confirmed `AGENTS.md` tells agents to read and update `Handoff.md`, identifies
+  `docs/CHANGELOG.md` as human-facing, and requires one bug-fix entry per actual bug or error resolution. Confirmed
+  `docs/bug-fixes/README.md` provides searchable naming and indexing guidance and `BUG-FIX-TEMPLATE.md` requires the
+  specific problem, reason or root cause, fix, affected files, verification and status. Confirmed
+  `PROJECT-RECIPE.md` and `README.md` route the new handoff and bug-fix library structure for future projects.
+- Findings and remediation: No findings.
+- Remaining risks: The bug-fix index has no entries yet because no specific bug was fixed in this documentation phase;
+  future agents must keep `Handoff.md` current and add entries for actual fixes.
+- Reviewer / approval: Owner requested the documentation change; commit, push and deployment approval were not requested.
+- Status: Verified
+
 ### 2026-12-11 [CHANGE-012] — Make agent safety and challenge rules explicit
 
 - User story: US-012

@@ -21,6 +21,28 @@ This is the canonical change log for projects created from this boilerplate. Eve
 
 ## Version history
 
+### 2026-12-11 [CHANGE-013] — Separate agent handoffs from human change history and add bug-fix records
+
+- User story: US-013 — Separate agent handoffs from human change history and add bug-fix records.
+- Change type: Documentation
+- Scope and summary: Added `Handoff.md` as the agent-facing current-work record and explicitly distinguished it from
+  the human-facing `docs/CHANGELOG.md`. Added `docs/bug-fixes/` as a searchable wiki-style library with entry rules and
+  a reusable template for recording specific bugs, reasons, fixes and verification evidence.
+- Principle / requirement IDs: Context engineering, single source of truth, documentation routing,
+  evidence-based verification, maintainability, user-story traceability
+- Files and components: `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `Handoff.md`, `docs/bug-fixes/`, `docs/USER-STORIES.md`,
+  `docs/CHANGELOG.md`, `docs/VERIFICATION.md`
+- Estimated changed physical lines: Documentation-only change; implementation source-code phase target is not applicable.
+- Local commit:
+- Remote branch / pull request:
+- Verification and evidence: `git diff --check`, `bash -n scripts/validate-governance.sh` and
+  `bash scripts/validate-governance.sh` passed; manual documentation review is recorded in
+  `docs/VERIFICATION.md` CHANGE-013.
+- Deployment: Not applicable; documentation-only governance update
+- Status: Verified
+- Risks, limitations and follow-up: The bug-fix index is initially empty; future agents must add and index one entry
+  for each actual bug fix or error resolution.
+
 ### 2026-12-11 [CHANGE-012] — Make agent safety and challenge rules explicit
 
 - User story: US-012 — Make agent safety and challenge rules explicit.
