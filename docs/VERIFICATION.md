@@ -18,6 +18,20 @@ Record actual checks for each phase. Do not claim a check that was not run.
 
 ## Initial verification
 
+### 2026-12-10 [CHANGE-010] — Refactor agent instructions into a concise entry point
+
+- User story: US-010
+- Scope: Refactor `AGENTS.md` into a concise enforcement map without removing mandatory governance controls or detailed methodology from `PROJECT-RECIPE.md`.
+- Commands and checks:
+  - `git diff --check` — passed
+  - `bash -n scripts/validate-governance.sh` — passed
+  - `bash scripts/validate-governance.sh` — passed
+- Manual checks and evidence: Compared the old and new `AGENTS.md`; confirmed read order, story-first workflow, phase target and exceptions, 120-character limit and exceptions, changelog and verification records, diff review, approval gates, handoff requirement, traceability, extensible-principle procedure and document routing remain represented. Confirmed detailed policy remains in `PROJECT-RECIPE.md`.
+- Findings and remediation: The original mixed policy was reorganized into authority, workflow, guardrails, traceability and routing sections. No application code or methodology source was changed.
+- Remaining risks: The concise file depends on agents reading the referenced recipe and routed documents; section references should be reviewed if the recipe is reorganized.
+- Reviewer / approval: Refactor requested by the project owner; commit, push and deployment approval were not requested.
+- Status: Verified
+
 ### 2026-12-10 [CHANGE-009] — Add concise learning-oriented phase handoffs
 
 - User story: US-009

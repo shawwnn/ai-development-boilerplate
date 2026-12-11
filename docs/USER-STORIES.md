@@ -62,6 +62,20 @@ Record the intent behind every change and link it to requirements, principles, c
 - Deployment status: Not applicable; documentation-only governance update
 - Status: In progress
 
+### [US-010] Keep agent instructions concise without losing governance
+
+- As the project owner, I want `AGENTS.md` to be a concise enforcement map, so that agents load the right rules without maintaining duplicated methodology.
+- Context and problem: `AGENTS.md` is short but combines routing, workflow, implementation standards, traceability, approvals and delivery policy. The detailed rules already belong in `PROJECT-RECIPE.md`; the entry point should preserve critical controls while reducing duplication and ambiguity.
+- Applicable principles: Context engineering, single source of truth, documentation routing, phase-gated delivery, evidence-based verification
+- Acceptance criteria: `AGENTS.md` clearly states authority and read order; preserves mandatory workflow, phase-size and readability guardrails, traceability, approvals, learning-oriented handoffs and document routing; points detailed policy to `PROJECT-RECIPE.md` without weakening it; no critical governance requirement is silently removed; validator and diff checks pass.
+- Scope and exclusions: Refactor the repository instruction entry point and update its governance records. Do not remove or materially rewrite methodology from `PROJECT-RECIPE.md`, alter application code, commit, push or deploy.
+- Files or components: `AGENTS.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`
+- Local commit:
+- Remote branch / pull request:
+- Verification evidence: `docs/VERIFICATION.md` CHANGE-010; `git diff --check`, `bash -n scripts/validate-governance.sh` and `bash scripts/validate-governance.sh` passed; mandatory controls and routing reviewed against the prior file and `PROJECT-RECIPE.md`.
+- Deployment status: Not applicable; documentation-only governance update
+- Status: Verified
+
 ### [US-005] Route design work to a dedicated guidance document
 
 - As the project owner, I want design guidance separated from general agent instructions, so that design principles are easier to maintain and reliably loaded for design-related work.

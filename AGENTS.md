@@ -1,35 +1,64 @@
 # Repository Instructions
 
-This repository is a reusable AI-assisted software engineering boilerplate. Read this file first, then read `PROJECT-RECIPE.md` and the relevant documents in `docs/` before making changes.
+This repository is a reusable AI-assisted software engineering boilerplate. Read this file first, then read
+`PROJECT-RECIPE.md` and the relevant project documents before making changes.
 
-## Mandatory change workflow
+## Authority and working context
 
-1. Create or update a user story in `docs/USER-STORIES.md` before changing files.
-2. Identify the applicable principle, requirement, phase, risks and acceptance criteria.
-3. Inspect the repository and preserve unrelated work.
-4. Target approximately 50 changed source-code lines per implementation phase. If the work exceeds that target, stop at a clean working boundary and continue in another phase. The target is not a hard ceiling: document justified cohesion or atomicity exceptions, and never minify, pad or artificially split work to game it.
-5. Keep human-written source code readable, formatted, syntactically valid and within a 120-character maximum line width. Document justified exceptions for generated files, lockfiles, snapshots, migrations and vendor code.
+- `PROJECT-RECIPE.md` is the authoritative methodology; do not duplicate its detailed rules here.
+- Repository documents contain project-specific requirements, decisions, records and verification evidence.
+- Inspect the actual repository and working tree before acting. Preserve unrelated user changes.
+- Distinguish confirmed facts, assumptions, recommendations, implementation, verification, approval and deployment.
+- Never claim an API, capability, test, review or result that was not actually verified.
+
+## Required change workflow
+
+1. Before changing any file, create or update a story in `docs/USER-STORIES.md`.
+2. Identify the applicable requirements, principles, phase, risks, scope, exclusions and acceptance criteria.
+3. Plan proportionate, incremental work. For feature work, follow the recipe's branch, architecture, reuse and
+   phase-gate rules.
+4. Implement readable, formatted, syntactically valid code within the repository's 120-character source limit;
+   document exceptions for generated files, lockfiles, snapshots, migrations and vendor code.
+5. Target approximately 50 changed source-code lines per implementation phase. Continue at a clean boundary when larger;
+   document justified cohesion or atomicity exceptions. Never minify, pad or artificially split work to meet the target.
 6. Update `docs/CHANGELOG.md` for every documentation, code, configuration, security, branch, commit or feature change.
-7. Run the relevant checks and record actual results in `docs/VERIFICATION.md` or the implementation record.
-8. Review the diff and changelog before reporting completion.
-9. Obtain explicit approval before committing, pushing or deploying.
-10. End every implementation phase with a concise, learning-oriented handoff: recap what changed, briefly explain key jargon, architecture and approach, and offer “Explain further” or an optional A/B quiz instead of defaulting to a long explanation. Surface uncertainty and questionable assumptions; never claim understanding or verification that did not occur.
+7. Run relevant checks and record actual commands, results, findings, risks and manual evidence in
+   `docs/VERIFICATION.md` or the implementation record.
+8. Review the actual diff and changelog before reporting completion. Resolve blocking findings and disclose limitations.
+9. Do not commit, push or deploy without explicit approval. Before reporting an approved change complete, verify the
+   records, create the complete local commit, push the approved commit to the configured remote, and record deployment
+   evidence or that deployment is not applicable.
+10. End each implementation phase with a concise learning-oriented handoff: recap the change, explain key jargon,
+    architecture and approach briefly, and offer “Explain further” or an optional A/B quiz.
 
-## Extensible principles
+## Reusable implementation guardrails
 
-Treat `PROJECT-RECIPE.md` as the methodology source of truth. When adding a new principle, give it a stable ID, define its intent, applicability, required evidence, verification method and exceptions. Update the README index and relevant templates without duplicating the full principle unnecessarily.
+- Prefer cohesive files of 150–200 physical lines; explain files over 250 lines. Prefer functions of about 30 lines.
+- Components and functions need explicit inputs, outputs, errors and side effects; keep them cohesive, contract-based,
+  implementation-agnostic and reusable.
+- Split functions only when clarity improves, and use adapters when compatible contracts differ.
+- Apply the recipe's requirements, data-loading, architecture, API, security, testing, deployment, reliability and
+  maintenance controls proportionately. Relevant detail is in `PROJECT-RECIPE.md`, especially sections 6–8 and
+  18–31.
+- For new web applications, confirm the frontend choice required by recipe section 8. For UI or UX work, use the design
+  routing below. For security work, apply the security checklist rather than making unsupported security claims.
 
-When a new principle changes how an agent must plan, implement, verify, document, commit or deliver work, update this `AGENTS.md` in the same phase. Also update the relevant principle document, `docs/CHANGELOG.md`, `docs/USER-STORIES.md` and `docs/VERIFICATION.md`. Before reporting completion, verify the records, commit the complete change locally, and push the approved commit to the configured GitHub remote. If deployment is applicable, record its status and evidence; otherwise mark deployment not applicable.
+## Traceability and extensible principles
 
-Keep files cohesive and reasonably small: prefer 150–200 physical lines per file, and require an explanation for files exceeding 250 lines. Prefer functions of approximately 30 lines or fewer. Split a function only when clarity improves; extracted functions should be called by the parent when that preserves the readable control flow. Components and functions must be cohesive, contract-based, implementation-agnostic and reusable across compatible contexts, with explicit inputs, outputs, errors and side effects. Use adapters when contracts differ.
+Every change must link: user story → requirements/principles → files → phase → local commit → remote branch or
+pull request → verification → deployment, or explicitly record that deployment is not applicable.
 
-## Delivery traceability
-
-Every change must link: user story → requirements and principles → files → local commit → remote branch or pull request → verification → deployment, or explicitly record that deployment is not applicable.
+When adding a principle, give it a stable ID, intent, applicability, required evidence, verification method and
+exceptions. Update the README index and relevant templates without duplicating the full principle. If it changes how
+agents plan, implement, verify, document, commit, push or deliver work, update `AGENTS.md`, the relevant principle
+document, `PROJECT-RECIPE.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md` and `docs/VERIFICATION.md` in the same
+approved phase. Before reporting that phase complete, follow the approved commit, push and deployment record rules.
 
 ## Documentation routing
 
-- For UI, UX, visual design, responsive behavior, accessibility or design-system work, read `docs/DESIGN.md` before planning or changing files.
-- For the overall engineering methodology, read `PROJECT-RECIPE.md`.
-- For security work, read `SECURITY.md`.
-- For deferred or out-of-scope work, read `DEFERRED-SCOPE.md`.
+- Overall methodology, lifecycle, phase gates and records: `PROJECT-RECIPE.md`.
+- UI, UX, visual design, responsive behavior, accessibility or design systems: read `docs/DESIGN.md` before planning
+  or changing files.
+- Security, privacy, secrets, dependencies, access, CI/CD or incidents: `SECURITY.md`.
+- Deferred or out-of-scope work: `DEFERRED-SCOPE.md`.
+- Current requirements, plans, decisions, implementation status and evidence: the relevant files under `docs/`.

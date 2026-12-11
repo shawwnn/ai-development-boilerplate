@@ -21,6 +21,21 @@ This is the canonical change log for projects created from this boilerplate. Eve
 
 ## Version history
 
+### 2026-12-10 [CHANGE-010] — Refactor agent instructions into a concise entry point
+
+- User story: US-010 — Keep agent instructions concise without losing governance.
+- Change type: Documentation
+- Scope and summary: Refactored `AGENTS.md` into a concise enforcement and routing map. Preserved mandatory workflow, phase sizing, readability, traceability, approvals, learning-oriented handoffs and document routing while keeping detailed methodology in `PROJECT-RECIPE.md`.
+- Principle / requirement IDs: Context engineering, single source of truth, documentation routing, phase-gated delivery, evidence-based verification
+- Files and components: `AGENTS.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`
+- Estimated changed physical lines: 64 lines in `AGENTS.md`; documentation and record changes are not implementation source code.
+- Local commit:
+- Remote branch / pull request:
+- Verification and evidence: `git diff --check`, `bash -n scripts/validate-governance.sh` and `bash scripts/validate-governance.sh` passed; controls and routing reviewed against the prior file and `PROJECT-RECIPE.md`; recorded in `docs/VERIFICATION.md` CHANGE-010.
+- Deployment: Not applicable; documentation-only governance update
+- Status: Verified
+- Risks, limitations and follow-up: Detailed methodology remains intentionally delegated to `PROJECT-RECIPE.md`; future changes to that authority should update routing references if its section structure changes.
+
 ### 2026-12-10 [CHANGE-009] — Add concise learning-oriented phase handoffs
 
 - User story: US-009 — Make implementation handoffs concise and teachable.
