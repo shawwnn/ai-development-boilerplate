@@ -99,9 +99,9 @@ Record the intent behind every change and link it to requirements, principles, c
 - Acceptance criteria: `AGENTS.md` has a dedicated hard-rules section; database/schema/data or other externally state-changing work requires explicit owner permission and a concrete plan before execution; destructive or irreversible actions require the same safeguards; agents must push back on incorrect, unsafe or materially ambiguous requests, explain the concern and ask for clarification rather than silently guessing; commit, push, merge and deployment remain approval-gated; verification claims are evidence-based.
 - Scope and exclusions: Update the concise agent entry point and its governance records. Do not change the detailed recipe, application code, database state, remote history or deployment behavior beyond the requested local commit and push workflow.
 - Files or components: `AGENTS.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`
-- Local commit:
-- Remote branch / pull request:
-- Verification evidence: `docs/VERIFICATION.md` CHANGE-012; `git diff --check`, governance validation, manual policy review, commit, push and remote synchronization checks.
+- Local commit: `6727c48`
+- Remote branch / pull request: Pending push to `main` → `origin/main`
+- Verification evidence: `docs/VERIFICATION.md` CHANGE-012; whitespace, governance, staged-diff and manual policy checks passed; push and final remote synchronization remain pending.
 - Deployment status: Not applicable; documentation-only governance update
 - Status: In progress
 

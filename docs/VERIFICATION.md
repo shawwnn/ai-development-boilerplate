@@ -24,16 +24,19 @@ Record actual checks for each phase. Do not claim a check that was not run.
 - Scope: Add explicit non-negotiable rules for database and shared-state changes, destructive actions, pushback,
   clarification, Git operations and evidence-backed reporting.
 - Commands and checks:
-  - `git diff --check` — pending
-  - `bash -n scripts/validate-governance.sh` — pending
-  - `bash scripts/validate-governance.sh` — pending
-  - `git diff --cached --check` — pending
-  - `git commit` — pending owner-approved operation
+  - `git diff --check` — passed
+  - `bash -n scripts/validate-governance.sh` — passed
+  - `bash scripts/validate-governance.sh` — passed
+  - `git diff --cached --check` — passed
+  - `git commit -m "docs: add hard agent safety rules"` — passed; implementation commit `6727c48`
   - `git push origin main` — pending owner-approved operation
-  - `git fetch origin main` and remote synchronization check — pending
-- Manual checks and evidence: Pending final review of the hard-rules wording, affected-file diff, preserved unrelated
-  changes, local commit and `origin/main` state.
-- Findings and remediation: Pending.
+  - `git fetch origin main` — passed; local `HEAD` and `origin/main` matched at `823b679` before this commit, so no
+    merge was required
+  - Remote synchronization check — pending until push
+- Manual checks and evidence: Reviewed the staged diff; confirmed the hard-rules wording covers database/shared-state
+  approval and planning, destructive-action safeguards, constructive pushback, clarification, Git approval gates and
+  evidence-backed reporting. Preserved the existing case-study documentation and left `.DS_Store` unstaged.
+- Findings and remediation: No findings.
 - Remaining risks: The rules require project-specific plans and approvals for actual database, security, destructive or
   deployment work; this documentation change does not perform any such operation.
 - Reviewer / approval: Owner requested the policy update and explicitly requested local push and merge with `origin/main`.
