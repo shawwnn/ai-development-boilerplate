@@ -29,10 +29,10 @@ Record actual checks for each phase. Do not claim a check that was not run.
   - `bash scripts/validate-governance.sh` — passed
   - `git diff --cached --check` — passed
   - `git commit -m "docs: add hard agent safety rules"` — passed; implementation commit `6727c48`
-  - `git push origin main` — pending owner-approved operation
+  - `git push origin main` — passed; `main` advanced from `823b679` to `0cda01f` on `origin/main`
   - `git fetch origin main` — passed; local `HEAD` and `origin/main` matched at `823b679` before this commit, so no
     merge was required
-  - Remote synchronization check — pending until push
+  - Remote synchronization check — pending final traceability-record push
 - Manual checks and evidence: Reviewed the staged diff; confirmed the hard-rules wording covers database/shared-state
   approval and planning, destructive-action safeguards, constructive pushback, clarification, Git approval gates and
   evidence-backed reporting. Preserved the existing case-study documentation and left `.DS_Store` unstaged.
@@ -40,7 +40,7 @@ Record actual checks for each phase. Do not claim a check that was not run.
 - Remaining risks: The rules require project-specific plans and approvals for actual database, security, destructive or
   deployment work; this documentation change does not perform any such operation.
 - Reviewer / approval: Owner requested the policy update and explicitly requested local push and merge with `origin/main`.
-- Status: Pending
+- Status: In progress
 
 ### 2026-12-11 [CHANGE-011] — Add client-friendly case-study writing instruction
 

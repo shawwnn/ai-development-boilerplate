@@ -20,6 +20,20 @@ Record the intent behind every change and link it to requirements, principles, c
 
 ## Active stories
 
+### [US-013] Separate agent handoffs from human change history and add bug-fix records
+
+- As the project owner, I want agents to read and maintain an explicit `Handoff.md` while keeping `CHANGELOG.md` human-facing, so that agents can resume work reliably without confusing operational context with project history.
+- Context and problem: The repository needs a durable agent handoff and a searchable wiki-style library for bug-fix decisions. Existing `docs` content does not yet include a dedicated `docs/bug-fixes` directory.
+- Applicable principles: Context engineering, single source of truth, documentation routing, evidence-based verification, maintainability, user-story traceability
+- Acceptance criteria: `AGENTS.md` explicitly routes agents to `Handoff.md`; the guidance distinguishes `Handoff.md` as agent-facing and `docs/CHANGELOG.md` as human-facing; agents are required to record their latest work in the handoff; `docs/bug-fixes/` exists with searchable entry guidance and a reusable template requiring the bug or error, fix, reason, evidence and status; governance records are updated.
+- Scope and exclusions: Documentation and agent-governance guidance only. Do not invent a historical bug-fix entry, commit, push or deploy.
+- Files or components: `AGENTS.md`, `Handoff.md`, `docs/bug-fixes/README.md`, `docs/bug-fixes/BUG-FIX-TEMPLATE.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`
+- Local commit:
+- Remote branch / pull request:
+- Verification evidence: `docs/VERIFICATION.md` CHANGE-013; documentation structure, wording, whitespace and governance validation reviewed.
+- Deployment status: Not applicable; documentation-only governance update
+- Status: In progress
+
 ### [US-001] Establish scalable project governance
 
 - As the project owner, I want local agent instructions and traceability templates, so that new projects consistently apply my engineering principles.
@@ -99,11 +113,11 @@ Record the intent behind every change and link it to requirements, principles, c
 - Acceptance criteria: `AGENTS.md` has a dedicated hard-rules section; database/schema/data or other externally state-changing work requires explicit owner permission and a concrete plan before execution; destructive or irreversible actions require the same safeguards; agents must push back on incorrect, unsafe or materially ambiguous requests, explain the concern and ask for clarification rather than silently guessing; commit, push, merge and deployment remain approval-gated; verification claims are evidence-based.
 - Scope and exclusions: Update the concise agent entry point and its governance records. Do not change the detailed recipe, application code, database state, remote history or deployment behavior beyond the requested local commit and push workflow.
 - Files or components: `AGENTS.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`
-- Local commit: `6727c48`
-- Remote branch / pull request: Pending push to `main` → `origin/main`
-- Verification evidence: `docs/VERIFICATION.md` CHANGE-012; whitespace, governance, staged-diff and manual policy checks passed; push and final remote synchronization remain pending.
+- Local commits: `6727c48`, `0cda01f`
+- Remote branch / pull request: `main` → `origin/main` (no pull request)
+- Verification evidence: `docs/VERIFICATION.md` CHANGE-012; whitespace, governance, staged-diff, manual policy, push and final remote synchronization checks passed.
 - Deployment status: Not applicable; documentation-only governance update
-- Status: In progress
+- Status: Verified
 
 ### [US-005] Route design work to a dedicated guidance document
 
