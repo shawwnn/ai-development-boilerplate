@@ -26,10 +26,13 @@ Record actual checks for each phase. Do not claim a check that was not run.
   - `git diff --check` — passed
   - `bash -n scripts/validate-governance.sh` — passed
   - `bash scripts/validate-governance.sh` — passed
+  - `git rev-parse HEAD` — passed; implementation commit `6b53d76`
+  - `git ls-remote origin refs/heads/main` — passed; `origin/main` matched `6b53d76`
+  - `git diff --quiet HEAD origin/main` — passed; local and remote trees matched after the implementation push
 - Manual checks and evidence: Compared the old and new `AGENTS.md`; confirmed read order, story-first workflow, phase target and exceptions, 120-character limit and exceptions, changelog and verification records, diff review, approval gates, handoff requirement, traceability, extensible-principle procedure and document routing remain represented. Confirmed detailed policy remains in `PROJECT-RECIPE.md`.
 - Findings and remediation: The original mixed policy was reorganized into authority, workflow, guardrails, traceability and routing sections. No application code or methodology source was changed.
 - Remaining risks: The concise file depends on agents reading the referenced recipe and routed documents; section references should be reviewed if the recipe is reorganized.
-- Reviewer / approval: Refactor requested by the project owner; commit, push and deployment approval were not requested.
+- Reviewer / approval: Owner approved local commit `6b53d76` and push to `origin/main`; deployment is not applicable.
 - Status: Verified
 
 ### 2026-12-10 [CHANGE-009] — Add concise learning-oriented phase handoffs

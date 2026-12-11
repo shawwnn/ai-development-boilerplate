@@ -29,8 +29,8 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - Principle / requirement IDs: Context engineering, single source of truth, documentation routing, phase-gated delivery, evidence-based verification
 - Files and components: `AGENTS.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`
 - Estimated changed physical lines: 64 lines in `AGENTS.md`; documentation and record changes are not implementation source code.
-- Local commit:
-- Remote branch / pull request:
+- Local commit: `6b53d76`
+- Remote branch / pull request: `main` → `origin/main`
 - Verification and evidence: `git diff --check`, `bash -n scripts/validate-governance.sh` and `bash scripts/validate-governance.sh` passed; controls and routing reviewed against the prior file and `PROJECT-RECIPE.md`; recorded in `docs/VERIFICATION.md` CHANGE-010.
 - Deployment: Not applicable; documentation-only governance update
 - Status: Verified

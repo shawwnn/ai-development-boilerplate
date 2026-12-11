@@ -70,11 +70,25 @@ Record the intent behind every change and link it to requirements, principles, c
 - Acceptance criteria: `AGENTS.md` clearly states authority and read order; preserves mandatory workflow, phase-size and readability guardrails, traceability, approvals, learning-oriented handoffs and document routing; points detailed policy to `PROJECT-RECIPE.md` without weakening it; no critical governance requirement is silently removed; validator and diff checks pass.
 - Scope and exclusions: Refactor the repository instruction entry point and update its governance records. Do not remove or materially rewrite methodology from `PROJECT-RECIPE.md`, alter application code, commit, push or deploy.
 - Files or components: `AGENTS.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`
-- Local commit:
-- Remote branch / pull request:
+- Local commit: `6b53d76`
+- Remote branch / pull request: `main` → `origin/main`
 - Verification evidence: `docs/VERIFICATION.md` CHANGE-010; `git diff --check`, `bash -n scripts/validate-governance.sh` and `bash scripts/validate-governance.sh` passed; mandatory controls and routing reviewed against the prior file and `PROJECT-RECIPE.md`.
 - Deployment status: Not applicable; documentation-only governance update
 - Status: Verified
+
+### [US-011] Standardize client-friendly case-study writing
+
+- As a project owner, I want a dedicated case-study writing instruction, so that case studies communicate value clearly to clients and HR readers without unnecessary detail.
+- Context and problem: Case studies need a consistent five-section structure and a concise opening statement in each section so readers can understand the point before reviewing evidence.
+- Applicable principles: Documentation routing, evidence-based communication, readability, maintainability, case-study traceability
+- Acceptance criteria: A dedicated instruction exists under `docs/case-studies`; it preserves the five sections Title, Problem, Solution, Outcome and Trade-off(s); every section starts with a short client- and HR-friendly TL;DR sentence; supporting detail is limited to what proves or clarifies the point; examples use evidence-based, plain language.
+- Scope and exclusions: Documentation-only guidance and traceability records. This does not rewrite existing case studies, change the engineering recipe, or create a case study from this documentation change.
+- Files or components: `docs/case-studies/WRITING-INSTRUCTIONS.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`
+- Local commit:
+- Remote branch / pull request:
+- Verification evidence: `docs/VERIFICATION.md` CHANGE-011; governance validation, whitespace validation and manual structure review passed.
+- Deployment status: Not applicable; documentation-only guidance
+- Status: In progress
 
 ### [US-005] Route design work to a dedicated guidance document
 
