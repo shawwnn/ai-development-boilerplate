@@ -33,8 +33,8 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - Files and components: `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `Handoff.md`, `docs/bug-fixes/`, `docs/USER-STORIES.md`,
   `docs/CHANGELOG.md`, `docs/VERIFICATION.md`
 - Estimated changed physical lines: Documentation-only change; implementation source-code phase target is not applicable.
-- Local commit:
-- Remote branch / pull request:
+- Local commit: `538be0a`
+- Remote branch / pull request: `main` → `origin/main` (pushed; no pull request)
 - Verification and evidence: `git diff --check`, `bash -n scripts/validate-governance.sh` and
   `bash scripts/validate-governance.sh` passed; manual documentation review is recorded in
   `docs/VERIFICATION.md` CHANGE-013.

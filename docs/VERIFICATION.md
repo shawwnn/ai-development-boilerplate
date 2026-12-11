@@ -28,6 +28,9 @@ Record actual checks for each phase. Do not claim a check that was not run.
   - `bash -n scripts/validate-governance.sh` — passed
   - `bash scripts/validate-governance.sh` — passed
   - `test -f Handoff.md && test -f docs/bug-fixes/README.md && test -f docs/bug-fixes/BUG-FIX-TEMPLATE.md` — passed
+  - `git commit -m "docs: add agent handoff and bug-fix library"` — passed; implementation commit `538be0a`
+  - `git push origin main` — passed; `main` advanced from `0490f45` to `538be0a`
+  - `git ls-remote origin refs/heads/main` — pending final traceability-record push
 - Manual checks and evidence: Confirmed `AGENTS.md` tells agents to read and update `Handoff.md`, identifies
   `docs/CHANGELOG.md` as human-facing, and requires one bug-fix entry per actual bug or error resolution. Confirmed
   `docs/bug-fixes/README.md` provides searchable naming and indexing guidance and `BUG-FIX-TEMPLATE.md` requires the
@@ -36,7 +39,7 @@ Record actual checks for each phase. Do not claim a check that was not run.
 - Findings and remediation: No findings.
 - Remaining risks: The bug-fix index has no entries yet because no specific bug was fixed in this documentation phase;
   future agents must keep `Handoff.md` current and add entries for actual fixes.
-- Reviewer / approval: Owner requested the documentation change; commit, push and deployment approval were not requested.
+- Reviewer / approval: Owner explicitly requested the local commit and merge to `origin/main`; deployment is not applicable.
 - Status: Verified
 
 ### 2026-12-11 [CHANGE-012] — Make agent safety and challenge rules explicit

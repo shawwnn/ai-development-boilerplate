@@ -28,8 +28,8 @@ Record the intent behind every change and link it to requirements, principles, c
 - Acceptance criteria: `AGENTS.md` explicitly routes agents to `Handoff.md`; the guidance distinguishes `Handoff.md` as agent-facing and `docs/CHANGELOG.md` as human-facing; agents are required to record their latest work in the handoff; `docs/bug-fixes/` exists with searchable entry guidance and a reusable template requiring the bug or error, fix, reason, evidence and status; governance records are updated.
 - Scope and exclusions: Documentation and agent-governance guidance only. Do not invent a historical bug-fix entry, commit, push or deploy.
 - Files or components: `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `Handoff.md`, `docs/bug-fixes/README.md`, `docs/bug-fixes/BUG-FIX-TEMPLATE.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`
-- Local commit:
-- Remote branch / pull request:
+- Local commit: `538be0a`
+- Remote branch / pull request: `main` → `origin/main` (pushed; no pull request)
 - Verification evidence: `docs/VERIFICATION.md` CHANGE-013; documentation structure, wording, whitespace and governance validation reviewed.
 - Deployment status: Not applicable; documentation-only governance update
 - Status: Verified
