@@ -86,8 +86,23 @@ Record the intent behind every change and link it to requirements, principles, c
 - Files or components: `docs/case-studies/WRITING-INSTRUCTIONS.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`
 - Local commit:
 - Remote branch / pull request:
-- Verification evidence: `docs/VERIFICATION.md` CHANGE-011; governance validation, whitespace validation and manual structure review passed.
+- Verification evidence: `docs/VERIFICATION.md` CHANGE-011; `git diff --check`, `bash -n scripts/validate-governance.sh` and
+  `bash scripts/validate-governance.sh` passed; manual structure review passed.
 - Deployment status: Not applicable; documentation-only guidance
+- Status: Verified
+
+### [US-012] Make agent safety and challenge rules explicit
+
+- As the project owner, I want explicit hard rules for database changes, destructive actions and questionable plans, so that agents protect shared state and surface problems before acting.
+- Context and problem: Existing methodology requires approval, evidence and constructive challenge, but the entry-point instructions should state these non-negotiable behaviors directly where agents look first.
+- Applicable principles: Human accountability, least privilege, recoverability, evidence-based verification, constructive challenge, phase-gated delivery
+- Acceptance criteria: `AGENTS.md` has a dedicated hard-rules section; database/schema/data or other externally state-changing work requires explicit owner permission and a concrete plan before execution; destructive or irreversible actions require the same safeguards; agents must push back on incorrect, unsafe or materially ambiguous requests, explain the concern and ask for clarification rather than silently guessing; commit, push, merge and deployment remain approval-gated; verification claims are evidence-based.
+- Scope and exclusions: Update the concise agent entry point and its governance records. Do not change the detailed recipe, application code, database state, remote history or deployment behavior beyond the requested local commit and push workflow.
+- Files or components: `AGENTS.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`
+- Local commit:
+- Remote branch / pull request:
+- Verification evidence: `docs/VERIFICATION.md` CHANGE-012; `git diff --check`, governance validation, manual policy review, commit, push and remote synchronization checks.
+- Deployment status: Not applicable; documentation-only governance update
 - Status: In progress
 
 ### [US-005] Route design work to a dedicated guidance document

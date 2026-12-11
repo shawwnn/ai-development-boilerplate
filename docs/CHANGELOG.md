@@ -21,6 +21,47 @@ This is the canonical change log for projects created from this boilerplate. Eve
 
 ## Version history
 
+### 2026-12-11 [CHANGE-012] — Make agent safety and challenge rules explicit
+
+- User story: US-012 — Make agent safety and challenge rules explicit.
+- Change type: Documentation
+- Scope and summary: Added a dedicated hard-rules section to `AGENTS.md`. It requires approval and a concrete plan for
+  database or shared-state changes, safeguards destructive actions, requires constructive pushback on flawed or unclear
+  plans, keeps Git and deployment actions approval-gated, and requires evidence-backed reporting.
+- Principle / requirement IDs: Human accountability, least privilege, recoverability, evidence-based verification,
+  constructive challenge, phase-gated delivery
+- Files and components: `AGENTS.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`
+- Estimated changed physical lines: Documentation-only change; implementation source-code phase target is not applicable.
+- Local commit:
+- Remote branch / pull request:
+- Verification and evidence: Pending final diff, governance validation, commit, push and remote synchronization checks.
+- Deployment: Not applicable; documentation-only governance update
+- Status: In progress
+- Risks, limitations and follow-up: The rules govern agent behavior; they do not replace project-specific database,
+  security or deployment plans.
+
+### 2026-12-11 [CHANGE-011] — Add client-friendly case-study writing instruction
+
+- User story: US-011 — Standardize client-friendly case-study writing.
+- Change type: Documentation
+- Scope and summary: Added a dedicated instruction under `docs/case-studies` for the existing five-section format. Each
+  section now starts with a short client- and HR-friendly TL;DR sentence, followed only by supporting details needed to
+  prove or clarify the point.
+- Principle / requirement IDs: Documentation routing, evidence-based communication, readability, maintainability,
+  case-study traceability
+- Files and components: `docs/case-studies/WRITING-INSTRUCTIONS.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`,
+  `docs/VERIFICATION.md`
+- Estimated changed physical lines: Documentation-only change; implementation source-code phase target is not applicable.
+- Local commit:
+- Remote branch / pull request:
+- Verification and evidence: `git diff --check`, `bash -n scripts/validate-governance.sh` and
+  `bash scripts/validate-governance.sh` passed; manual structure review confirmed the five sections and TL;DR-first
+  guidance in `docs/VERIFICATION.md` CHANGE-011.
+- Deployment: Not applicable; documentation-only guidance
+- Status: Verified
+- Risks, limitations and follow-up: No existing case-study content was rewritten; future case studies must apply this
+  instruction.
+
 ### 2026-12-10 [CHANGE-010] — Refactor agent instructions into a concise entry point
 
 - User story: US-010 — Keep agent instructions concise without losing governance.

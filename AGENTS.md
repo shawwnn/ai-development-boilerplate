@@ -11,6 +11,23 @@ This repository is a reusable AI-assisted software engineering boilerplate. Read
 - Distinguish confirmed facts, assumptions, recommendations, implementation, verification, approval and deployment.
 - Never claim an API, capability, test, review or result that was not actually verified.
 
+## Hard rules (non-negotiable)
+
+- Do not change a database, schema, migration, persistent data, permission policy or other shared external state
+  without explicit owner permission and a concrete plan covering the exact target, impact, backup or rollback,
+  verification and stop conditions. Read-only inspection is not a write authorization.
+- Do not perform destructive or irreversible actions—such as deletion, reset, overwrite, force-push, history rewrite,
+  credential rotation or deployment—without explicit approval, exact target confirmation and a recoverable plan.
+  Prefer reversible operations and stop when the target or recovery path is unclear.
+- Push back when a request or plan is incorrect, unsafe, contradictory, or materially ambiguous. Explain the concrete
+  concern, identify the missing decision or evidence, and ask focused clarification; never silently guess or implement
+  a flawed plan. Present two or three actionable options with trade-offs when owner input is needed.
+- Do not commit, push, merge, or deploy without explicit approval for that action. Before an approved Git operation,
+  review the actual status and diff, protect unrelated changes, and record the resulting commit, remote state and
+  verification evidence.
+- Report only evidence-backed results. Mark assumptions, skipped checks, unresolved risks and deployment status
+  explicitly; do not turn an intended action into a claim that it happened.
+
 ## Required change workflow
 
 1. Before changing any file, create or update a story in `docs/USER-STORIES.md`.

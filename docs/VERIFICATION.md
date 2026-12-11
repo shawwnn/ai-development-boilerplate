@@ -18,6 +18,44 @@ Record actual checks for each phase. Do not claim a check that was not run.
 
 ## Initial verification
 
+### 2026-12-11 [CHANGE-012] — Make agent safety and challenge rules explicit
+
+- User story: US-012
+- Scope: Add explicit non-negotiable rules for database and shared-state changes, destructive actions, pushback,
+  clarification, Git operations and evidence-backed reporting.
+- Commands and checks:
+  - `git diff --check` — pending
+  - `bash -n scripts/validate-governance.sh` — pending
+  - `bash scripts/validate-governance.sh` — pending
+  - `git diff --cached --check` — pending
+  - `git commit` — pending owner-approved operation
+  - `git push origin main` — pending owner-approved operation
+  - `git fetch origin main` and remote synchronization check — pending
+- Manual checks and evidence: Pending final review of the hard-rules wording, affected-file diff, preserved unrelated
+  changes, local commit and `origin/main` state.
+- Findings and remediation: Pending.
+- Remaining risks: The rules require project-specific plans and approvals for actual database, security, destructive or
+  deployment work; this documentation change does not perform any such operation.
+- Reviewer / approval: Owner requested the policy update and explicitly requested local push and merge with `origin/main`.
+- Status: Pending
+
+### 2026-12-11 [CHANGE-011] — Add client-friendly case-study writing instruction
+
+- User story: US-011
+- Scope: Add a dedicated five-section case-study writing instruction with a TL;DR-first rule and evidence-focused
+  supporting detail.
+- Commands and checks:
+  - `git diff --check` — passed
+  - `bash -n scripts/validate-governance.sh` — passed
+  - `bash scripts/validate-governance.sh` — passed
+- Manual checks and evidence: Confirmed the new file is under `docs/case-studies`, preserves Title, Problem, Solution,
+  Outcome and Trade-off(s), starts every section with a client- and HR-friendly TL;DR sentence, and limits supporting
+  details to evidence or context needed to support the point.
+- Findings and remediation:
+- Remaining risks: No existing case-study content was rewritten; future case studies must apply the instruction.
+- Reviewer / approval:
+- Status: Verified
+
 ### 2026-12-10 [CHANGE-010] — Refactor agent instructions into a concise entry point
 
 - User story: US-010
