@@ -32,11 +32,12 @@ This is the canonical change log for projects created from this boilerplate. Eve
   constructive challenge, phase-gated delivery
 - Files and components: `AGENTS.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`
 - Estimated changed physical lines: Documentation-only change; implementation source-code phase target is not applicable.
-- Local commits: `6727c48`, `0cda01f`
+- Local commits: `6727c48`, `0cda01f`, `a9fe331`
 - Remote branch / pull request: `main` → `origin/main` (no pull request)
 - Verification and evidence: `git diff --check`, `git diff --cached --check`, `bash -n scripts/validate-governance.sh`,
   `bash scripts/validate-governance.sh` and the staged-diff review passed. `git fetch origin main` passed before the
-  change; local `HEAD` and `origin/main` matched at `823b679`, so no merge was required. `git push origin main` passed.
+  change; local `HEAD` and `origin/main` matched at `823b679`, so no merge was required. `git push origin main` and
+  the post-push remote-equality check passed.
 - Deployment: Not applicable; documentation-only governance update
 - Status: Verified
 - Risks, limitations and follow-up: The rules govern agent behavior; they do not replace project-specific database,
