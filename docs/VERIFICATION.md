@@ -19,6 +19,24 @@ Record actual checks for each phase. Do not claim a check that was not run.
 
 ## Initial verification
 
+### 2026-12-18 [CHANGE-017] — Ignore macOS Finder metadata
+
+- User story: US-017
+- Scope: Add a repository ignore rule for `.DS_Store` and verify Git behavior.
+- Applicable principle / requirement IDs: Recipe sections 15 and 23, focused repository maintenance.
+- Commands and checks:
+  - `git check-ignore -v .DS_Store docs/.DS_Store nested/folder/.DS_Store` — passed for all three paths.
+  - `git ls-files -- '.DS_Store' ':(glob)**/.DS_Store'` — passed; no tracked matches.
+  - `git status --short --ignored` — confirmed the local `.DS_Store` is ignored.
+  - `git diff --check` — passed.
+  - `bash -n scripts/validate-governance.sh` — passed.
+  - `bash scripts/validate-governance.sh` — passed.
+- Manual checks and evidence: Git reported the root file untracked and `git ls-files` found no tracked `.DS_Store`.
+- Findings and remediation: The repository had no `.gitignore`; add a rule matching the filename at any depth.
+- Remaining risks: Ignore rules do not affect already tracked files.
+- Reviewer / approval: Owner requested the commit and push to `origin/main`.
+- Status: Verified locally; commit and push approved.
+
 ### 2026-12-18 [CHANGE-016] — Add MVP and technology stack review record
 
 - User story: US-016

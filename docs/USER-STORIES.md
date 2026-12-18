@@ -20,6 +20,20 @@ Record the intent behind every change and link it to requirements, principles, c
 
 ## Active stories
 
+### [US-017] Ignore macOS Finder metadata
+
+- As the repository owner, I want `.DS_Store` ignored so Finder metadata stays out of Git changes.
+- Context and problem: The root `.DS_Store` is untracked and the repository has no `.gitignore`.
+- Applicable principles: Proportionate repository maintenance and focused Git changes from recipe sections 15 and 23.
+- Acceptance criteria: Ignore `.DS_Store` at any depth, verify root and nested paths with Git, and preserve local files.
+- Scope and exclusions: Add the ignore rule and update records. No deletion, history rewrite or other ignore rules.
+- Files or components: `.gitignore`, `Handoff.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`.
+- Local commit: Owner approved commit and push to `origin/main`; hash pending.
+- Remote branch / pull request: `main` → `origin/main`, fast-forward push approved.
+- Verification evidence: `docs/VERIFICATION.md` CHANGE-017, Git ignore and governance checks passed.
+- Deployment status: Not applicable.
+- Status: Verified locally; owner approved commit and push.
+
 ### [US-016] Track the MVP stack and learning checkpoints
 
 - As the project owner, I want one current stack and MVP learning record with a 15-day review cadence, so agents and I

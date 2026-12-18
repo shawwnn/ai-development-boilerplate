@@ -21,6 +21,22 @@ This is the canonical change log for projects created from this boilerplate. Eve
 
 ## Version history
 
+### 2026-12-18 [CHANGE-017] — Ignore macOS Finder metadata
+
+- User story: US-017 — Keep `.DS_Store` out of Git changes.
+- Change type: Configuration
+- Scope and summary: Added a repository `.gitignore` rule for `.DS_Store` at any depth. Local files are preserved.
+- Principle / requirement IDs: Recipe sections 15 and 23, focused repository maintenance.
+- Files and components: `.gitignore`, `Handoff.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`,
+  `docs/VERIFICATION.md`.
+- Estimated changed physical lines: Two configuration lines; no application source changed.
+- Local commit: Owner approved; hash pending.
+- Remote branch / pull request: `main` → `origin/main`, fast-forward push approved.
+- Verification and evidence: See `docs/VERIFICATION.md` CHANGE-017.
+- Deployment: Not applicable.
+- Status: Verified locally; commit and push approved.
+- Risks, limitations and follow-up: Ignore rules do not affect files already tracked. No tracked `.DS_Store` was found.
+
 ### 2026-12-18 [CHANGE-016] — Add MVP and technology stack review record
 
 - User story: US-016 — Track the MVP stack and learning checkpoints.
