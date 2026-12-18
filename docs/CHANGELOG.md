@@ -21,6 +21,25 @@ This is the canonical change log for projects created from this boilerplate. Eve
 
 ## Version history
 
+### 2026-12-18 [CHANGE-021] — Simplify agent instructions
+
+- User story: US-021 — Make agent guidance easier to load and follow.
+- Change type: Documentation
+- Scope and summary: Reduced `AGENTS.md` from 106 to 55 lines and routed detailed guidance by task. Aligned
+  the recipe, feature policy, handoff and README with contextual reading. Moved principle-extension rules to recipe
+  section 27.
+- Principle / requirement IDs: DP-01, DP-02, FI-01 and recipe sections 3, 16, 20 and 27.
+- Files and components: `AGENTS.md`, `PROJECT-RECIPE.md`, `docs/FEATURE-IMPLEMENTATION.md`, `README.md`,
+  `Handoff.md` and the story, changelog and verification records.
+- Estimated changed physical lines: Documentation only. No application source changed.
+- Local commit: Authorized and pending.
+- Remote branch / pull request: Owner authorized a fast-forward push from `main` to `origin/main`. No pull request.
+- Verification and evidence: See CHANGE-021 in `docs/VERIFICATION.md`.
+- Deployment: Not applicable.
+- Status: Verified.
+- Risks, limitations and follow-up: Task relevance still requires judgment. Detailed rules remain in the recipe and
+  linked documents.
+
 ### 2026-12-18 [CHANGE-020] — Rename and extend the UI design guide
 
 - User story: US-020 — Rename and extend the UI design guide.

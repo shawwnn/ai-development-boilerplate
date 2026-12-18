@@ -146,7 +146,10 @@ Challenge unsupported assumptions, explain significant trade-offs and recommend 
 ## Continue a project in a new AI conversation
 
 ```text
-Read AGENTS.md, PROJECT-RECIPE.md, SPEC.md, docs/FEATURE-IMPLEMENTATION.md and the relevant project documentation. Inspect the current repository and working tree. Identify the current phase, feature scope, completed tasks, verification evidence, blockers and next action. Continue within scope after each verified local phase; obtain separate approval for pushes and deployments.
+Read AGENTS.md and Handoff.md, then consult the relevant sections of PROJECT-RECIPE.md and project documents.
+For feature work, use docs/FEATURE-IMPLEMENTATION.md and SPEC.md as applicable. Inspect the current repository and
+working tree. Identify the current phase, feature scope, completed tasks, verification evidence, blockers and next
+action. Continue within scope after each verified local phase; obtain separate approval for pushes and deployments.
 ```
 
 ## Use the recipe in an existing project

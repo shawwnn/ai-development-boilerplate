@@ -1,7 +1,7 @@
 # Agent Handoff
 
-This is the agent-facing current-work handoff. Agents must read it after `AGENTS.md` and
-`PROJECT-RECIPE.md`, then keep it current when work is handed off or an implementation phase ends.
+This is the agent-facing current-work handoff. Agents must read it after `AGENTS.md`, consult relevant recipe
+sections and project documents, then keep it current when work is handed off or an implementation phase ends.
 
 `Handoff.md` is operational context for agents. It is not a replacement for the human-facing history in
 `docs/CHANGELOG.md`, and it must not claim verification, approval, commits or deployment that did not happen.
@@ -9,18 +9,17 @@ This is the agent-facing current-work handoff. Agents must read it after `AGENTS
 ## Current handoff
 
 - Last updated: 2026-12-18
-- Phase: US-020 / CHANGE-020 — Rename and extend the UI design guide
-- Last completed work: Renamed `docs/DESIGN.md` to `docs/UI-DESIGN.md`, added the design lifecycle and
-  optional UXPeak-inspired review guidance, and updated active routing and validation.
-- Files changed: `docs/UI-DESIGN.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`,
-  `scripts/validate-governance.sh`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `Handoff.md`.
-- Verification: Whitespace, script syntax, governance validation and a structural lifecycle and routing check
-  passed. See `docs/VERIFICATION.md` CHANGE-020.
-- Current status: Commit `5e6e740` was fast-forwarded to `origin/main` and the remote ref was confirmed.
-  This follow-up records delivery evidence. Deployment is not applicable.
-- Blockers or risks: Historical records retain the old path. Project teams must supply real research and design
-  artifacts; the community skill is an optional external reference.
-- Next action: Use `docs/UI-DESIGN.md` when planning UI or UX work and record applicable artifacts.
+- Phase: US-021 / CHANGE-021 — Simplify agent instructions
+- Last completed work: Reduced `AGENTS.md` from 106 to 55 lines and routed detailed guidance by task.
+  Aligned the recipe, feature policy, handoff and README with contextual reading.
+- Files changed: `AGENTS.md`, `PROJECT-RECIPE.md`, `docs/FEATURE-IMPLEMENTATION.md`, `README.md`,
+  `Handoff.md` and the story, changelog and verification records.
+- Verification: Whitespace, script syntax, governance validation and inline routing checks passed.
+  See `docs/VERIFICATION.md` CHANGE-021.
+- Current status: Documentation changes verified locally. The owner authorized a local commit and fast-forward
+  delivery to `origin/main`. Deployment is not applicable.
+- Blockers or risks: Agents must select relevant recipe sections and documents for each task.
+- Next action: Commit the scoped changes, push to `origin/main` and verify the remote revision.
 
 ## Handoff update format
 

@@ -19,6 +19,34 @@ Record actual checks for each phase. Do not claim a check that was not run.
 
 ## Initial verification
 
+### 2026-12-18 [CHANGE-021] — Simplify agent instructions
+
+- User story: US-021
+- Scope: Agent entry point, contextual reading instructions and supporting records.
+- Applicable principle / requirement IDs: DP-01, DP-02, FI-01 and recipe sections 3, 16, 20 and 27.
+- Commands and checks
+  - `git diff --check` — passed.
+  - `bash -n scripts/validate-governance.sh` — passed.
+  - `bash scripts/validate-governance.sh` — passed.
+  - Inline Python routing and safeguard check — passed for 17 file references, key safeguards, recipe details,
+    contextual reading instructions and 120-character line width in `AGENTS.md`.
+  - Follow-up inline Python check — passed for 17 file references, safety and routing terms, contextual reading,
+    US-021 / CHANGE-021 links and the 55-line count in the handoff and changelog.
+- Manual checks and evidence: Reviewed the diff against the original guidance. Safety and approval rules remain
+  in `AGENTS.md`. Implementation details remain in recipe section 20 and principle-extension rules in section 27.
+- Findings and remediation: The first inline width check found two long lines in `AGENTS.md`. Reflowed them and
+  reran the check successfully. Follow-up review made accessibility, security topics and error-resolution routing
+  explicit in `AGENTS.md` and corrected the recorded line count.
+- Remaining risks: A reader must judge which recipe sections apply. No runtime behavior changed.
+- Reviewer / approval: AI self-review. The owner authorized the documentation change, local commits and delivery
+  to `origin/main`.
+- Delivery plan: Push the scoped US-021 changes from local `main` to `origin/main` by normal fast-forward.
+  The preflight `git ls-remote --exit-code origin refs/heads/main` confirmed
+  `ebc841cd76e57a2089ee0cab699e727c96b46470`, matching local HEAD. Preserve this base and use an
+  owner-approved revert commit for recovery. Stop on divergence, failed checks or unrelated changes.
+  Verify the remote ref after pushing. Deployment is not applicable.
+- Status: Verified.
+
 ### 2026-12-18 [CHANGE-020] — Rename and extend the UI design guide
 
 - User story: US-020

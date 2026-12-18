@@ -20,6 +20,23 @@ Record the intent behind every change and link it to requirements, principles, c
 
 ## Active stories
 
+### [US-021] Make agent guidance easier to load and follow
+
+- As the repository owner, I want a concise `AGENTS.md`, so agents can find the rules needed for each task.
+- Context and problem: The entry point repeats recipe details and requires reading the full recipe before every change.
+- Applicable principles: DP-01, DP-02, FI-01 and recipe sections 3, 16, 20 and 27.
+- Acceptance criteria: Keep safety, approval, traceability and verification rules; route detailed guidance by task.
+  Align other mandatory reading instructions, preserve principle-extension requirements and validate active links.
+- Scope and exclusions: Documentation, governance verification and owner-authorized local commits and
+  fast-forward delivery to `origin/main`. No application changes or deployment.
+- Files or components: `AGENTS.md`, `PROJECT-RECIPE.md`, `docs/FEATURE-IMPLEMENTATION.md`, `README.md`, `Handoff.md`,
+  `docs/USER-STORIES.md`, `docs/CHANGELOG.md` and `docs/VERIFICATION.md`.
+- Local commit: Authorized and pending.
+- Remote branch / pull request: Owner authorized delivery from `main` to `origin/main`. No pull request.
+- Verification evidence: CHANGE-021 in `docs/VERIFICATION.md`; governance and routing checks passed.
+- Deployment status: Not applicable.
+- Status: Verified.
+
 ### [US-020] Rename and extend the UI design guide
 
 - As the project owner, I want a UI design lifecycle guide, so agents can plan, validate and implement interfaces

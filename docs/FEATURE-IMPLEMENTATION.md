@@ -15,8 +15,8 @@
 
 ## Execution loop
 
-1. Read `AGENTS.md`, `PROJECT-RECIPE.md`, `Handoff.md` and the relevant specifications. Inspect the working tree and
-   preserve unrelated changes. Create or update the user story before changing other files.
+1. Read `AGENTS.md` and `Handoff.md`, then consult relevant recipe sections and specifications. Inspect the working
+   tree and preserve unrelated changes. Create or update the user story before changing other files.
 2. Define the feature scope, acceptance criteria, dependencies, affected contracts, risks and a sequence of small,
    independently verifiable phases. Use a dedicated feature branch as required by the recipe.
 3. Implement one cohesive phase, targeting approximately 50 changed source-code lines. Treat this as a review target,
