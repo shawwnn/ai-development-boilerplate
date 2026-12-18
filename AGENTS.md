@@ -95,6 +95,8 @@ phase. Before reporting that phase complete, follow the applicable commit, push 
 - Continuous feature implementation, phase checks and local commits: `docs/FEATURE-IMPLEMENTATION.md`.
 - UI, UX, visual design, responsive behavior, accessibility or design systems: read `docs/DESIGN.md` before planning
   or changing files.
+- REST API design, changes or review: read `docs/API-DESIGN.md` and apply the relevant API-01 through API-08
+  checks. Record contract evidence and compatibility decisions.
 - Security, privacy, secrets, dependencies, access, CI/CD or incidents: `SECURITY.md`.
 - Deferred or out-of-scope work: `DEFERRED-SCOPE.md`.
 - Current requirements, plans, decisions, implementation status and evidence: the relevant files under `docs/`.

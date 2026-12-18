@@ -9,7 +9,7 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - User story: As a [role], I want [capability], so that [value].
 - Change type: Documentation | Code | Configuration | Security | Feature | Maintenance
 - Scope and summary:
-- Principle / requirement IDs: [cite applicable IDs such as DP-01 through DP-07]
+- Principle / requirement IDs: [cite applicable IDs such as DP-01 or API-01]
 - Files and components:
 - Estimated changed physical lines: [approximately 50 changed source-code lines per implementation phase; explain exceptions]
 - Local commit: `3607b94`
@@ -20,6 +20,24 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - Risks, limitations and follow-up:
 
 ## Version history
+
+### 2026-12-18 [CHANGE-018] — Route REST API design guidance
+
+- User story: US-018 — Route REST API design guidance.
+- Change type: Documentation
+- Scope and summary: Added API-01 through API-08 for resource routes, methods, status codes, errors, query
+  parameters, compatibility and representations. Routed agents and updated the recipe to v3.3.
+- Principle / requirement IDs: API-01 through API-08, DP-01, DP-02, recipe section 11.
+- Files and components: `docs/API-DESIGN.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `Handoff.md`,
+  `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`.
+- Estimated changed physical lines: Documentation-only; no source-code lines changed.
+- Local commit: Scoped documentation commit pending.
+- Remote branch / pull request: Owner authorized a fast-forward push to `origin/main`; no pull request.
+- Verification and evidence: See `docs/VERIFICATION.md` CHANGE-018.
+- Deployment: Not applicable.
+- Status: Verified; delivery pending.
+- Risks, limitations and follow-up: Guidance requires contract-specific review. No application endpoints
+  were tested and no standalone skill was added.
 
 ### 2026-12-18 [CHANGE-017] — Ignore macOS Finder metadata
 

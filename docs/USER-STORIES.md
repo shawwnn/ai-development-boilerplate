@@ -8,7 +8,7 @@ Record the intent behind every change and link it to requirements, principles, c
 
 - As a [user / owner / operator / maintainer], I want [capability or change], so that [value].
 - Context and problem:
-- Applicable principles: [cite relevant stable IDs, e.g. DP-01 through DP-07, with a short rationale]
+- Applicable principles: [cite relevant stable IDs, e.g. DP-01 or API-01, with a short rationale]
 - Acceptance criteria:
 - Scope and exclusions:
 - Files or components:
@@ -19,6 +19,25 @@ Record the intent behind every change and link it to requirements, principles, c
 - Status: Draft | Approved | In progress | Verified | Deferred | Rejected
 
 ## Active stories
+
+### [US-018] Route REST API design guidance
+
+- As the project owner, I want reusable REST API guidance, so agents design and review predictable, compatible
+  HTTP interfaces consistently across projects.
+- Context and problem: Recipe section 11 covers API contracts broadly but does not route agents to specific REST
+  conventions for resources, methods, errors, formats and changes.
+- Applicable principles: API-01 through API-08, DP-01, DP-02, and recipe section 11.
+- Acceptance criteria: Define all eight conventions with applicability, evidence, verification and exceptions. Route
+  agents to the guidance from the recipe and entry point, index it in the README, and update traceability templates.
+- Scope and exclusions: Documentation and repository checks only. Preserve existing API contracts. The owner
+  authorized committing and delivering these changes to `origin/main`. No application or deployment changes.
+- Files or components: `docs/API-DESIGN.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `Handoff.md`,
+  `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`.
+- Local commit: Pending scoped documentation commit.
+- Remote branch / pull request: Owner authorized delivery to `origin/main` by fast-forward push. No pull request.
+- Verification evidence: `docs/VERIFICATION.md` CHANGE-018.
+- Deployment status: Not applicable.
+- Status: Verified; documentation-only, uncommitted.
 
 ### [US-017] Ignore macOS Finder metadata
 

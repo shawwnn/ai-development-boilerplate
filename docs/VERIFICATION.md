@@ -8,7 +8,7 @@ Record actual checks for each phase. Do not claim a check that was not run.
 
 - User story:
 - Scope:
-- Applicable principle / requirement IDs:
+- Applicable principle / requirement IDs: [for example, API-01 through API-08 where relevant]
 - Commands and checks:
   - `[command]` — passed | failed | skipped | unexecuted
 - Manual checks and evidence:
@@ -18,6 +18,33 @@ Record actual checks for each phase. Do not claim a check that was not run.
 - Status: Pending | Verified | Blocked
 
 ## Initial verification
+
+### 2026-12-18 [CHANGE-018] — Route REST API design guidance
+
+- User story: US-018
+- Scope: Documentation routing, API design checks and traceability templates.
+- Applicable principle / requirement IDs: API-01 through API-08, DP-01, DP-02, recipe section 11.
+- Commands and checks:
+  - `git diff --check` — passed.
+  - `bash -n scripts/validate-governance.sh` — passed.
+  - `bash scripts/validate-governance.sh` — passed.
+  - Python structural check — passed for eight ordered API IDs, required evidence fields, JSON example
+    parsing and links from the agent instructions, recipe and README.
+- Manual checks and evidence: Reviewed the diff and guidance against the eight requested topics and
+  the linked HTTP references. The recipe and agent entry point route to one detailed document.
+- Findings and remediation: Clarified retry semantics, authentication challenges, compatibility
+  assessment and pagination ordering during review.
+- Remaining risks: No application endpoints exist here to exercise the guidance. No standalone skill
+  or automated API contract tests were added.
+- Reviewer / approval: AI self-review only. The owner authorized committing and delivering the scoped
+  documentation to `origin/main`. Deployment is not applicable.
+- Delivery plan: Target `shawwnn/ai-development-boilerplate` `origin/main`. The update changes
+  documentation only. Preserve base commit `b78da28`; recover with an approved revert commit if needed.
+  Stop if the remote diverges, checks fail or the diff includes unrelated changes. Verify the remote ref
+  after a normal fast-forward push.
+- `git ls-remote --exit-code origin refs/heads/main` — passed with network access; remote matched
+  local `b78da28` before delivery.
+- Status: Documentation verified. Delivery pending.
 
 ### 2026-12-18 [CHANGE-017] — Ignore macOS Finder metadata
 

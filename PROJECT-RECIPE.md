@@ -1,6 +1,6 @@
 # Master AI-Assisted Software Engineering Recipe
 
-Version: 3.2
+Version: 3.3
 
 ## 1. Purpose and applicability
 
@@ -89,6 +89,9 @@ Evaluate recurring problems and appropriate patterns: Adapter, Repository, Strat
 ## 11. Data modeling and API contracts
 
 When applicable, define entities, relationships, schema, types, keys, constraints, indexes, validation, ownership, access policies, migrations, retention, deletion, backup and recovery. Identify sensitive data. Define API/service interfaces, request and response formats, authentication, authorization, errors/status codes, pagination, limits, timeouts, retries, idempotency and versioning as needed. Isolate external providers where beneficial; verify actual contracts against documentation and real integration tests. Distinguish mocks from verified integrations.
+
+For resource-oriented HTTP APIs, apply the relevant API-01 through API-08 checks in `docs/API-DESIGN.md`.
+Record contract evidence, exceptions and compatibility decisions in the story or implementation record.
 
 ### Idempotency and deduplication
 

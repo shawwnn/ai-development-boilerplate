@@ -9,16 +9,19 @@ This is the agent-facing current-work handoff. Agents must read it after `AGENTS
 ## Current handoff
 
 - Last updated: 2026-12-18
-- Phase: US-017 / CHANGE-017 — ignore macOS Finder metadata
-- Last completed work: Added a `.gitignore` rule for `.DS_Store` at any depth. The local file is preserved.
-- Files changed for US-017: `.gitignore`, `Handoff.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`,
-  `docs/VERIFICATION.md`.
-- Verification: Root and nested paths passed Git ignore checks. Whitespace, script syntax and governance validation
-  passed. See `docs/VERIFICATION.md` CHANGE-017.
-- Current status: Commit `59eff04` was pushed to `origin/main` and the remote ref confirmed. Delivery evidence follows
-  in Git history. Deployment is not applicable.
-- Blockers or risks: No `.DS_Store` files are tracked. Ignore rules do not untrack existing files.
-- Next action: Keep `.DS_Store` ignored in future projects using this template.
+- Phase: US-018 / CHANGE-018 — REST API design guidance
+- Last completed work: Added API-01 through API-08 and routed agents and the recipe to
+  `docs/API-DESIGN.md`. A separate skill was omitted to keep the guidance in one place.
+- Files changed: `docs/API-DESIGN.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`,
+  `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `Handoff.md`.
+- Verification: Whitespace, script syntax, governance validation and API document structure checks passed.
+  See `docs/VERIFICATION.md` CHANGE-018 for evidence.
+- Current status: Documentation verified by self-review. Owner authorized a scoped commit and delivery
+  to `origin/main`. The remote matched local `b78da28` before delivery. Deployment is not applicable.
+- Blockers or risks: No application endpoints were available to test. Contract-specific checks remain
+  necessary in projects using the guidance.
+- Next action: Commit the scoped changes, push by fast-forward and verify the remote ref. Record delivery
+  evidence afterward.
 
 ## Handoff update format
 
