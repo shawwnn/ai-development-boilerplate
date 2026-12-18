@@ -22,9 +22,10 @@ This repository is a reusable AI-assisted software engineering boilerplate. Read
 - Push back when a request or plan is incorrect, unsafe, contradictory, or materially ambiguous. Explain the concrete
   concern, identify the missing decision or evidence, and ask focused clarification; never silently guess or implement
   a flawed plan. Present two or three actionable options with trade-offs when owner input is needed.
-- Do not commit, push, merge, or deploy without explicit approval for that action. Before an approved Git operation,
-  review the actual status and diff, protect unrelated changes, and record the resulting commit, remote state and
-  verification evidence.
+- A request to implement a defined feature or approval of its scoped plan authorizes local commits and phase
+  progression within that scope under `docs/FEATURE-IMPLEMENTATION.md`. Other commits, pushes, merges and deployments
+  require separate explicit approval. Before an authorized Git operation, review status and diff, protect unrelated
+  changes, and record the result and verification evidence.
 - Report only evidence-backed results. Mark assumptions, skipped checks, unresolved risks and deployment status
   explicitly; do not turn an intended action into a claim that it happened.
 
@@ -42,9 +43,9 @@ This repository is a reusable AI-assisted software engineering boilerplate. Read
 7. Run relevant checks and record actual commands, results, findings, risks and manual evidence in
    `docs/VERIFICATION.md` or the implementation record.
 8. Review the actual diff and changelog before reporting completion. Resolve blocking findings and disclose limitations.
-9. Do not commit, push or deploy without explicit approval. Before reporting an approved change complete, verify the
-   records, create the complete local commit, push the approved commit to the configured remote, and record deployment
-   evidence or that deployment is not applicable.
+9. Follow `docs/FEATURE-IMPLEMENTATION.md` for local feature commits and automatic progression within approved scope.
+   Do not push, merge or deploy without separate explicit approval. Record the local commit and remote/deployment status
+   accurately; leave unapproved delivery steps pending.
 10. End each implementation phase with a concise learning-oriented handoff: recap the change, explain key jargon,
     architecture and approach briefly, and offer “Explain further” or an optional A/B quiz.
 
@@ -80,11 +81,12 @@ When adding a principle, give it a stable ID, intent, applicability, required ev
 exceptions. Update the README index and relevant templates without duplicating the full principle. If it changes how
 agents plan, implement, verify, document, commit, push or deliver work, update `AGENTS.md`, the relevant principle
 document, `PROJECT-RECIPE.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md` and `docs/VERIFICATION.md` in the same
-approved phase. Before reporting that phase complete, follow the approved commit, push and deployment record rules.
+phase. Before reporting that phase complete, follow the applicable commit, push and deployment record rules.
 
 ## Documentation routing
 
 - Overall methodology, lifecycle, phase gates and records: `PROJECT-RECIPE.md`.
+- Continuous feature implementation, phase checks and local commits: `docs/FEATURE-IMPLEMENTATION.md`.
 - UI, UX, visual design, responsive behavior, accessibility or design systems: read `docs/DESIGN.md` before planning
   or changing files.
 - Security, privacy, secrets, dependencies, access, CI/CD or incidents: `SECURITY.md`.

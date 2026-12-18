@@ -21,6 +21,24 @@ This is the canonical change log for projects created from this boilerplate. Eve
 
 ## Version history
 
+### 2026-12-18 [CHANGE-014] — Add a continuous feature implementation policy
+
+- User story: US-014 — Add a reusable feature implementation policy.
+- Change type: Documentation
+- Scope and summary: Added FI-01 as a dedicated feature execution policy. Defined the phase loop, checks, diff review,
+  local commits and automatic progression within defined feature scope. Reconciled agent, recipe and README approval
+  language while retaining separate authorization for remote, destructive and shared-state actions.
+- Principle / requirement IDs: FI-01, phased delivery, readability, evidence-based verification, human accountability
+- Files and components: `docs/FEATURE-IMPLEMENTATION.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `Handoff.md`,
+  `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `CHANGELOG.md`
+- Estimated changed physical lines: Documentation-only governance update; source-code phase target is not applicable.
+- Local commit: Authorized by owner for this change; hash to be reported after creation.
+- Remote branch / pull request: `main` → `origin/main` approved; push pending.
+- Verification and evidence: See `docs/VERIFICATION.md` CHANGE-014.
+- Deployment: Not applicable; documentation-only governance update.
+- Status: Verified; local commit and push pending.
+- Risks, limitations and follow-up: Standing authorization applies only to local commits within defined feature scope.
+
 ### 2026-12-11 [CHANGE-013] — Separate agent handoffs from human change history and add bug-fix records
 
 - User story: US-013 — Separate agent handoffs from human change history and add bug-fix records.

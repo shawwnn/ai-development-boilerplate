@@ -20,6 +20,28 @@ Record the intent behind every change and link it to requirements, principles, c
 
 ## Active stories
 
+### [US-014] Add a reusable feature implementation policy
+
+- As the project owner, I want a dedicated feature implementation policy, so agents can deliver approved features
+  continuously in small, verified phases without repeated phase or local-commit requests.
+- Context and problem: Feature execution rules are spread across the recipe and agent entry point. Existing requirements
+  for approval before every phase and commit conflict with the requested standing authorization within approved scope.
+- Applicable principles: FI-01 feature execution, phased delivery, readability, evidence-based verification, human
+  accountability, traceability and recoverability.
+- Acceptance criteria: A dedicated document defines approximately 50-line phases, 120-character source width, simple
+  readable code, phase checks, diff review, local commits and automatic progression within approved scope. The recipe,
+  agent entry point and README link to it and reconcile conflicting approval language. Push, merge, deployment,
+  destructive actions and shared-state writes retain their separate approval gates.
+- Scope and exclusions: Documentation and governance only; no application code or deployment. The owner authorized a
+  local commit and a fast-forward push to `origin/main` for this change.
+- Files or components: `docs/FEATURE-IMPLEMENTATION.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `Handoff.md`,
+  `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `CHANGELOG.md`.
+- Local commit: Owner authorized; hash recorded after creation.
+- Remote branch / pull request: `main` → `origin/main` approved; push pending.
+- Verification evidence: `docs/VERIFICATION.md` CHANGE-014.
+- Deployment status: Not applicable; documentation-only governance update.
+- Status: Verified; local commit and push pending.
+
 ### [US-013] Separate agent handoffs from human change history and add bug-fix records
 
 - As the project owner, I want agents to read and maintain an explicit `Handoff.md` while keeping `CHANGELOG.md` human-facing, so that agents can resume work reliably without confusing operational context with project history.

@@ -25,6 +25,23 @@ Copy this section for every update:
 
 ## Version history
 
+### 2026-12-18 — Update 016: Add continuous feature execution policy
+
+- Status: Verified; local commit and push pending.
+- User story: US-014 — Add a reusable feature implementation policy.
+- Scope: Add FI-01 in a dedicated document and align agent, recipe, README and governance records.
+- Requirement / issue: Avoid repeated approval requests for verified local phases within a defined feature scope.
+- Estimated changed lines: Documentation-only; source-code phase target is not applicable.
+- Files changed: `docs/FEATURE-IMPLEMENTATION.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `Handoff.md`,
+  `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `CHANGELOG.md`.
+- Dependencies: Existing phase-gate, Git safety and traceability rules.
+- Verification: See `docs/VERIFICATION.md` CHANGE-014.
+- Review status: Reviewed; no blocking findings.
+- Commit flag: `commit-sized`
+- Suggested commit message: `docs: add continuous feature implementation policy`
+- Risks / limitations: Separate approval remains required for future pushes, merges, deployments and shared-state writes.
+- Next action: Create the owner-authorized local commit and fast-forward push to `origin/main`.
+
 ### 2026-12-10 — Update 015: Add concise learning-oriented phase handoffs
 
 - Status: In progress

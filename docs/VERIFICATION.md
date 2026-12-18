@@ -18,6 +18,29 @@ Record actual checks for each phase. Do not claim a check that was not run.
 
 ## Initial verification
 
+### 2026-12-18 [CHANGE-014] — Add a continuous feature implementation policy
+
+- User story: US-014
+- Scope: Add FI-01 and align the agent entry point, recipe, README and governance records. Target is local `main` and
+  the approved fast-forward push to `origin/main`; deployment is not applicable.
+- Commands and checks:
+  - `git diff --check` — passed
+  - `bash -n scripts/validate-governance.sh` — passed
+  - `bash scripts/validate-governance.sh` — passed
+  - `git fetch origin main` — passed; local `HEAD` and `origin/main` both at `72816f1` before the change
+  - `git merge-base --is-ancestor origin/main HEAD` — passed; remote was not ahead before the change
+  - Application tests, lint and type checks — not applicable; documentation-only change
+- Manual checks and evidence: Reviewed the policy and changed governance text. FI-01 has a stable ID, intent,
+  applicability, evidence, verification and exceptions. The approximately 50-line target remains flexible; source
+  width remains 120 characters. Approval language permits verified local feature commits within defined scope and
+  retains separate approval for pushes, merges, deployments, destructive actions and shared-state changes.
+- Findings and remediation: No blocking findings. The unrelated `.DS_Store` remains untracked and excluded.
+- Remaining risks: Future agents must distinguish a defined feature request from material scope or architecture
+  decisions. If the remote moves before push, stop and review divergence rather than force-pushing.
+- Reviewer / approval: Owner requested this policy change and explicitly authorized local commit and push to
+  `origin/main`. No deployment requested.
+- Status: Verified; commit and push pending.
+
 ### 2026-12-11 [CHANGE-013] — Separate agent handoffs from human change history and add bug-fix records
 
 - User story: US-013

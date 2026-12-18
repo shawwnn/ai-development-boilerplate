@@ -15,7 +15,8 @@ The playbook is a synthesis of established software engineering practices and pe
 | File | Purpose |
 |---|---|
 | README.md | Background, usage guide and starter prompts |
-| PROJECT-RECIPE.md | Complete v3.0 engineering methodology and governance |
+| PROJECT-RECIPE.md | Complete v3.1 engineering methodology and governance |
+| docs/FEATURE-IMPLEMENTATION.md | FI-01 feature execution loop, phase verification and local-commit authorization |
 | Handoff.md | Agent-facing current-work handoff and next-action record |
 | docs/bug-fixes/ | Searchable wiki-style records of specific bug fixes and error resolutions |
 | Quality controls | `.editorconfig`, validator script and GitHub Actions workflow |
@@ -36,6 +37,8 @@ Run `bash scripts/validate-governance.sh` before requesting review. The workflow
 - Context engineering: preserve project knowledge in repository documentation rather than relying on chat history.
 - Prompt design: translate approved requirements and architecture into precise implementation instructions.
 - Evidence-based verification: automated tests, mandatory phase-gated code review and human-assisted verification where needed.
+- FI-01 feature execution: verify and commit each local phase, then continue within the defined feature scope;
+  `docs/FEATURE-IMPLEMENTATION.md` defines evidence, exceptions and stop conditions.
 - Continuous documentation, deployment readiness, monitoring, recovery and maintenance.
 - Durable case studies: preserve context, personal contribution, team contributions, obstacles, imperfect success, outcomes and transferable lessons for future portfolios and interviews.
 - Security-by-default: run the reusable `SECURITY.md` checklist for every project and significant change; treat exposed credentials as incidents requiring revocation, rotation, investigation and evidence.
@@ -70,8 +73,8 @@ Run `bash scripts/validate-governance.sh` before requesting review. The workflow
 | Components and functions | Keep them cohesive, contract-based, implementation-agnostic and reusable across compatible contexts; define inputs, outputs, errors and side effects, and use adapters when contracts differ |
 | Design guidance | Keep detailed design and UI/UX rules in `docs/DESIGN.md` and route to it from `AGENTS.md` |
 | Feature phases | Use a dedicated feature branch, document the overall plan and scalability, reuse existing code, keep components contract-based and independently understandable, enforce the configured line-width limit, and present 2–3 business options when owner clarification is needed |
-| Verification | Resolve blocking findings and complete required human verification before approval |
-| Git | Explicit approval before each commit and push; a commit-sized flag does not authorize committing |
+| Verification | Resolve blocking findings and complete required human verification before phase progression |
+| Git | A defined feature request or approved scoped plan authorizes verified local phase commits; other commits and every push or merge require separate approval |
 | Deployment | Explicit approval before deployment |
 | Architecture changes | Justification and approval for significant changes |
 | Case studies | Keep technology-agnostic records that separate personal impact from team or organizational outcomes, preserve obstacles and imperfect results, and flag meaningful Codex debates or corrections as candidate entries |
@@ -84,7 +87,7 @@ These are project-owner policies, not universal industry mandates. Apply the rec
 
 ## Development lifecycle
 
-Discovery and feasibility → System-level thinking → Specification and MVP → Technology selection → Architecture and patterns → Repository foundation → Implementation planning → Implementation → Automated verification → Code review and remediation → Human-assisted verification → Documentation and phase approval → Deployment → Maintenance.
+Discovery and feasibility → System-level thinking → Specification and MVP → Technology selection → Architecture and patterns → Repository foundation → Implementation planning → Implementation → Automated verification → Code review and remediation → Human-assisted verification → Documentation and local phase commit → Deployment → Maintenance.
 
 Repeat the implementation and verification cycle for each significant phase. AI self-review is not independent human review. Do not claim tests or verification that have not occurred.
 
@@ -126,13 +129,13 @@ Inspect the repository, determine the appropriate level of engineering rigor, an
 
 Generate a concise AGENTS.md referencing PROJECT-RECIPE.md and the applicable project-specific specifications, architecture decisions, implementation phases, acceptance criteria and verification plans. Keep the recipe as the authoritative methodology rather than duplicating its rules.
 
-Challenge unsupported assumptions, explain significant trade-offs and recommend the simplest maintainable solution. Do not begin feature implementation before the required approvals. Follow mandatory phase-gated code review, automated testing, human-assisted verification, continuous documentation and Git/deployment approval policies. Do not require me to repeat established engineering standards.
+Challenge unsupported assumptions, explain significant trade-offs and recommend the simplest maintainable solution. Resolve material decisions before dependent implementation. Follow docs/FEATURE-IMPLEMENTATION.md for verified local phase commits and progression within the defined feature scope. Obtain separate approval for pushes and deployments. Do not require me to repeat established engineering standards.
 ```
 
 ## Continue a project in a new AI conversation
 
 ```text
-Read AGENTS.md, PROJECT-RECIPE.md and the relevant project documentation. Inspect the current repository and working tree. Identify the current phase, approved scope, completed tasks, verification evidence, blockers and next action. Continue only within the approved scope and follow the phase-gate and Git approval policies.
+Read AGENTS.md, PROJECT-RECIPE.md, docs/FEATURE-IMPLEMENTATION.md and the relevant project documentation. Inspect the current repository and working tree. Identify the current phase, feature scope, completed tasks, verification evidence, blockers and next action. Continue within scope after each verified local phase; obtain separate approval for pushes and deployments.
 ```
 
 ## Use the recipe in an existing project
