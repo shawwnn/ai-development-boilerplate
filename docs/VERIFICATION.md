@@ -31,6 +31,11 @@ Record actual checks for each phase. Do not claim a check that was not run.
   - `bash scripts/validate-governance.sh` — passed.
   - `rg -n 'TECH-STACK.md|15 calendar days' AGENTS.md PROJECT-RECIPE.md README.md TECH-STACK.md` — passed.
   - `rg -n '10:30|11:17|12:45|13:41|14:35|15:33|16:18' TECH-STACK.md` — passed; seven topics found.
+  - `git diff --cached --check` — passed; only the eight US-016 documentation files were staged.
+  - `git commit -m "docs: add MVP and technology stack review record"` — passed; commit `8e2f2cd`.
+  - `git ls-remote origin refs/heads/main` — matched the original `a282fb3` before push.
+  - `git push origin HEAD:main` — passed; fast-forwarded `origin/main` to `8e2f2cd`.
+  - `git ls-remote origin refs/heads/main` — confirmed `8e2f2cd976ff1b643067f2bce15ef2749a80f76d`.
   - Application tests, lint, type checks and build — not applicable; documentation-only change.
 - Manual checks and evidence: Reviewed the actual diff, README index and new file. Current stack fields remain
   undecided because no application manifests exist. The local Codex automation was created with an active 15-day
@@ -40,7 +45,7 @@ Record actual checks for each phase. Do not claim a check that was not run.
   Codex reminder depends on the app being available. The next run time was not independently confirmed.
 - Reviewer / approval: Owner explicitly approved the local commit and delivery to `origin/main`. Stop if the remote
   has advanced or the push is not a fast-forward. A new revert commit is the recovery path if needed.
-- Status: Verified locally; commit and push pending execution. Deployment is not applicable.
+- Status: Verified; guidance pushed and remote ref confirmed. Deployment is not applicable.
 
 ### 2026-12-18 [CHANGE-015] — Add practical DRY, KISS and SOLID guidance
 

@@ -16,13 +16,12 @@ This is the agent-facing current-work handoff. Agents must read it after `AGENTS
   `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`.
 - Verification: Whitespace, script syntax, governance validation and manual consistency checks passed; see
   `docs/VERIFICATION.md` CHANGE-016. Application tests are not applicable.
-- Current status: Documentation verified on `main`; owner approved local commit and fast-forward push to
-  `origin/main`. Delivery is pending execution.
+- Current status: Guidance commit `8e2f2cd` was pushed to `origin/main` by fast-forward and the remote ref was
+  confirmed. Delivery evidence follows in Git history. Deployment is not applicable.
 - Blockers or risks: This template has no actual application stack. Agents check due dates only when invoked. A
   device-only 15-day reminder was scheduled in this Codex thread, but its next run time was not independently
   confirmed. Unrelated `.DS_Store` remains untracked.
-- Next action: Commit the reviewed US-016 files, check the remote has not advanced, then push and verify the remote
-  ref. When initializing an application project, populate `TECH-STACK.md` from actual code and decisions.
+- Next action: When initializing an application project, populate `TECH-STACK.md` from actual code and decisions.
 
 ## Handoff update format
 

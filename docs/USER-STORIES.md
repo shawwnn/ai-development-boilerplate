@@ -36,11 +36,11 @@ Record the intent behind every change and link it to requirements, principles, c
   application stack to invent. Repository instructions cannot run by themselves between agent sessions.
 - Files or components: `TECH-STACK.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `Handoff.md`,
   `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`.
-- Local commit: Owner authorized the local commit and delivery to `origin/main`; commit hash pending.
-- Remote branch / pull request: `main` → `origin/main` authorized for a fast-forward push; no pull request requested.
+- Local commit: `8e2f2cd` added the stack record and routing; delivery evidence follows in Git history.
+- Remote branch / pull request: `main` → `origin/main` fast-forwarded to `8e2f2cd`; no pull request.
 - Verification evidence: `docs/VERIFICATION.md` CHANGE-016; governance checks and local reminder configuration.
 - Deployment status: Not applicable; documentation-only change.
-- Status: Verified locally; owner approved commit and push.
+- Status: Verified; guidance pushed to `origin/main`.
 
 ### [US-015] Explain DRY, KISS and SOLID as practical design guidance
 

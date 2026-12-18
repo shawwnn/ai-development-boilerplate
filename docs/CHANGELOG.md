@@ -31,11 +31,11 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - Files and components: `TECH-STACK.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `Handoff.md`,
   `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`.
 - Estimated changed physical lines: Documentation-only change; source-code phase target is not applicable.
-- Local commit: Owner approved; hash to be recorded in the delivery evidence.
-- Remote branch / pull request: `main` → `origin/main` approved for a fast-forward push.
+- Local commit: `8e2f2cd` (stack record and routing); delivery evidence follows in Git history.
+- Remote branch / pull request: `main` → `origin/main` fast-forwarded to `8e2f2cd`; no pull request.
 - Verification and evidence: See `docs/VERIFICATION.md` CHANGE-016.
 - Deployment: Not applicable; documentation-only change.
-- Status: Verified locally; commit and push pending execution.
+- Status: Verified; guidance pushed to `origin/main`.
 - Risks, limitations and follow-up: Agent instructions run only when an agent starts work. A separate device-only
   reminder was scheduled in this Codex thread; its execution depends on the local app. Actual technology choices
   belong to each generated project.
