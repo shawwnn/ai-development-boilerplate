@@ -20,6 +20,25 @@ Record the intent behind every change and link it to requirements, principles, c
 
 ## Active stories
 
+### [US-020] Rename and extend the UI design guide
+
+- As the project owner, I want a UI design lifecycle guide, so agents can plan, validate and implement interfaces
+  using consistent evidence and developer-ready specifications.
+- Context and problem: `docs/DESIGN.md` covers implementation and UX checks but lacks an explicit artifact lifecycle.
+- Applicable principles: DP-01, FI-01, single source of truth, accessibility and evidence-based verification.
+- Acceptance criteria: Rename the guide to `docs/UI-DESIGN.md` and update active references. Cover research and
+  discovery, ideation, prototyping, testing and handoff, including the requested artifacts. Compare useful
+  community UXPeak guidance with existing rules and identify its provenance. Scale artifacts to project needs.
+- Scope and exclusions: Documentation, routing and governance checks only. No application, external skill
+  installation, remote delivery or deployment changes. Preserve historical records.
+- Files or components: `docs/UI-DESIGN.md`, `docs/DESIGN.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`,
+  `scripts/validate-governance.sh`, `Handoff.md` and the story, changelog and verification records.
+- Local commit: Authorized for the scoped UI design changes.
+- Remote branch / pull request: Normal fast-forward delivery to `origin/main` authorized.
+- Verification evidence: `docs/VERIFICATION.md` CHANGE-020.
+- Deployment status: Not applicable.
+- Status: Verified.
+
 ### [US-019] Extract the spec-driven lifecycle
 
 - As the project owner, I want the SDD lifecycle in `SPEC.md`, so agents can find it through concise references.

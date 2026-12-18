@@ -19,6 +19,29 @@ Record actual checks for each phase. Do not claim a check that was not run.
 
 ## Initial verification
 
+### 2026-12-18 [CHANGE-020] — Rename and extend the UI design guide
+
+- User story: US-020
+- Scope: UI design lifecycle, active routing and governance checks.
+- Applicable principle / requirement IDs: DP-01, FI-01, recipe section 13.
+- Commands and checks:
+  - `git diff --check` — passed.
+  - `bash -n scripts/validate-governance.sh` — passed.
+  - `bash scripts/validate-governance.sh` — passed.
+  - Python structural check of active references, lifecycle terms and retained original sections — passed.
+- Manual checks and evidence: Compared the guide with the community skill and source notes. Reviewed routing in
+  `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md` and the validator. Historical references remain unchanged.
+- Findings and remediation: Added required-file and routing checks to catch a missing or misrouted guide.
+- Remaining risks: No application or user research was available for a real design validation. Historical records
+  retain the former path. External references may change.
+- Reviewer / approval: AI self-review. The owner authorized a local commit and integration into `origin/main`.
+- Delivery plan: Publish the scoped UI guide, routing and validator changes to
+  `shawwnn/ai-development-boilerplate` on `origin/main` by normal fast-forward push. Preserve base `bb4f786`.
+  Recover through an owner-approved revert commit. Stop on remote divergence, failed checks or unrelated changes.
+  Verify the remote ref after pushing. Deployment is not applicable.
+- Delivery preflight: `git ls-remote --exit-code origin refs/heads/main` confirmed `bb4f786` matched local `HEAD`.
+- Status: Verified.
+
 ### 2026-12-18 [CHANGE-019] — Extract the spec-driven lifecycle
 
 - User story: US-019

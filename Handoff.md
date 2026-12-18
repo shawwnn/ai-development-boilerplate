@@ -9,17 +9,18 @@ This is the agent-facing current-work handoff. Agents must read it after `AGENTS
 ## Current handoff
 
 - Last updated: 2026-12-18
-- Phase: US-019 / CHANGE-019 — Extract the spec-driven lifecycle
-- Last completed work: Moved the ten lifecycle steps from recipe section 18 into `SPEC.md` and routed
-  agents and readers to it.
-- Files changed: `SPEC.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `scripts/validate-governance.sh`,
-  `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `Handoff.md`.
-- Verification: Whitespace, script syntax, governance validation and lifecycle comparison passed.
-  See `docs/VERIFICATION.md` CHANGE-019.
-- Current status: Commit `9a8d6cb` was fast-forwarded to `origin/main` and the remote ref was confirmed.
-  This follow-up records delivery evidence. Deployment is not applicable.
-- Blockers or risks: Project-specific requirements still need to be recorded when applying the guide.
-- Next action: Use `SPEC.md` when planning the next significant change.
+- Phase: US-020 / CHANGE-020 — Rename and extend the UI design guide
+- Last completed work: Renamed `docs/DESIGN.md` to `docs/UI-DESIGN.md`, added the design lifecycle and
+  optional UXPeak-inspired review guidance, and updated active routing and validation.
+- Files changed: `docs/UI-DESIGN.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`,
+  `scripts/validate-governance.sh`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `Handoff.md`.
+- Verification: Whitespace, script syntax, governance validation and a structural lifecycle and routing check
+  passed. See `docs/VERIFICATION.md` CHANGE-020.
+- Current status: Verified locally on `main`. The owner authorized a commit and integration into `origin/main`.
+  The remote base matched `bb4f786` at preflight. Deployment is not applicable.
+- Blockers or risks: Historical records retain the old path. Project teams must supply real research and design
+  artifacts; the community skill is an optional external reference.
+- Next action: Commit the scoped changes and fast-forward `origin/main`, then record delivery evidence.
 
 ## Handoff update format
 

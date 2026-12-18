@@ -95,8 +95,8 @@ phase. Before reporting that phase complete, follow the applicable commit, push 
 - Spec-driven development, from specification through verification: `SPEC.md`.
 - DRY, KISS and SOLID definitions and review evidence: `docs/ENGINEERING-PRINCIPLES.md`.
 - Continuous feature implementation, phase checks and local commits: `docs/FEATURE-IMPLEMENTATION.md`.
-- UI, UX, visual design, responsive behavior, accessibility or design systems: read `docs/DESIGN.md` before planning
-  or changing files.
+- UI, UX, visual design, responsive behavior, accessibility or design systems: read `docs/UI-DESIGN.md` before planning
+  or changing files. Use its lifecycle and record applicable artifacts and verification evidence.
 - REST API design, changes or review: read `docs/API-DESIGN.md` and apply the relevant API-01 through API-08
   checks. Record contract evidence and compatibility decisions.
 - Security, privacy, secrets, dependencies, access, CI/CD or incidents: `SECURITY.md`.

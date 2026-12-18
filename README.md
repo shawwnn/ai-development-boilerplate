@@ -21,6 +21,7 @@ The playbook is a synthesis of established software engineering practices and pe
 | docs/FEATURE-IMPLEMENTATION.md | FI-01 feature execution loop, phase verification and local-commit authorization |
 | docs/ENGINEERING-PRINCIPLES.md | DP-01 through DP-07 guidance for DRY, KISS and SOLID |
 | docs/API-DESIGN.md | API-01 through API-08 REST design and contract review guidance |
+| docs/UI-DESIGN.md | UI/UX lifecycle, design artifacts, implementation and verification guidance |
 | Handoff.md | Agent-facing current-work handoff and next-action record |
 | docs/bug-fixes/ | Searchable wiki-style records of specific bug fixes and error resolutions |
 | Quality controls | `.editorconfig`, validator script and GitHub Actions workflow |
@@ -53,13 +54,14 @@ Run `bash scripts/validate-governance.sh` before requesting review. The workflow
 - Security-by-default: run the reusable `SECURITY.md` checklist for every project and significant change; treat exposed credentials as incidents requiring revocation, rotation, investigation and evidence.
 - User-story traceability: attach a user story to every documentation update, code change, commit, local change, feature branch and deployment, then trace it through verification, remote push and release evidence.
 - Project-local enforcement: new projects should copy `AGENTS.md`, `Handoff.md`, `docs/CHANGELOG.md`,
-  `docs/USER-STORIES.md`, `docs/VERIFICATION.md`, `docs/ENGINEERING-PRINCIPLES.md`, `docs/API-DESIGN.md`, `SPEC.md`,
-  `TECH-STACK.md` and `docs/bug-fixes/` so principles and agent context are available locally.
+  `docs/USER-STORIES.md`, `docs/VERIFICATION.md`, `docs/ENGINEERING-PRINCIPLES.md`, `docs/API-DESIGN.md`,
+  `docs/UI-DESIGN.md`, `SPEC.md`, `TECH-STACK.md` and `docs/bug-fixes/` so principles and agent context are
+  available locally.
 - Agent handoffs and change history: agents read and update `Handoff.md` for current work; people use
   `docs/CHANGELOG.md` for human-facing project history.
 - Bug-fix library: every actual bug fix or error resolution gets a searchable entry under `docs/bug-fixes/`, with the
   problem, reason or root cause, fix, evidence and status.
-- Design routing: read `docs/DESIGN.md` for UI, UX, accessibility, responsive behavior and design-system work; keep `AGENTS.md` as the routing layer rather than duplicating detailed design rules.
+- Design routing: read `docs/UI-DESIGN.md` for UI, UX, accessibility, responsive behavior and design-system work; keep `AGENTS.md` as the routing layer rather than duplicating detailed design rules.
 - PWA readiness: assess installability, manifest, service worker, offline/degraded states, updates, accessibility, security and device behavior for applicable web projects.
 - Deferred scope: record good-to-have and out-of-scope work in `DEFERRED-SCOPE.md` with the reason, boundary, value, risks, re-entry trigger and smallest next step.
 - Idempotency and deduplication: explicitly protect retryable and at-least-once operations from duplicate side effects using scoped keys, atomic enforcement, durable state, reconciliation and failure-path tests.
@@ -80,7 +82,7 @@ Run `bash scripts/validate-governance.sh` before requesting review. The workflow
 | Change size and formatting | Use readable, normally formatted code with a 120-character maximum line width; never minify or collapse statements. Target approximately 50 changed source-code lines per implementation phase and continue larger work in the next phase at a clean boundary. The target is not a hard ceiling; document justified cohesion or atomicity exceptions. |
 | File and function size | Prefer 150–200 physical lines per file; files over 250 lines require explanation. Prefer functions of approximately 30 lines or fewer and split only when clarity improves |
 | Components and functions | Keep them cohesive, contract-based, implementation-agnostic and reusable across compatible contexts; define inputs, outputs, errors and side effects, and use adapters when contracts differ |
-| Design guidance | Keep detailed design and UI/UX rules in `docs/DESIGN.md` and route to it from `AGENTS.md` |
+| Design guidance | Keep detailed design and UI/UX rules in `docs/UI-DESIGN.md` and route to it from `AGENTS.md` |
 | Feature phases | Use a dedicated feature branch, document the overall plan and scalability, reuse existing code, keep components contract-based and independently understandable, enforce the configured line-width limit, and present 2–3 business options when owner clarification is needed |
 | Verification | Resolve blocking findings and complete required human verification before phase progression |
 | Git | A defined feature request or approved scoped plan authorizes verified local phase commits; other commits and every push or merge require separate approval |

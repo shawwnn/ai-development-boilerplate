@@ -35,6 +35,7 @@ required_files=(
   docs/CHANGELOG.md
   docs/USER-STORIES.md
   docs/VERIFICATION.md
+  docs/UI-DESIGN.md
 )
 
 for path in "${required_files[@]}"; do
@@ -45,6 +46,11 @@ require_text docs/USER-STORIES.md '### [US-'
 require_text AGENTS.md 'SPEC.md'
 require_text PROJECT-RECIPE.md 'SPEC.md'
 require_text README.md 'SPEC.md'
+require_text AGENTS.md 'docs/UI-DESIGN.md'
+require_text PROJECT-RECIPE.md 'docs/UI-DESIGN.md'
+require_text README.md 'docs/UI-DESIGN.md'
+require_text docs/UI-DESIGN.md '## Design lifecycle'
+require_text docs/UI-DESIGN.md '## UXPeak-inspired review guidance'
 require_text docs/CHANGELOG.md '## Version history'
 require_text docs/CHANGELOG.md '- User story:'
 require_text docs/CHANGELOG.md '- Verification and evidence:'

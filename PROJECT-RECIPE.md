@@ -121,7 +121,11 @@ Record the decision, threat or failure mode, key design, atomicity mechanism, re
 
 ## 13. UI/UX and standalone components
 
-For UI, UX, visual design, responsive behavior, accessibility and design-system work, read and apply `docs/DESIGN.md`. Keep `docs/DESIGN.md` as the detailed design source of truth and keep this section as the routing requirement. Design decisions remain subject to the user story, approved architecture, accessibility needs and human review where visual judgment is material.
+For UI, UX, visual design, responsive behavior, accessibility and design-system work, read and apply
+`docs/UI-DESIGN.md`. Use its proportionate research-to-handoff lifecycle and record design evidence. Keep that
+document as the detailed design source of truth and this section as the routing requirement. Design decisions
+remain subject to the user story, approved architecture, accessibility needs and human review where visual
+judgment is material.
 
 ## 14. Anti-pattern prevention
 
@@ -245,7 +249,7 @@ TECH-STACK.md
 docs/FEATURE-IMPLEMENTATION.md
 docs/ENGINEERING-PRINCIPLES.md
 DEFERRED-SCOPE.md
-docs/DESIGN.md
+docs/UI-DESIGN.md
 docs/CHANGELOG.md
 docs/USER-STORIES.md
 docs/VERIFICATION.md

@@ -21,6 +21,24 @@ This is the canonical change log for projects created from this boilerplate. Eve
 
 ## Version history
 
+### 2026-12-18 [CHANGE-020] — Rename and extend the UI design guide
+
+- User story: US-020 — Rename and extend the UI design guide.
+- Change type: Documentation and configuration
+- Scope and summary: Renamed `docs/DESIGN.md` to `docs/UI-DESIGN.md`, added the research-to-handoff lifecycle
+  and optional UXPeak-inspired review guidance, and updated active routing and validation.
+- Principle / requirement IDs: DP-01, FI-01, recipe section 13, accessibility and evidence-based verification.
+- Files and components: `docs/UI-DESIGN.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`,
+  `scripts/validate-governance.sh`, `Handoff.md` and the story, changelog and verification records.
+- Estimated changed physical lines: Documentation plus a small validator update. No application source changed.
+- Local commit: Authorized for the scoped changes.
+- Remote branch / pull request: Fast-forward delivery to `origin/main` authorized; pending.
+- Verification and evidence: See `docs/VERIFICATION.md` CHANGE-020.
+- Deployment: Not applicable.
+- Status: Verified.
+- Risks, limitations and follow-up: Project teams must supply real research and design artifacts. Historical records
+  retain the former filename. The community skill is linked as an optional reference and was not installed.
+
 ### 2026-12-18 [CHANGE-019] — Extract the spec-driven lifecycle
 
 - User story: US-019 — Extract the spec-driven lifecycle.
