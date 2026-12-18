@@ -31,11 +31,15 @@ Record actual checks for each phase. Do not claim a check that was not run.
   - `git diff --check` — passed.
   - `bash -n scripts/validate-governance.sh` — passed.
   - `bash scripts/validate-governance.sh` — passed.
+  - `git diff --cached --check` — passed; five scoped files staged.
+  - `git commit -m "chore: ignore macOS Finder metadata"` — passed; commit `59eff04`.
+  - `git push origin HEAD:main` — passed; fast-forwarded `origin/main` to `59eff04`.
+  - `git ls-remote origin refs/heads/main` — confirmed `59eff0450f8d12b350a5e423af00c816074c6e3f`.
 - Manual checks and evidence: Git reported the root file untracked and `git ls-files` found no tracked `.DS_Store`.
 - Findings and remediation: The repository had no `.gitignore`; add a rule matching the filename at any depth.
 - Remaining risks: Ignore rules do not affect already tracked files.
 - Reviewer / approval: Owner requested the commit and push to `origin/main`.
-- Status: Verified locally; commit and push approved.
+- Status: Verified and pushed to `origin/main`.
 
 ### 2026-12-18 [CHANGE-016] — Add MVP and technology stack review record
 

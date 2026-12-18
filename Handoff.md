@@ -15,9 +15,10 @@ This is the agent-facing current-work handoff. Agents must read it after `AGENTS
   `docs/VERIFICATION.md`.
 - Verification: Root and nested paths passed Git ignore checks. Whitespace, script syntax and governance validation
   passed. See `docs/VERIFICATION.md` CHANGE-017.
-- Current status: Owner approved local commit and fast-forward push to `origin/main`; delivery is pending.
+- Current status: Commit `59eff04` was pushed to `origin/main` and the remote ref confirmed. Delivery evidence follows
+  in Git history. Deployment is not applicable.
 - Blockers or risks: No `.DS_Store` files are tracked. Ignore rules do not untrack existing files.
-- Next action: Verify the ignore rule, commit the scoped files and push to `origin/main` if it has not advanced.
+- Next action: Keep `.DS_Store` ignored in future projects using this template.
 
 ## Handoff update format
 

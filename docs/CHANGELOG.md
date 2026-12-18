@@ -30,11 +30,11 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - Files and components: `.gitignore`, `Handoff.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`,
   `docs/VERIFICATION.md`.
 - Estimated changed physical lines: Two configuration lines; no application source changed.
-- Local commit: Owner approved; hash pending.
-- Remote branch / pull request: `main` → `origin/main`, fast-forward push approved.
+- Local commit: `59eff04` added the ignore rule and records; delivery evidence follows in Git history.
+- Remote branch / pull request: `main` → `origin/main` fast-forwarded to `59eff04`; remote ref confirmed.
 - Verification and evidence: See `docs/VERIFICATION.md` CHANGE-017.
 - Deployment: Not applicable.
-- Status: Verified locally; commit and push approved.
+- Status: Verified and pushed to `origin/main`.
 - Risks, limitations and follow-up: Ignore rules do not affect files already tracked. No tracked `.DS_Store` was found.
 
 ### 2026-12-18 [CHANGE-016] — Add MVP and technology stack review record

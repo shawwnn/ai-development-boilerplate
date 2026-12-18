@@ -28,11 +28,11 @@ Record the intent behind every change and link it to requirements, principles, c
 - Acceptance criteria: Ignore `.DS_Store` at any depth, verify root and nested paths with Git, and preserve local files.
 - Scope and exclusions: Add the ignore rule and update records. No deletion, history rewrite or other ignore rules.
 - Files or components: `.gitignore`, `Handoff.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`.
-- Local commit: Owner approved commit and push to `origin/main`; hash pending.
-- Remote branch / pull request: `main` → `origin/main`, fast-forward push approved.
+- Local commit: `59eff04` added the ignore rule and records.
+- Remote branch / pull request: `main` → `origin/main` fast-forwarded to `59eff04`; remote ref confirmed.
 - Verification evidence: `docs/VERIFICATION.md` CHANGE-017, Git ignore and governance checks passed.
 - Deployment status: Not applicable.
-- Status: Verified locally; owner approved commit and push.
+- Status: Verified and pushed to `origin/main`.
 
 ### [US-016] Track the MVP stack and learning checkpoints
 
