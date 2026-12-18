@@ -16,12 +16,12 @@ This is the agent-facing current-work handoff. Agents must read it after `AGENTS
   `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `Handoff.md`.
 - Verification: Whitespace, script syntax, governance validation and API document structure checks passed.
   See `docs/VERIFICATION.md` CHANGE-018 for evidence.
-- Current status: Documentation verified by self-review. Owner authorized a scoped commit and delivery
-  to `origin/main`. The remote matched local `b78da28` before delivery. Deployment is not applicable.
+- Current status: Guidance commit `56a405b` was fast-forwarded to `origin/main`; the remote ref was
+  confirmed. This follow-up records delivery evidence. Deployment is not applicable.
 - Blockers or risks: No application endpoints were available to test. Contract-specific checks remain
   necessary in projects using the guidance.
-- Next action: Commit the scoped changes, push by fast-forward and verify the remote ref. Record delivery
-  evidence afterward.
+- Next action: Verify the delivery-evidence follow-up on `origin/main`, then apply the API checks when
+  planning or reviewing resource-oriented HTTP APIs.
 
 ## Handoff update format
 

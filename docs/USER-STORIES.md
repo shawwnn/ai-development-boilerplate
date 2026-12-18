@@ -33,11 +33,12 @@ Record the intent behind every change and link it to requirements, principles, c
   authorized committing and delivering these changes to `origin/main`. No application or deployment changes.
 - Files or components: `docs/API-DESIGN.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `Handoff.md`,
   `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`.
-- Local commit: Pending scoped documentation commit.
-- Remote branch / pull request: Owner authorized delivery to `origin/main` by fast-forward push. No pull request.
+- Local commit: `56a405b` added the REST guidance and its records.
+- Remote branch / pull request: `main` → `origin/main` fast-forwarded to `56a405b`; remote ref confirmed.
+  No pull request. Delivery evidence is recorded in the follow-up documentation commit.
 - Verification evidence: `docs/VERIFICATION.md` CHANGE-018.
 - Deployment status: Not applicable.
-- Status: Verified; documentation-only, uncommitted.
+- Status: Verified; guidance pushed to `origin/main`.
 
 ### [US-017] Ignore macOS Finder metadata
 

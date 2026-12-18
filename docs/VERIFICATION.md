@@ -42,9 +42,13 @@ Record actual checks for each phase. Do not claim a check that was not run.
   documentation only. Preserve base commit `b78da28`; recover with an approved revert commit if needed.
   Stop if the remote diverges, checks fail or the diff includes unrelated changes. Verify the remote ref
   after a normal fast-forward push.
-- `git ls-remote --exit-code origin refs/heads/main` — passed with network access; remote matched
-  local `b78da28` before delivery.
-- Status: Documentation verified. Delivery pending.
+- Delivery evidence
+  - `git ls-remote --exit-code origin refs/heads/main` — remote matched base `b78da28` before delivery.
+  - `git diff --cached --check` — passed for the eight scoped files.
+  - `git commit -m 'docs: add REST API design guidance'` — passed, creating `56a405b`.
+  - `git push origin HEAD:main` — passed as a fast-forward from `b78da28` to `56a405b`.
+  - `git ls-remote --exit-code origin refs/heads/main` — confirmed `56a405be2b9e71c4a4b79685a2f4fc5bf42428c7`.
+- Status: Guidance verified and pushed to `origin/main`. This follow-up records delivery evidence.
 
 ### 2026-12-18 [CHANGE-017] — Ignore macOS Finder metadata
 

@@ -31,11 +31,12 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - Files and components: `docs/API-DESIGN.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `Handoff.md`,
   `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`.
 - Estimated changed physical lines: Documentation-only; no source-code lines changed.
-- Local commit: Scoped documentation commit pending.
-- Remote branch / pull request: Owner authorized a fast-forward push to `origin/main`; no pull request.
+- Local commit: `56a405b` added the guidance; this follow-up records delivery evidence.
+- Remote branch / pull request: `main` → `origin/main` fast-forwarded to `56a405b`; remote ref confirmed.
+  No pull request.
 - Verification and evidence: See `docs/VERIFICATION.md` CHANGE-018.
 - Deployment: Not applicable.
-- Status: Verified; delivery pending.
+- Status: Verified; guidance pushed to `origin/main`.
 - Risks, limitations and follow-up: Guidance requires contract-specific review. No application endpoints
   were tested and no standalone skill was added.
 
