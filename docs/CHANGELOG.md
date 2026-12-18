@@ -31,8 +31,9 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - Files and components: `SPEC.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`,
   `scripts/validate-governance.sh`, `Handoff.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`.
 - Estimated changed physical lines: Documentation extraction and four validator lines. No application source changed.
-- Local commit: Authorized. Delivery evidence will record the commit hash.
-- Remote branch / pull request: Delivery to `origin/main` authorized. No pull request is planned.
+- Local commit: `9a8d6cb` added the extraction. This follow-up records delivery evidence.
+- Remote branch / pull request: `origin/main` fast-forwarded to `9a8d6cb` and the remote ref was confirmed.
+  No pull request was used.
 - Verification and evidence: See `docs/VERIFICATION.md` CHANGE-019.
 - Deployment: Not applicable.
 - Status: Verified.

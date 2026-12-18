@@ -40,7 +40,13 @@ Record actual checks for each phase. Do not claim a check that was not run.
   changes appear. Verify the remote ref after pushing. No deployment is involved.
 - Delivery preflight: `git ls-remote --exit-code origin refs/heads/main` confirmed the remote at the base
   revision above, matching local `HEAD` and `origin/main` before the commit.
-- Status: Verified.
+- Delivery evidence
+  - `git diff --cached --check` — passed for the nine scoped files.
+  - `git commit -m 'docs: extract spec-driven lifecycle to SPEC.md'` — passed, creating `9a8d6cb`.
+  - `git push origin HEAD:main` — passed as a fast-forward from `6e7f6a4` to `9a8d6cb`.
+  - `git ls-remote --exit-code origin refs/heads/main` — confirmed
+    `9a8d6cbbcfb5fe52f04cd9c9739be29192a9d09f`.
+- Status: Extraction verified and pushed to `origin/main`. This follow-up records delivery evidence.
 
 ### 2026-12-18 [CHANGE-018] — Route REST API design guidance
 

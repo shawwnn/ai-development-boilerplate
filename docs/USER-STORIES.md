@@ -31,8 +31,9 @@ Record the intent behind every change and link it to requirements, principles, c
   no application behavior, remote delivery or deployment changes.
 - Files or components: `SPEC.md`, `PROJECT-RECIPE.md`, `AGENTS.md`, `README.md`,
   `scripts/validate-governance.sh`, `Handoff.md` and the story, changelog and verification records.
-- Local commit: Authorized by the owner. Delivery evidence will record the commit hash.
-- Remote branch / pull request: Owner requested delivery to `origin/main`. No pull request is planned.
+- Local commit: `9a8d6cb` extracted the lifecycle. This follow-up records delivery evidence.
+- Remote branch / pull request: `origin/main` fast-forwarded to `9a8d6cb` and the remote ref was confirmed.
+  No pull request was used.
 - Verification evidence: `docs/VERIFICATION.md` CHANGE-019.
 - Deployment status: Not applicable.
 - Status: Verified.
