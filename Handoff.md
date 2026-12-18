@@ -9,19 +9,20 @@ This is the agent-facing current-work handoff. Agents must read it after `AGENTS
 ## Current handoff
 
 - Last updated: 2026-12-18
-- Phase: US-015 / CHANGE-015 — practical engineering principles
-- Last completed work: Added DP-01 through DP-07 in `docs/ENGINEERING-PRINCIPLES.md`, corrected misleading shorthand
-  for DRY and SOLID, and routed agents and readers to the guidance. The recipe is now v3.2. US-014 policy commit
-  `f777d25` was pushed.
-- Files changed for US-015: `docs/ENGINEERING-PRINCIPLES.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`,
-  `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `Handoff.md`.
-- Verification: Whitespace, script syntax and governance validation passed; definitions and routing were reviewed
-  against the linked references. See `docs/VERIFICATION.md` CHANGE-015. Application tests are not applicable.
-- Current status: US-015 guidance commit `a16876f` was pushed to `origin/main` by fast-forward and verified against the
-  remote ref. US-014 delivery records are complete. Deployment is not applicable to either documentation change.
-- Blockers or risks: Unrelated `.DS_Store` remains untracked. The design guidance has no application-level test
-  evidence or independent human review yet.
-- Next action: Use DP-01 through DP-07 as proportionate checks during future code work and record actual evidence.
+- Phase: US-016 / CHANGE-016 — MVP and technology stack record
+- Last completed work: Added a separate `TECH-STACK.md` template for MVP scope, actual technology choices and the
+  seven requested learning topics. Agents are routed to review it every 15 calendar days in active projects.
+- Files changed for US-016: `TECH-STACK.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `Handoff.md`,
+  `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`.
+- Verification: Whitespace, script syntax, governance validation and manual consistency checks passed; see
+  `docs/VERIFICATION.md` CHANGE-016. Application tests are not applicable.
+- Current status: Documentation verified on `main`; owner approved local commit and fast-forward push to
+  `origin/main`. Delivery is pending execution.
+- Blockers or risks: This template has no actual application stack. Agents check due dates only when invoked. A
+  device-only 15-day reminder was scheduled in this Codex thread, but its next run time was not independently
+  confirmed. Unrelated `.DS_Store` remains untracked.
+- Next action: Commit the reviewed US-016 files, check the remote has not advanced, then push and verify the remote
+  ref. When initializing an application project, populate `TECH-STACK.md` from actual code and decisions.
 
 ## Handoff update format
 

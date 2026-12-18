@@ -20,6 +20,28 @@ Record the intent behind every change and link it to requirements, principles, c
 
 ## Active stories
 
+### [US-016] Track the MVP stack and learning checkpoints
+
+- As the project owner, I want one current stack and MVP learning record with a 15-day review cadence, so agents and I
+  can see what the project uses, what has been verified, and which fundamentals we are learning next.
+- Context and problem: The recipe covers MVP and technology selection, but no dedicated record lists the actual stack,
+  review date, or the seven requested learning topics. No repository instruction currently checks a review cadence.
+- Applicable principles: Single source of truth, incremental learning, evidence-based verification, documentation
+  routing and proportionate maintenance; recipe sections 6, 8 and 26.
+- Acceptance criteria: Add a reusable stack/MVP record covering folder structure, package management, Git, data
+  structures, databases and SQL/ORMs, testing, and client/server interaction; distinguish chosen, proposed, deferred
+  and not applicable technologies; record evidence, last review and next due date. Route agents to review it on project
+  initialization and when due every 15 calendar days, and keep changes traceable.
+- Scope and exclusions: Documentation, agent guidance and a separate local reminder. The boilerplate has no
+  application stack to invent. Repository instructions cannot run by themselves between agent sessions.
+- Files or components: `TECH-STACK.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `Handoff.md`,
+  `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`.
+- Local commit: Owner authorized the local commit and delivery to `origin/main`; commit hash pending.
+- Remote branch / pull request: `main` → `origin/main` authorized for a fast-forward push; no pull request requested.
+- Verification evidence: `docs/VERIFICATION.md` CHANGE-016; governance checks and local reminder configuration.
+- Deployment status: Not applicable; documentation-only change.
+- Status: Verified locally; owner approved commit and push.
+
 ### [US-015] Explain DRY, KISS and SOLID as practical design guidance
 
 - As the project owner, I want accurate, reusable guidance for DRY, KISS and SOLID, so agents produce code that is

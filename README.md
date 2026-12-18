@@ -16,6 +16,7 @@ The playbook is a synthesis of established software engineering practices and pe
 |---|---|
 | README.md | Background, usage guide and starter prompts |
 | PROJECT-RECIPE.md | Complete v3.2 engineering methodology and governance |
+| TECH-STACK.md | Project MVP, actual technology choices, seven learning checkpoints and 15-day review record |
 | docs/FEATURE-IMPLEMENTATION.md | FI-01 feature execution loop, phase verification and local-commit authorization |
 | docs/ENGINEERING-PRINCIPLES.md | DP-01 through DP-07 guidance for DRY, KISS and SOLID |
 | Handoff.md | Agent-facing current-work handoff and next-action record |
@@ -37,6 +38,8 @@ Run `bash scripts/validate-governance.sh` before requesting review. The workflow
 - Realistic scalability, maintainability, security, privacy and accessibility throughout development.
 - Bounded data loading: limit requests, retries, cache, retained data, DOM growth, memory and server load; test 100 rapid actions.
 - Context engineering: preserve project knowledge in repository documentation rather than relying on chat history.
+- MVP and stack record: initialize `TECH-STACK.md` from project evidence and review it every 15 calendar days while
+  active; agents check whether it is due when they begin work.
 - Prompt design: translate approved requirements and architecture into precise implementation instructions.
 - Evidence-based verification: automated tests, mandatory phase-gated code review and human-assisted verification where needed.
 - FI-01 feature execution: verify and commit each local phase, then continue within the defined feature scope;
@@ -46,8 +49,8 @@ Run `bash scripts/validate-governance.sh` before requesting review. The workflow
 - Security-by-default: run the reusable `SECURITY.md` checklist for every project and significant change; treat exposed credentials as incidents requiring revocation, rotation, investigation and evidence.
 - User-story traceability: attach a user story to every documentation update, code change, commit, local change, feature branch and deployment, then trace it through verification, remote push and release evidence.
 - Project-local enforcement: new projects should copy `AGENTS.md`, `Handoff.md`, `docs/CHANGELOG.md`,
-  `docs/USER-STORIES.md`, `docs/VERIFICATION.md`, `docs/ENGINEERING-PRINCIPLES.md` and `docs/bug-fixes/` so principles
-  and agent context are available locally and are not dependent on a remote link.
+  `docs/USER-STORIES.md`, `docs/VERIFICATION.md`, `docs/ENGINEERING-PRINCIPLES.md`, `TECH-STACK.md` and
+  `docs/bug-fixes/` so principles and agent context are available locally and are not dependent on a remote link.
 - Agent handoffs and change history: agents read and update `Handoff.md` for current work; people use
   `docs/CHANGELOG.md` for human-facing project history.
 - Bug-fix library: every actual bug fix or error resolution gets a searchable entry under `docs/bug-fixes/`, with the

@@ -21,6 +21,25 @@ This is the canonical change log for projects created from this boilerplate. Eve
 
 ## Version history
 
+### 2026-12-18 [CHANGE-016] — Add MVP and technology stack review record
+
+- User story: US-016 — Track the MVP stack and learning checkpoints.
+- Change type: Documentation
+- Scope and summary: Added a separate project stack and MVP record with seven incremental learning checkpoints,
+  evidence fields and a 15-calendar-day review cadence. Routed agents through the entry point and recipe.
+- Principle / requirement IDs: Recipe sections 6, 8 and 26; single source of truth and evidence-based verification.
+- Files and components: `TECH-STACK.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `Handoff.md`,
+  `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`.
+- Estimated changed physical lines: Documentation-only change; source-code phase target is not applicable.
+- Local commit: Owner approved; hash to be recorded in the delivery evidence.
+- Remote branch / pull request: `main` → `origin/main` approved for a fast-forward push.
+- Verification and evidence: See `docs/VERIFICATION.md` CHANGE-016.
+- Deployment: Not applicable; documentation-only change.
+- Status: Verified locally; commit and push pending execution.
+- Risks, limitations and follow-up: Agent instructions run only when an agent starts work. A separate device-only
+  reminder was scheduled in this Codex thread; its execution depends on the local app. Actual technology choices
+  belong to each generated project.
+
 ### 2026-12-18 [CHANGE-015] — Add practical DRY, KISS and SOLID guidance
 
 - User story: US-015 — Explain DRY, KISS and SOLID as practical design guidance.

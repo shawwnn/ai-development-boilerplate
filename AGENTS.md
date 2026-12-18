@@ -87,6 +87,9 @@ phase. Before reporting that phase complete, follow the applicable commit, push 
 
 ## Documentation routing
 
+- MVP scope, actual technology choices and incremental learning: read `TECH-STACK.md` when starting a project or
+  planning stack-dependent work. Review it every 15 calendar days while the project is active; at each agent session,
+  check whether its review is due and record evidence or an overdue blocker. The recipe defines the review method.
 - Overall methodology, lifecycle, phase gates and records: `PROJECT-RECIPE.md`.
 - DRY, KISS and SOLID definitions and review evidence: `docs/ENGINEERING-PRINCIPLES.md`.
 - Continuous feature implementation, phase checks and local commits: `docs/FEATURE-IMPLEMENTATION.md`.

@@ -19,6 +19,29 @@ Record actual checks for each phase. Do not claim a check that was not run.
 
 ## Initial verification
 
+### 2026-12-18 [CHANGE-016] — Add MVP and technology stack review record
+
+- User story: US-016
+- Scope: Documentation-only stack record, learning topics and 15-day agent review guidance.
+- Applicable principle / requirement IDs: Recipe sections 6, 8 and 26; single source of truth and evidence-based
+  verification.
+- Commands and checks:
+  - `git diff --check` — passed.
+  - `bash -n scripts/validate-governance.sh` — passed.
+  - `bash scripts/validate-governance.sh` — passed.
+  - `rg -n 'TECH-STACK.md|15 calendar days' AGENTS.md PROJECT-RECIPE.md README.md TECH-STACK.md` — passed.
+  - `rg -n '10:30|11:17|12:45|13:41|14:35|15:33|16:18' TECH-STACK.md` — passed; seven topics found.
+  - Application tests, lint, type checks and build — not applicable; documentation-only change.
+- Manual checks and evidence: Reviewed the actual diff, README index and new file. Current stack fields remain
+  undecided because no application manifests exist. The local Codex automation was created with an active 15-day
+  recurrence at 09:00 and its device configuration was inspected.
+- Findings and remediation: Corrected placeholder stack rows from “Proposed” to “Undecided”; no blocking finding.
+- Remaining risks: This boilerplate has no application stack. Markdown cannot wake an agent; the separate device-only
+  Codex reminder depends on the app being available. The next run time was not independently confirmed.
+- Reviewer / approval: Owner explicitly approved the local commit and delivery to `origin/main`. Stop if the remote
+  has advanced or the push is not a fast-forward. A new revert commit is the recovery path if needed.
+- Status: Verified locally; commit and push pending execution. Deployment is not applicable.
+
 ### 2026-12-18 [CHANGE-015] — Add practical DRY, KISS and SOLID guidance
 
 - User story: US-015

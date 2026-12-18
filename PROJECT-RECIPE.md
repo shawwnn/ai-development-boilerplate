@@ -233,6 +233,12 @@ Evaluate structured logs, error tracking, health checks, performance/resource me
 
 Maintain bug/feature backlog, technical debt, known limitations, security patches, dependency updates, performance improvements, documentation and deprecation/migration plans. Reassess architectural decisions as requirements evolve. Apply the same proportionate specification, review and verification workflow to changes.
 
+For active projects, keep `TECH-STACK.md` as the current MVP, technology-choice and learning record. Initialize it from
+actual project evidence, then review it every 15 calendar days. On each agent session, check the due date; when due,
+compare recorded choices with manifests, source, configuration, tests and relevant current support information. Record
+the review date, evidence, changes or no change, and next due date. Mark blocked reviews overdue rather than implying
+that they happened. This cadence is a review trigger, not an instruction to upgrade dependencies automatically.
+
 ## 27. Documentation structure
 
 Create only applicable documents; combine them for smaller projects. Suggested structure:
@@ -242,6 +248,7 @@ AGENTS.md
 Handoff.md
 README.md
 PROJECT-RECIPE.md
+TECH-STACK.md
 docs/FEATURE-IMPLEMENTATION.md
 docs/ENGINEERING-PRINCIPLES.md
 DEFERRED-SCOPE.md
