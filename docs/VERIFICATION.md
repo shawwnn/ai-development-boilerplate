@@ -8,6 +8,7 @@ Record actual checks for each phase. Do not claim a check that was not run.
 
 - User story:
 - Scope:
+- Applicable principle / requirement IDs:
 - Commands and checks:
   - `[command]` — passed | failed | skipped | unexecuted
 - Manual checks and evidence:
@@ -17,6 +18,33 @@ Record actual checks for each phase. Do not claim a check that was not run.
 - Status: Pending | Verified | Blocked
 
 ## Initial verification
+
+### 2026-12-18 [CHANGE-015] — Add practical DRY, KISS and SOLID guidance
+
+- User story: US-015
+- Scope: Add DP-01 through DP-07 and route applicable design and review work to one principles document. Push only the
+  reviewed US-015 commit to `origin/main`; stop if the remote is ahead or the push is not a fast-forward. A revert commit
+  is the recovery path if the published documentation must be withdrawn.
+- Applicable principle / requirement IDs: DP-01 through DP-07; documentation routing and evidence-based verification.
+- Commands and checks:
+  - `git diff --check` — passed
+  - `git diff --cached --check` — passed; staged files contain only US-015 documentation
+  - `bash -n scripts/validate-governance.sh` — passed
+  - `bash scripts/validate-governance.sh` — passed
+  - `git fetch origin main` — passed; local `HEAD` and `origin/main` were both `16ca320` before the commit
+  - `git merge-base --is-ancestor origin/main HEAD` — passed; the remote was not ahead
+  - Application tests, lint, type checks and build — not applicable; no application code changed
+- Manual checks and evidence: Compared definitions with The Pragmatic Programmer (DRY), Martin Fowler (simple design
+  and YAGNI), and Microsoft documentation (SOLID, extension and substitution). Reviewed all seven IDs for intent,
+  applicability, required evidence, verification and exceptions. Checked AGENTS, recipe, README and record-template
+  routes. Reviewed the US-015 diff separately from the US-014 change, which was committed during this work.
+- Findings and remediation: Corrected the proposed “one class, one function” and “never modify existing code”
+  interpretations. Clarified that Liskov requires behavioral compatibility and dependency inversion is distinct from
+  dependency injection. No blocking finding remains in this documentation scope.
+- Remaining risks: The principles have not been exercised against an application in this repository. No independent
+  human review has been recorded.
+- Reviewer / approval: Owner requested the guidance and then authorized a Git commit and delivery to `origin/main`.
+- Status: Verified locally; approved commit and remote delivery pending.
 
 ### 2026-12-18 [CHANGE-014] — Add a continuous feature implementation policy
 

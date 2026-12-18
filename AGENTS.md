@@ -69,6 +69,8 @@ This repository is a reusable AI-assisted software engineering boilerplate. Read
 - Apply the recipe's requirements, data-loading, architecture, API, security, testing, deployment, reliability and
   maintenance controls proportionately. Relevant detail is in `PROJECT-RECIPE.md`, especially sections 6–8 and
   18–31.
+- For code design and review, apply relevant DRY, KISS and SOLID checks from `docs/ENGINEERING-PRINCIPLES.md`;
+  justify abstractions against actual requirements rather than enforcing class or interface quotas.
 - For new web applications, confirm the frontend choice required by recipe section 8. For UI or UX work, use the design
   routing below. For security work, apply the security checklist rather than making unsupported security claims.
 
@@ -86,6 +88,7 @@ phase. Before reporting that phase complete, follow the applicable commit, push 
 ## Documentation routing
 
 - Overall methodology, lifecycle, phase gates and records: `PROJECT-RECIPE.md`.
+- DRY, KISS and SOLID definitions and review evidence: `docs/ENGINEERING-PRINCIPLES.md`.
 - Continuous feature implementation, phase checks and local commits: `docs/FEATURE-IMPLEMENTATION.md`.
 - UI, UX, visual design, responsive behavior, accessibility or design systems: read `docs/DESIGN.md` before planning
   or changing files.

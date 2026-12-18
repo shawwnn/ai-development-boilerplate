@@ -8,7 +8,7 @@ Record the intent behind every change and link it to requirements, principles, c
 
 - As a [user / owner / operator / maintainer], I want [capability or change], so that [value].
 - Context and problem:
-- Applicable principles:
+- Applicable principles: [cite relevant stable IDs, e.g. DP-01 through DP-07, with a short rationale]
 - Acceptance criteria:
 - Scope and exclusions:
 - Files or components:
@@ -19,6 +19,27 @@ Record the intent behind every change and link it to requirements, principles, c
 - Status: Draft | Approved | In progress | Verified | Deferred | Rejected
 
 ## Active stories
+
+### [US-015] Explain DRY, KISS and SOLID as practical design guidance
+
+- As the project owner, I want accurate, reusable guidance for DRY, KISS and SOLID, so agents produce code that is
+  readable, maintainable and appropriately extensible.
+- Context and problem: The recipe names these principles but does not define them or distinguish them from rigid
+  rules. Several proposed shorthand definitions could encourage unnecessary abstractions or incorrect designs.
+- Applicable principles: Documentation routing, single source of truth, evidence-based verification and proportionate
+  design guidance; new principle IDs DP-01 through DP-07.
+- Acceptance criteria: Define each principle with intent, applicability, evidence, verification and exceptions;
+  correct misleading shorthand; provide practical review questions and reputable sources. Route agents from the
+  recipe and README to one dedicated document, and update the relevant templates and governance records.
+- Scope and exclusions: Documentation-only guidance. No application code, skill package, external state, push or
+  deployment. Preserve the existing US-014 work and unrelated files.
+- Files or components: `docs/ENGINEERING-PRINCIPLES.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`,
+  `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `Handoff.md`.
+- Local commit: Owner authorized the US-015 documentation commit; pending creation.
+- Remote branch / pull request: `main` → `origin/main` authorized; push pending, no pull request.
+- Verification evidence: `docs/VERIFICATION.md` CHANGE-015; governance and manual source review passed.
+- Deployment status: Not applicable; documentation-only guidance.
+- Status: Verified locally; approved commit and remote delivery pending
 
 ### [US-014] Add a reusable feature implementation policy
 

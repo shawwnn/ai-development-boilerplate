@@ -15,8 +15,9 @@ The playbook is a synthesis of established software engineering practices and pe
 | File | Purpose |
 |---|---|
 | README.md | Background, usage guide and starter prompts |
-| PROJECT-RECIPE.md | Complete v3.1 engineering methodology and governance |
+| PROJECT-RECIPE.md | Complete v3.2 engineering methodology and governance |
 | docs/FEATURE-IMPLEMENTATION.md | FI-01 feature execution loop, phase verification and local-commit authorization |
+| docs/ENGINEERING-PRINCIPLES.md | DP-01 through DP-07 guidance for DRY, KISS and SOLID |
 | Handoff.md | Agent-facing current-work handoff and next-action record |
 | docs/bug-fixes/ | Searchable wiki-style records of specific bug fixes and error resolutions |
 | Quality controls | `.editorconfig`, validator script and GitHub Actions workflow |
@@ -29,7 +30,8 @@ Run `bash scripts/validate-governance.sh` before requesting review. The workflow
 - Software architecture: choose suitable architecture, component responsibilities, data models and API contracts before implementation.
 - Design patterns: evaluate appropriate patterns and document significant decisions without overengineering.
 - Spec-Driven Development: specify, clarify, plan, decompose, analyze, implement, verify and document.
-- SOLID, KISS, DRY, YAGNI, separation of concerns, high cohesion and low coupling where appropriate.
+- DRY, KISS and SOLID: use the definitions, exceptions and review prompts in `docs/ENGINEERING-PRINCIPLES.md`;
+  apply YAGNI, separation of concerns, high cohesion and low coupling where appropriate.
 - Single Source of Truth: avoid independently maintained copies of authoritative state and business rules.
 - Reusability: prefer modular, composable components, shared logic and standalone reusable button primitives.
 - Realistic scalability, maintainability, security, privacy and accessibility throughout development.
@@ -44,8 +46,8 @@ Run `bash scripts/validate-governance.sh` before requesting review. The workflow
 - Security-by-default: run the reusable `SECURITY.md` checklist for every project and significant change; treat exposed credentials as incidents requiring revocation, rotation, investigation and evidence.
 - User-story traceability: attach a user story to every documentation update, code change, commit, local change, feature branch and deployment, then trace it through verification, remote push and release evidence.
 - Project-local enforcement: new projects should copy `AGENTS.md`, `Handoff.md`, `docs/CHANGELOG.md`,
-  `docs/USER-STORIES.md`, `docs/VERIFICATION.md` and `docs/bug-fixes/` so principles and agent context are available
-  locally and are not dependent on a remote link.
+  `docs/USER-STORIES.md`, `docs/VERIFICATION.md`, `docs/ENGINEERING-PRINCIPLES.md` and `docs/bug-fixes/` so principles
+  and agent context are available locally and are not dependent on a remote link.
 - Agent handoffs and change history: agents read and update `Handoff.md` for current work; people use
   `docs/CHANGELOG.md` for human-facing project history.
 - Bug-fix library: every actual bug fix or error resolution gets a searchable entry under `docs/bug-fixes/`, with the

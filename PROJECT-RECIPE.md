@@ -1,6 +1,6 @@
 # Master AI-Assisted Software Engineering Recipe
 
-Version: 3.1
+Version: 3.2
 
 ## 1. Purpose and applicability
 
@@ -12,6 +12,8 @@ Use this technology-agnostic playbook for every new project and significant feat
 - Understand the problem before selecting a solution; prefer evidence over assumptions.
 - Follow specification-driven, incremental development and validate early.
 - Apply KISS, DRY, YAGNI, SOLID where appropriate, separation of concerns, encapsulation, high cohesion, low coupling, modularity and composition over inheritance where useful.
+- Use `docs/ENGINEERING-PRINCIPLES.md` for DP-01 through DP-07 definitions, applicability, evidence and exceptions;
+  apply them as proportionate design checks rather than mechanical class, method or interface rules.
 - Maintain a single authoritative source for shared knowledge and state.
 - Design for realistic scalability, maintainability, accessibility, security, privacy and recoverability.
 - Avoid premature optimization, abstraction and unnecessary dependencies.
@@ -177,6 +179,7 @@ Review checklist:
 - [ ] Architecture, design patterns and component boundaries
 - [ ] Readability, maintainability, realistic scalability and performance
 - [ ] SSOT, DRY, reusable components and standalone shared buttons
+- [ ] Relevant DP-01 through DP-07 checks: duplicated knowledge, simplicity, responsibility, extension and contracts
 - [ ] Separation of concerns, coupling and design-system consistency
 - [ ] Security, privacy, accessibility and dependency risks
 - [ ] Error handling, edge cases, regression risks and test coverage
@@ -240,6 +243,7 @@ Handoff.md
 README.md
 PROJECT-RECIPE.md
 docs/FEATURE-IMPLEMENTATION.md
+docs/ENGINEERING-PRINCIPLES.md
 DEFERRED-SCOPE.md
 docs/DESIGN.md
 docs/CHANGELOG.md

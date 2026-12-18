@@ -9,7 +9,7 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - User story: As a [role], I want [capability], so that [value].
 - Change type: Documentation | Code | Configuration | Security | Feature | Maintenance
 - Scope and summary:
-- Principle / requirement IDs:
+- Principle / requirement IDs: [cite applicable IDs such as DP-01 through DP-07]
 - Files and components:
 - Estimated changed physical lines: [approximately 50 changed source-code lines per implementation phase; explain exceptions]
 - Local commit: `3607b94`
@@ -20,6 +20,24 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - Risks, limitations and follow-up:
 
 ## Version history
+
+### 2026-12-18 [CHANGE-015] — Add practical DRY, KISS and SOLID guidance
+
+- User story: US-015 — Explain DRY, KISS and SOLID as practical design guidance.
+- Change type: Documentation
+- Scope and summary: Defined DP-01 through DP-07 with applicability, evidence, verification and exceptions. Corrected
+  rigid shorthand for single responsibility and open/closed, and added behavioral contract checks for Liskov. Routed
+  agents and readers to the dedicated guidance, updated record templates and advanced the recipe to v3.2.
+- Principle / requirement IDs: DP-01 through DP-07, documentation routing, evidence-based verification.
+- Files and components: `docs/ENGINEERING-PRINCIPLES.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`,
+  `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `Handoff.md`.
+- Estimated changed physical lines: Documentation-only change; source-code phase target is not applicable.
+- Local commit: Owner authorized the US-015 documentation commit; pending creation.
+- Remote branch / pull request: `main` → `origin/main` authorized; push pending, no pull request.
+- Verification and evidence: See `docs/VERIFICATION.md` CHANGE-015.
+- Deployment: Not applicable; documentation-only guidance.
+- Status: Verified locally; approved commit and remote delivery pending.
+- Risks, limitations and follow-up: Guidance has not been exercised against application code in this repository.
 
 ### 2026-12-18 [CHANGE-014] — Add a continuous feature implementation policy
 
