@@ -29,12 +29,12 @@ Record the intent behind every change and link it to requirements, principles, c
 - Acceptance criteria: Rename the guide to `docs/UI-DESIGN.md` and update active references. Cover research and
   discovery, ideation, prototyping, testing and handoff, including the requested artifacts. Compare useful
   community UXPeak guidance with existing rules and identify its provenance. Scale artifacts to project needs.
-- Scope and exclusions: Documentation, routing and governance checks only. No application, external skill
-  installation, remote delivery or deployment changes. Preserve historical records.
+- Scope and exclusions: Documentation, routing and governance checks only. No application changes, external skill
+  installation or deployment. The owner authorized fast-forward delivery to `origin/main`. Preserve historical records.
 - Files or components: `docs/UI-DESIGN.md`, `docs/DESIGN.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`,
   `scripts/validate-governance.sh`, `Handoff.md` and the story, changelog and verification records.
-- Local commit: Authorized for the scoped UI design changes.
-- Remote branch / pull request: Normal fast-forward delivery to `origin/main` authorized.
+- Local commit: `5e6e740` added the UI design guide and routing. This follow-up records delivery evidence.
+- Remote branch / pull request: `origin/main` fast-forwarded to `5e6e740`; remote ref confirmed. No pull request.
 - Verification evidence: `docs/VERIFICATION.md` CHANGE-020.
 - Deployment status: Not applicable.
 - Status: Verified.

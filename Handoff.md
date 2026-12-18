@@ -16,11 +16,11 @@ This is the agent-facing current-work handoff. Agents must read it after `AGENTS
   `scripts/validate-governance.sh`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `Handoff.md`.
 - Verification: Whitespace, script syntax, governance validation and a structural lifecycle and routing check
   passed. See `docs/VERIFICATION.md` CHANGE-020.
-- Current status: Verified locally on `main`. The owner authorized a commit and integration into `origin/main`.
-  The remote base matched `bb4f786` at preflight. Deployment is not applicable.
+- Current status: Commit `5e6e740` was fast-forwarded to `origin/main` and the remote ref was confirmed.
+  This follow-up records delivery evidence. Deployment is not applicable.
 - Blockers or risks: Historical records retain the old path. Project teams must supply real research and design
   artifacts; the community skill is an optional external reference.
-- Next action: Commit the scoped changes and fast-forward `origin/main`, then record delivery evidence.
+- Next action: Use `docs/UI-DESIGN.md` when planning UI or UX work and record applicable artifacts.
 
 ## Handoff update format
 

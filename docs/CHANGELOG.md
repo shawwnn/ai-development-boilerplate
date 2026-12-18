@@ -31,8 +31,8 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - Files and components: `docs/UI-DESIGN.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`,
   `scripts/validate-governance.sh`, `Handoff.md` and the story, changelog and verification records.
 - Estimated changed physical lines: Documentation plus a small validator update. No application source changed.
-- Local commit: Authorized for the scoped changes.
-- Remote branch / pull request: Fast-forward delivery to `origin/main` authorized; pending.
+- Local commit: `5e6e740` added the guidance and checks. This follow-up records delivery evidence.
+- Remote branch / pull request: `origin/main` fast-forwarded to `5e6e740`; remote ref confirmed. No pull request.
 - Verification and evidence: See `docs/VERIFICATION.md` CHANGE-020.
 - Deployment: Not applicable.
 - Status: Verified.

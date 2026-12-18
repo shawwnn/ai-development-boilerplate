@@ -40,6 +40,12 @@ Record actual checks for each phase. Do not claim a check that was not run.
   Recover through an owner-approved revert commit. Stop on remote divergence, failed checks or unrelated changes.
   Verify the remote ref after pushing. Deployment is not applicable.
 - Delivery preflight: `git ls-remote --exit-code origin refs/heads/main` confirmed `bb4f786` matched local `HEAD`.
+- Delivery evidence:
+  - `git diff --cached --check` — passed for the scoped changes.
+  - `git commit -m 'docs: rename and extend UI design lifecycle guide'` — passed, creating `5e6e740`.
+  - `git push origin HEAD:refs/heads/main` — passed as a fast-forward from `bb4f786` to `5e6e740`.
+  - `git ls-remote --exit-code origin refs/heads/main` — confirmed
+    `5e6e74032d8d5a703b8c4ceb73fb868f1124734c`.
 - Status: Verified.
 
 ### 2026-12-18 [CHANGE-019] — Extract the spec-driven lifecycle
