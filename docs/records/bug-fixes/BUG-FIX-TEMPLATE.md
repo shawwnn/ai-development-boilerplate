@@ -1,7 +1,7 @@
 # Bug Fix: [Short searchable title]
 
 Copy this file to `YYYY-MM-DD-short-searchable-slug.md` for each specific bug or error that an agent actually
-investigates and fixes. Replace every placeholder, then add the entry to `README.md`.
+investigates and fixes. Replace every placeholder, then add the entry to this directory's `README.md`.
 
 - Bug-fix ID: `BUG-###`
 - Date: `YYYY-MM-DD`
@@ -9,7 +9,7 @@ investigates and fixes. Replace every placeholder, then add the entry to `README
 - Area or component: [where the problem occurred]
 - Related user story: [story ID and link]
 - Related changelog entry: [change ID and link]
-- Related handoff: [section or link in `Handoff.md`]
+- Related handoff: [section or link in `docs/records/Handoff.md`]
 
 ## Problem and symptoms
 

@@ -44,7 +44,7 @@ Use this document to record valuable work that is intentionally not included in 
 - Re-entry trigger: During project initialization, before the first implementation phase.
 - Smallest next step: Select the formatter, test runner and CI commands for the generated project's stack.
 - Acceptance criteria when reconsidered: Formatter and tests run locally and in CI with documented commands and exceptions.
-- Related requirements, decisions or case studies: PROJECT-RECIPE.md sections 15, 18, 21 and 23
+- Related requirements, decisions or case studies: docs/engineering/PROJECT-RECIPE.md sections 15, 18, 21 and 23
 - Owner and review date: Project owner; at initialization
 
 ### [DS-002] Verify live repository security settings
@@ -60,7 +60,7 @@ Use this document to record valuable work that is intentionally not included in 
 - Re-entry trigger: Before the next approved remote release or security review.
 - Smallest next step: Inspect GitHub security settings and record evidence in the security implementation record.
 - Acceptance criteria when reconsidered: Secret scanning, push protection and dependency controls have documented states and owners.
-- Related requirements, decisions or case studies: SECURITY.md and PROJECT-RECIPE.md section 22
+- Related requirements, decisions or case studies: docs/engineering/SECURITY.md and docs/engineering/PROJECT-RECIPE.md section 22
 - Owner and review date: Repository owner; next remote release review
 
 ## Release review rules

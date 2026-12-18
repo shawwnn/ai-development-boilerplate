@@ -14,11 +14,28 @@ Record the intent behind every change and link it to requirements, principles, c
 - Files or components:
 - Local commit: `3607b94`
 - Remote branch / pull request: `main` → `origin/main`
-- Verification evidence: `docs/VERIFICATION.md` CHANGE-004; governance validation passed.
+- Verification evidence: `docs/records/VERIFICATION.md` CHANGE-004; governance validation passed.
 - Deployment status:
 - Status: Draft | Approved | In progress | Verified | Deferred | Rejected
 
 ## Active stories
+
+### [US-022] Organize supporting documents under one root agent guide
+
+- As the repository owner, I want `AGENTS.md` to be the sole root document and supporting documents grouped by
+  purpose, so agents and people can find the current guidance and records.
+- Context and problem: Guidance is split between the root and `docs/`, and two changelogs overlap.
+- Applicable principles: DP-01, DP-02, recipe section 27 and the repository change workflow.
+- Acceptance criteria: Keep one root `AGENTS.md`; move supporting documents to the previewed directories; retain
+  the older changelog as an archive; update active references and validation; verify routing and file inventory.
+- Scope and exclusions: Repository documentation and governance checks. Preserve historical entries and content.
+  No application code, remote delivery or deployment.
+- Files or components: Root documents, `docs/`, `scripts/validate-governance.sh`, `AGENTS.md` and CI routing.
+- Local commit: Authorized by the owner for US-022; pending.
+- Remote branch / pull request: Owner authorized delivery to `origin/main`; pending fast-forward push.
+- Verification evidence: CHANGE-022 in `docs/records/VERIFICATION.md` and BUG-001 in the bug-fix library.
+- Deployment status: Not applicable.
+- Status: Verified locally, pending delivery.
 
 ### [US-021] Make agent guidance easier to load and follow
 

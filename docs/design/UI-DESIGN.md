@@ -124,7 +124,7 @@ Acceptance criteria:
 - [ ] Visual changes are reviewed against the accepted user story and design tokens.
 - [ ] PWA install, launch and degraded behavior is checked when the project is PWA-ready.
 
-Record evidence, known limitations, unresolved design decisions and required human review in `docs/VERIFICATION.md`.
+Record evidence, known limitations, unresolved design decisions and required human review in `docs/records/VERIFICATION.md`.
 
 ## Reusable UX checklist
 

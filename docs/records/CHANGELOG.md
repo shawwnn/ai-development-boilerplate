@@ -21,6 +21,23 @@ This is the canonical change log for projects created from this boilerplate. Eve
 
 ## Version history
 
+### 2026-12-18 [CHANGE-022] — Group supporting documents under one root agent guide
+
+- User story: US-022 — Organize supporting documents under one root agent guide.
+- Change type: Documentation and configuration
+- Scope and summary: Moved supporting documents into engineering, design, project, records and legal directories.
+  Kept `AGENTS.md` as the sole root Markdown file. Archived the older changelog and made validation use the active one.
+- Principle / requirement IDs: DP-01, DP-02 and recipe section 27.
+- Files and components: `AGENTS.md`, `docs/`, `scripts/validate-governance.sh` and the story and evidence records.
+- Estimated changed physical lines: File moves and documentation updates. No application source changed.
+- Local commit: Owner authorized a scoped commit; pending.
+- Remote branch / pull request: Owner authorized delivery to `origin/main`; pending fast-forward push.
+- Verification and evidence: See CHANGE-022 in `docs/records/VERIFICATION.md` and BUG-001 in the bug-fix library.
+- Deployment: Not applicable.
+- Status: Verified locally, pending delivery.
+- Risks, limitations and follow-up: Check host display and license recognition after any approved remote delivery.
+  Historical records retain the paths used when their changes happened.
+
 ### 2026-12-18 [CHANGE-021] — Simplify agent instructions
 
 - User story: US-021 — Make agent guidance easier to load and follow.

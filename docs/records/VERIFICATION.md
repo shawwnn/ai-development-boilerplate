@@ -19,6 +19,31 @@ Record actual checks for each phase. Do not claim a check that was not run.
 
 ## Initial verification
 
+### 2026-12-18 [CHANGE-022] — Group supporting documents under one root agent guide
+
+- User story: US-022
+- Scope: Document locations, active routing and governance validation.
+- Applicable principle / requirement IDs: DP-01, DP-02 and recipe section 27.
+- Commands and checks:
+  - `bash -n scripts/validate-governance.sh` — passed.
+  - `bash scripts/validate-governance.sh` — passed.
+  - `git diff --check` — passed.
+- Manual checks and evidence: Only `AGENTS.md` remains as root Markdown. A path check found no missing literal
+  references in 15 active Markdown files. Compared all 19 moved files against their previous versions and found
+  no missing targets or trailing whitespace. `git show HEAD:CHANGELOG.md | cmp - docs/records/archive/CHANGELOG-LEGACY.md`
+  passed, confirming the archived text is unchanged.
+- Findings and remediation: Updated the validator to use the active changelog and check for unexpected root Markdown
+  or nested agent guides. Corrected relative paths in the bug-fix library after the move. See BUG-001.
+- Remaining risks: Remote host display and license recognition remain unverified. Historical paths remain historical.
+- Reviewer / approval: AI self-review. The owner authorized a scoped commit and delivery to `origin/main`.
+  Attempting `git add -N docs` in the sandbox was blocked because `.git/index.lock` could not be created.
+- Delivery plan: Stage only the US-022 changes and create a local commit. Push `HEAD:refs/heads/main` only if the
+  remote still equals `c19a90d` and all checks pass. Recover through an owner-approved revert commit. Stop on
+  remote divergence, unrelated changes or failed checks. Deployment is not applicable.
+- Delivery preflight: `git ls-remote --exit-code origin refs/heads/main` confirmed
+  `c19a90dbadd01aee17bb73e474ee6d679f9b6215`, matching the local base.
+- Status: Verified locally; delivery in progress.
+
 ### 2026-12-18 [CHANGE-021] — Simplify agent instructions
 
 - User story: US-021

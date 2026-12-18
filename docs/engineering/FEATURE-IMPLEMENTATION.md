@@ -1,6 +1,6 @@
 # Feature Implementation Policy
 
-`PROJECT-RECIPE.md` governs the overall lifecycle. This document defines the recurring execution loop for feature work.
+`docs/engineering/PROJECT-RECIPE.md` governs the overall lifecycle. This document defines the recurring execution loop for feature work.
 
 ## FI-01 — Continuous delivery within approved feature scope
 
@@ -15,7 +15,7 @@
 
 ## Execution loop
 
-1. Read `AGENTS.md` and `Handoff.md`, then consult relevant recipe sections and specifications. Inspect the working
+1. Read `AGENTS.md` and `docs/records/Handoff.md`, then consult relevant recipe sections and specifications. Inspect the working
    tree and preserve unrelated changes. Create or update the user story before changing other files.
 2. Define the feature scope, acceptance criteria, dependencies, affected contracts, risks and a sequence of small,
    independently verifiable phases. Use a dedicated feature branch as required by the recipe.
@@ -24,8 +24,8 @@
    exceptions. Choose the simplest readable solution consistent with existing architecture. Avoid unnecessary
    abstractions, dependencies, boilerplate and redundant logic; never compress code to meet the phase target.
 4. After each phase, run relevant tests, lint, type checks and builds as applicable. Review the actual diff and resolve
-   blocking findings. Record commands, results, skipped checks, limitations and risks in `docs/VERIFICATION.md` or the
-   implementation record. Update `docs/CHANGELOG.md` and `Handoff.md`.
+   blocking findings. Record commands, results, skipped checks, limitations and risks in `docs/records/VERIFICATION.md` or the
+   implementation record. Update `docs/records/CHANGELOG.md` and `docs/records/Handoff.md`.
 5. Once the phase is verified, create a descriptive local commit containing only the approved phase's changes. Record
    its hash and continue to the next phase within the approved feature scope without requesting another phase or
    local-commit approval. Complete the learning-oriented handoff required by the recipe after each phase.

@@ -1,7 +1,7 @@
 # MVP and Technology Stack
 
 This is the project-specific record for the first usable product and the technology actually in use. The
-`PROJECT-RECIPE.md` remains the methodology. Initialize this file for each project; do not treat template examples as
+`docs/engineering/PROJECT-RECIPE.md` remains the methodology. Initialize this file for each project; do not treat template examples as
 implemented choices.
 
 ## Review status
@@ -24,7 +24,7 @@ file does not schedule an agent to run; use a separate reminder if unattended 15
 |---|---|---|
 | Target users and problem | To be defined | Project brief or user story |
 | First usable workflow and core features | To be defined | P0 stories and acceptance criteria |
-| Explicit exclusions and deferred features | To be defined | `DEFERRED-SCOPE.md` or project plan |
+| Explicit exclusions and deferred features | To be defined | `docs/project/DEFERRED-SCOPE.md` or project plan |
 | Success measure and verification | To be defined | Tests or manual evidence |
 
 ## Current stack
