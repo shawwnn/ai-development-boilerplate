@@ -20,6 +20,23 @@ Record the intent behind every change and link it to requirements, principles, c
 
 ## Active stories
 
+### [US-019] Extract the spec-driven lifecycle
+
+- As the project owner, I want the SDD lifecycle in `SPEC.md`, so agents can find it through concise references.
+- Context and problem: Recipe section 18 contains the lifecycle inline.
+- Applicable principles: Single source of truth, DP-01, recipe sections 18–20 and FI-01.
+- Acceptance criteria: Move the existing lifecycle to `SPEC.md`, link it from the recipe and agent guidance,
+  index it in the README, and verify the references and governance checks.
+- Scope and exclusions: Documentation and required-file validation only. Preserve the lifecycle requirements;
+  no application behavior, remote delivery or deployment changes.
+- Files or components: `SPEC.md`, `PROJECT-RECIPE.md`, `AGENTS.md`, `README.md`,
+  `scripts/validate-governance.sh`, `Handoff.md` and the story, changelog and verification records.
+- Local commit: Authorized by the owner. Delivery evidence will record the commit hash.
+- Remote branch / pull request: Owner requested delivery to `origin/main`. No pull request is planned.
+- Verification evidence: `docs/VERIFICATION.md` CHANGE-019.
+- Deployment status: Not applicable.
+- Status: Verified.
+
 ### [US-018] Route REST API design guidance
 
 - As the project owner, I want reusable REST API guidance, so agents design and review predictable, compatible

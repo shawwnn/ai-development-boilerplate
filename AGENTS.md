@@ -5,7 +5,8 @@ This repository is a reusable AI-assisted software engineering boilerplate. Read
 
 ## Authority and working context
 
-- `PROJECT-RECIPE.md` is the authoritative methodology; do not duplicate its detailed rules here.
+- `PROJECT-RECIPE.md` is the authoritative methodology; it routes SDD work to `SPEC.md`. Do not duplicate its
+  detailed rules here.
 - Repository documents contain project-specific requirements, decisions, records and verification evidence.
 - Inspect the actual repository and working tree before acting. Preserve unrelated user changes.
 - Distinguish confirmed facts, assumptions, recommendations, implementation, verification, approval and deployment.
@@ -91,6 +92,7 @@ phase. Before reporting that phase complete, follow the applicable commit, push 
   planning stack-dependent work. Review it every 15 calendar days while the project is active; at each agent session,
   check whether its review is due and record evidence or an overdue blocker. The recipe defines the review method.
 - Overall methodology, lifecycle, phase gates and records: `PROJECT-RECIPE.md`.
+- Spec-driven development, from specification through verification: `SPEC.md`.
 - DRY, KISS and SOLID definitions and review evidence: `docs/ENGINEERING-PRINCIPLES.md`.
 - Continuous feature implementation, phase checks and local commits: `docs/FEATURE-IMPLEMENTATION.md`.
 - UI, UX, visual design, responsive behavior, accessibility or design systems: read `docs/DESIGN.md` before planning

@@ -19,6 +19,29 @@ Record actual checks for each phase. Do not claim a check that was not run.
 
 ## Initial verification
 
+### 2026-12-18 [CHANGE-019] — Extract the spec-driven lifecycle
+
+- User story: US-019
+- Scope: Move recipe section 18 lifecycle steps to `SPEC.md` and verify routing.
+- Applicable principle / requirement IDs: DP-01, FI-01, recipe sections 18–20.
+- Commands and checks:
+  - `git diff --check` — passed.
+  - `bash -n scripts/validate-governance.sh` — passed.
+  - `bash scripts/validate-governance.sh` — passed.
+  - Python structural comparison against `git show HEAD:PROJECT-RECIPE.md` — passed. All ten steps match
+    the original and the recipe points to `SPEC.md`.
+- Manual checks and evidence: Reviewed the agent routing, README index and recipe references in the diff.
+- Findings and remediation: No blocking findings. Updated project adoption instructions to include `SPEC.md`.
+- Remaining risks: The guide does not supply project-specific requirements. Those remain in project records.
+- Reviewer / approval: AI self-review only. The owner requested a local commit and delivery to `origin/main`.
+- Delivery plan: Target `shawwnn/ai-development-boilerplate` on `origin/main`. Deliver the scoped SDD routing
+  and records by normal fast-forward push. Preserve base `6e7f6a41791d18d025efa8f4c5bfadcbac2ef45d`.
+  Recover with an owner-approved revert commit if needed. Stop if the remote moves, checks fail or unrelated
+  changes appear. Verify the remote ref after pushing. No deployment is involved.
+- Delivery preflight: `git ls-remote --exit-code origin refs/heads/main` confirmed the remote at the base
+  revision above, matching local `HEAD` and `origin/main` before the commit.
+- Status: Verified.
+
 ### 2026-12-18 [CHANGE-018] — Route REST API design guidance
 
 - User story: US-018

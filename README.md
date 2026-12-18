@@ -15,7 +15,8 @@ The playbook is a synthesis of established software engineering practices and pe
 | File | Purpose |
 |---|---|
 | README.md | Background, usage guide and starter prompts |
-| PROJECT-RECIPE.md | Complete v3.3 engineering methodology and governance |
+| PROJECT-RECIPE.md | v3.4 engineering methodology and governance |
+| SPEC.md | Spec-driven development lifecycle, from requirements to verified implementation |
 | TECH-STACK.md | Project MVP, actual technology choices, seven learning checkpoints and 15-day review record |
 | docs/FEATURE-IMPLEMENTATION.md | FI-01 feature execution loop, phase verification and local-commit authorization |
 | docs/ENGINEERING-PRINCIPLES.md | DP-01 through DP-07 guidance for DRY, KISS and SOLID |
@@ -31,7 +32,7 @@ Run `bash scripts/validate-governance.sh` before requesting review. The workflow
 - System-level thinking: map boundaries, workflows, inputs, outputs, dependencies and failures.
 - Software architecture: choose suitable architecture, component responsibilities, data models and API contracts before implementation.
 - Design patterns: evaluate appropriate patterns and document significant decisions without overengineering.
-- Spec-Driven Development: specify, clarify, plan, decompose, analyze, implement, verify and document.
+- Spec-Driven Development: follow `SPEC.md` to specify, clarify, plan, decompose, analyze, implement, verify and document.
 - DRY, KISS and SOLID: use the definitions, exceptions and review prompts in `docs/ENGINEERING-PRINCIPLES.md`;
   apply YAGNI, separation of concerns, high cohesion and low coupling where appropriate.
 - REST API design: use `docs/API-DESIGN.md` for resource naming, HTTP semantics, errors, formats and
@@ -52,8 +53,8 @@ Run `bash scripts/validate-governance.sh` before requesting review. The workflow
 - Security-by-default: run the reusable `SECURITY.md` checklist for every project and significant change; treat exposed credentials as incidents requiring revocation, rotation, investigation and evidence.
 - User-story traceability: attach a user story to every documentation update, code change, commit, local change, feature branch and deployment, then trace it through verification, remote push and release evidence.
 - Project-local enforcement: new projects should copy `AGENTS.md`, `Handoff.md`, `docs/CHANGELOG.md`,
-  `docs/USER-STORIES.md`, `docs/VERIFICATION.md`, `docs/ENGINEERING-PRINCIPLES.md`, `docs/API-DESIGN.md`, `TECH-STACK.md` and
-  `docs/bug-fixes/` so principles and agent context are available locally and are not dependent on a remote link.
+  `docs/USER-STORIES.md`, `docs/VERIFICATION.md`, `docs/ENGINEERING-PRINCIPLES.md`, `docs/API-DESIGN.md`, `SPEC.md`,
+  `TECH-STACK.md` and `docs/bug-fixes/` so principles and agent context are available locally.
 - Agent handoffs and change history: agents read and update `Handoff.md` for current work; people use
   `docs/CHANGELOG.md` for human-facing project history.
 - Bug-fix library: every actual bug fix or error resolution gets a searchable entry under `docs/bug-fixes/`, with the
@@ -129,13 +130,13 @@ The new project has its own Git history and remote. Do not clone the boilerplate
 ## Master initialization prompt
 
 ```text
-Read README.md and PROJECT-RECIPE.md in the repository root and use the recipe as the governing engineering playbook.
+Read README.md, PROJECT-RECIPE.md and SPEC.md in the repository root and use the recipe as the governing engineering playbook.
 
 Project idea: [Describe the application, target users and desired outcome.]
 
 Inspect the repository, determine the appropriate level of engineering rigor, and ask only for missing project-specific information. Apply system-level thinking, feasibility assessment, requirements engineering, software architecture, design pattern selection, SSOT, reusable components, security and realistic scalability. For a new web application, evaluate and ask me to confirm React + Vite or Next.js; default to shadcn/ui when compatible unless otherwise specified.
 
-Generate a concise AGENTS.md referencing PROJECT-RECIPE.md and the applicable project-specific specifications, architecture decisions, implementation phases, acceptance criteria and verification plans. Keep the recipe as the authoritative methodology rather than duplicating its rules.
+Generate a concise AGENTS.md referencing PROJECT-RECIPE.md, SPEC.md and the applicable project-specific specifications, architecture decisions, implementation phases, acceptance criteria and verification plans. Keep the recipe as the authoritative methodology rather than duplicating its rules.
 
 Challenge unsupported assumptions, explain significant trade-offs and recommend the simplest maintainable solution. Resolve material decisions before dependent implementation. Follow docs/FEATURE-IMPLEMENTATION.md for verified local phase commits and progression within the defined feature scope. Obtain separate approval for pushes and deployments. Do not require me to repeat established engineering standards.
 ```
@@ -143,12 +144,12 @@ Challenge unsupported assumptions, explain significant trade-offs and recommend 
 ## Continue a project in a new AI conversation
 
 ```text
-Read AGENTS.md, PROJECT-RECIPE.md, docs/FEATURE-IMPLEMENTATION.md and the relevant project documentation. Inspect the current repository and working tree. Identify the current phase, feature scope, completed tasks, verification evidence, blockers and next action. Continue within scope after each verified local phase; obtain separate approval for pushes and deployments.
+Read AGENTS.md, PROJECT-RECIPE.md, SPEC.md, docs/FEATURE-IMPLEMENTATION.md and the relevant project documentation. Inspect the current repository and working tree. Identify the current phase, feature scope, completed tasks, verification evidence, blockers and next action. Continue within scope after each verified local phase; obtain separate approval for pushes and deployments.
 ```
 
 ## Use the recipe in an existing project
 
-Download or copy PROJECT-RECIPE.md from the template repository into the existing project's root. Preserve its existing README.md and AGENTS.md; update the latter to reference the recipe after reviewing conflicting instructions. Ask the coding agent to assess the existing architecture and propose an adoption plan rather than automatically restructuring the codebase.
+Download or copy PROJECT-RECIPE.md and SPEC.md from the template repository into the existing project's root. Preserve its existing README.md and AGENTS.md. Update the latter to reference the recipe and SPEC.md after reviewing conflicting instructions. Ask the coding agent to assess the existing architecture and propose an adoption plan before restructuring the codebase.
 
 ## Maintain and update the boilerplate
 

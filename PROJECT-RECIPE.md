@@ -1,6 +1,6 @@
 # Master AI-Assisted Software Engineering Recipe
 
-Version: 3.3
+Version: 3.4
 
 ## 1. Purpose and applicability
 
@@ -158,19 +158,8 @@ Reusable feature prompt:
 
 ## 18. Spec-driven development lifecycle
 
-1. Specify requirements and acceptance criteria.
-2. Clarify material ambiguities and conflicts.
-3. Plan architecture, dependencies, affected modules and risks.
-4. Decompose into small dependency-ordered, independently verifiable tasks.
-5. Analyze consistency between requirements, architecture, tasks and tests.
-6. Implement approved scope incrementally.
-7. Run automated verification.
-8. Conduct phase-gated code review and remediate findings.
-9. Perform required human-assisted verification.
-10. Update documentation and, for approved feature scope, advance under `docs/FEATURE-IMPLEMENTATION.md` once the
-    phase is verified. Obtain owner approval where a stop condition requires it.
-
-Scale detail to risk; do not bypass necessary quality gates.
+Follow `SPEC.md` for the spec-driven lifecycle, from requirements through planning, implementation, review and
+verification. Apply it proportionately to the change.
 
 ## 19. Phase gates and mandatory code review
 
@@ -251,6 +240,7 @@ AGENTS.md
 Handoff.md
 README.md
 PROJECT-RECIPE.md
+SPEC.md
 TECH-STACK.md
 docs/FEATURE-IMPLEMENTATION.md
 docs/ENGINEERING-PRINCIPLES.md

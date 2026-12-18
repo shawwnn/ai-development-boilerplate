@@ -21,6 +21,23 @@ This is the canonical change log for projects created from this boilerplate. Eve
 
 ## Version history
 
+### 2026-12-18 [CHANGE-019] — Extract the spec-driven lifecycle
+
+- User story: US-019 — Extract the spec-driven lifecycle.
+- Change type: Documentation and configuration
+- Scope and summary: Moved the lifecycle from recipe section 18 to `SPEC.md`. Routed agents and readers to it,
+  indexed it in the README and added required-file and reference checks to the governance validator.
+- Principle / requirement IDs: DP-01, FI-01, recipe sections 18–20.
+- Files and components: `SPEC.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`,
+  `scripts/validate-governance.sh`, `Handoff.md`, `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`.
+- Estimated changed physical lines: Documentation extraction and four validator lines. No application source changed.
+- Local commit: Authorized. Delivery evidence will record the commit hash.
+- Remote branch / pull request: Delivery to `origin/main` authorized. No pull request is planned.
+- Verification and evidence: See `docs/VERIFICATION.md` CHANGE-019.
+- Deployment: Not applicable.
+- Status: Verified.
+- Risks, limitations and follow-up: Project-specific specifications still belong in the relevant project records.
+
 ### 2026-12-18 [CHANGE-018] — Route REST API design guidance
 
 - User story: US-018 — Route REST API design guidance.

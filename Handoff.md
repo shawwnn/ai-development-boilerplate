@@ -9,19 +9,17 @@ This is the agent-facing current-work handoff. Agents must read it after `AGENTS
 ## Current handoff
 
 - Last updated: 2026-12-18
-- Phase: US-018 / CHANGE-018 — REST API design guidance
-- Last completed work: Added API-01 through API-08 and routed agents and the recipe to
-  `docs/API-DESIGN.md`. A separate skill was omitted to keep the guidance in one place.
-- Files changed: `docs/API-DESIGN.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`,
+- Phase: US-019 / CHANGE-019 — Extract the spec-driven lifecycle
+- Last completed work: Moved the ten lifecycle steps from recipe section 18 into `SPEC.md` and routed
+  agents and readers to it.
+- Files changed: `SPEC.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `scripts/validate-governance.sh`,
   `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `Handoff.md`.
-- Verification: Whitespace, script syntax, governance validation and API document structure checks passed.
-  See `docs/VERIFICATION.md` CHANGE-018 for evidence.
-- Current status: Guidance commit `56a405b` was fast-forwarded to `origin/main`; the remote ref was
-  confirmed. This follow-up records delivery evidence. Deployment is not applicable.
-- Blockers or risks: No application endpoints were available to test. Contract-specific checks remain
-  necessary in projects using the guidance.
-- Next action: Verify the delivery-evidence follow-up on `origin/main`, then apply the API checks when
-  planning or reviewing resource-oriented HTTP APIs.
+- Verification: Whitespace, script syntax, governance validation and lifecycle comparison passed.
+  See `docs/VERIFICATION.md` CHANGE-019.
+- Current status: Verified locally. The owner authorized a local commit and delivery to `origin/main`.
+  The remote matched the base revision at preflight. Deployment is not applicable.
+- Blockers or risks: Project-specific requirements still need to be recorded when applying the guide.
+- Next action: Commit the scoped changes, fast-forward `origin/main` and record the verified delivery evidence.
 
 ## Handoff update format
 

@@ -27,6 +27,7 @@ require_text() {
 required_files=(
   AGENTS.md
   PROJECT-RECIPE.md
+  SPEC.md
   README.md
   SECURITY.md
   DEFERRED-SCOPE.md
@@ -41,6 +42,9 @@ for path in "${required_files[@]}"; do
 done
 
 require_text docs/USER-STORIES.md '### [US-'
+require_text AGENTS.md 'SPEC.md'
+require_text PROJECT-RECIPE.md 'SPEC.md'
+require_text README.md 'SPEC.md'
 require_text docs/CHANGELOG.md '## Version history'
 require_text docs/CHANGELOG.md '- User story:'
 require_text docs/CHANGELOG.md '- Verification and evidence:'
