@@ -32,8 +32,9 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - Files and components: `AGENTS.md`, `PROJECT-RECIPE.md`, `docs/FEATURE-IMPLEMENTATION.md`, `README.md`,
   `Handoff.md` and the story, changelog and verification records.
 - Estimated changed physical lines: Documentation only. No application source changed.
-- Local commit: Authorized and pending.
-- Remote branch / pull request: Owner authorized a fast-forward push from `main` to `origin/main`. No pull request.
+- Local commit: `3d751ea` simplified the guidance. This follow-up records delivery evidence.
+- Remote branch / pull request: `origin/main` fast-forwarded to `3d751ea` and the remote ref was confirmed.
+  No pull request.
 - Verification and evidence: See CHANGE-021 in `docs/VERIFICATION.md`.
 - Deployment: Not applicable.
 - Status: Verified.

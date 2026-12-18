@@ -31,8 +31,9 @@ Record the intent behind every change and link it to requirements, principles, c
   fast-forward delivery to `origin/main`. No application changes or deployment.
 - Files or components: `AGENTS.md`, `PROJECT-RECIPE.md`, `docs/FEATURE-IMPLEMENTATION.md`, `README.md`, `Handoff.md`,
   `docs/USER-STORIES.md`, `docs/CHANGELOG.md` and `docs/VERIFICATION.md`.
-- Local commit: Authorized and pending.
-- Remote branch / pull request: Owner authorized delivery from `main` to `origin/main`. No pull request.
+- Local commit: `3d751ea` simplified the guidance. This follow-up records delivery evidence.
+- Remote branch / pull request: `origin/main` fast-forwarded to `3d751ea` and the remote ref was confirmed.
+  No pull request.
 - Verification evidence: CHANGE-021 in `docs/VERIFICATION.md`; governance and routing checks passed.
 - Deployment status: Not applicable.
 - Status: Verified.

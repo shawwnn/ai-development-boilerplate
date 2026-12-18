@@ -44,7 +44,14 @@ Record actual checks for each phase. Do not claim a check that was not run.
   The preflight `git ls-remote --exit-code origin refs/heads/main` confirmed
   `ebc841cd76e57a2089ee0cab699e727c96b46470`, matching local HEAD. Preserve this base and use an
   owner-approved revert commit for recovery. Stop on divergence, failed checks or unrelated changes.
-  Verify the remote ref after pushing. Deployment is not applicable.
+  Deployment is not applicable.
+- Delivery evidence
+  - `git diff --cached --check` — passed for the scoped files.
+  - `git commit -m "docs: simplify agent instructions and contextual reading"` — created `3d751ea`.
+  - `git push origin HEAD:refs/heads/main` — fast-forwarded `ebc841c` to `3d751ea`.
+  - `git ls-remote --exit-code origin refs/heads/main` — confirmed
+    `3d751ea12c6cc7bc1e3b6e5e8fb10f0bb589d767`.
+  - This follow-up records the confirmed delivery. It will use the same fast-forward and stop conditions.
 - Status: Verified.
 
 ### 2026-12-18 [CHANGE-020] — Rename and extend the UI design guide

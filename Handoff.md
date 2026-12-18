@@ -16,10 +16,10 @@ sections and project documents, then keep it current when work is handed off or 
   `Handoff.md` and the story, changelog and verification records.
 - Verification: Whitespace, script syntax, governance validation and inline routing checks passed.
   See `docs/VERIFICATION.md` CHANGE-021.
-- Current status: Documentation changes verified locally. The owner authorized a local commit and fast-forward
-  delivery to `origin/main`. Deployment is not applicable.
+- Current status: Commit `3d751ea` fast-forwarded to `origin/main` and the remote ref was confirmed.
+  This follow-up records delivery evidence. Deployment is not applicable.
 - Blockers or risks: Agents must select relevant recipe sections and documents for each task.
-- Next action: Commit the scoped changes, push to `origin/main` and verify the remote revision.
+- Next action: Use the task-based guide for subsequent work.
 
 ## Handoff update format
 
