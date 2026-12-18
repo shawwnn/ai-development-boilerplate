@@ -34,7 +34,8 @@ Record actual checks for each phase. Do not claim a check that was not run.
   passed, confirming the archived text is unchanged.
 - Findings and remediation: Updated the validator to use the active changelog and check for unexpected root Markdown
   or nested agent guides. Corrected relative paths in the bug-fix library after the move. See BUG-001.
-- Remaining risks: Remote host display and license recognition remain unverified. Historical paths remain historical.
+- Remaining risks: Remote host display and license recognition remain unverified. The public page fetch returned
+  a six-day-old cached view, so it was not used as current evidence. Historical paths remain historical.
 - Reviewer / approval: AI self-review. The owner authorized a scoped commit and delivery to `origin/main`.
   Attempting `git add -N docs` in the sandbox was blocked because `.git/index.lock` could not be created.
 - Delivery plan: Stage only the US-022 changes and create a local commit. Push `HEAD:refs/heads/main` only if the
@@ -42,7 +43,14 @@ Record actual checks for each phase. Do not claim a check that was not run.
   remote divergence, unrelated changes or failed checks. Deployment is not applicable.
 - Delivery preflight: `git ls-remote --exit-code origin refs/heads/main` confirmed
   `c19a90dbadd01aee17bb73e474ee6d679f9b6215`, matching the local base.
-- Status: Verified locally; delivery in progress.
+- Delivery evidence:
+  - `git diff --cached --check` — passed for the scoped files.
+  - `git commit -m 'docs: organize supporting documents under root agent guide'` — created `142f321`.
+  - `git ls-remote --exit-code origin refs/heads/main` — confirmed `c19a90d` before pushing.
+  - `git push origin HEAD:refs/heads/main` — fast-forwarded `c19a90d` to `142f321`.
+  - `git ls-remote --exit-code origin refs/heads/main` — confirmed
+    `142f3217489d58763a8df940237212f50ab5ec34` after pushing.
+- Status: Verified.
 
 ### 2026-12-18 [CHANGE-021] — Simplify agent instructions
 

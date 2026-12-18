@@ -28,14 +28,14 @@ Record the intent behind every change and link it to requirements, principles, c
 - Applicable principles: DP-01, DP-02, recipe section 27 and the repository change workflow.
 - Acceptance criteria: Keep one root `AGENTS.md`; move supporting documents to the previewed directories; retain
   the older changelog as an archive; update active references and validation; verify routing and file inventory.
-- Scope and exclusions: Repository documentation and governance checks. Preserve historical entries and content.
-  No application code, remote delivery or deployment.
+- Scope and exclusions: Repository documentation, governance checks and owner-authorized delivery to `origin/main`.
+  Preserve historical entries and content. No application code or deployment.
 - Files or components: Root documents, `docs/`, `scripts/validate-governance.sh`, `AGENTS.md` and CI routing.
-- Local commit: Authorized by the owner for US-022; pending.
-- Remote branch / pull request: Owner authorized delivery to `origin/main`; pending fast-forward push.
+- Local commit: `142f321` organized the supporting documents. This follow-up records delivery evidence.
+- Remote branch / pull request: `origin/main` fast-forwarded to `142f321`; remote ref confirmed. No pull request.
 - Verification evidence: CHANGE-022 in `docs/records/VERIFICATION.md` and BUG-001 in the bug-fix library.
 - Deployment status: Not applicable.
-- Status: Verified locally, pending delivery.
+- Status: Verified.
 
 ### [US-021] Make agent guidance easier to load and follow
 
