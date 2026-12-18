@@ -32,11 +32,11 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - Files and components: `docs/ENGINEERING-PRINCIPLES.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`,
   `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `Handoff.md`.
 - Estimated changed physical lines: Documentation-only change; source-code phase target is not applicable.
-- Local commit: Owner authorized the US-015 documentation commit; pending creation.
-- Remote branch / pull request: `main` → `origin/main` authorized; push pending, no pull request.
+- Local commit: `a16876f` (guidance); delivery evidence recorded in a follow-up documentation change.
+- Remote branch / pull request: `main` → `origin/main` (fast-forward push; no pull request).
 - Verification and evidence: See `docs/VERIFICATION.md` CHANGE-015.
 - Deployment: Not applicable; documentation-only guidance.
-- Status: Verified locally; approved commit and remote delivery pending.
+- Status: Verified; guidance commit pushed.
 - Risks, limitations and follow-up: Guidance has not been exercised against application code in this repository.
 
 ### 2026-12-18 [CHANGE-014] — Add a continuous feature implementation policy

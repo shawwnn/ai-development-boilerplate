@@ -35,11 +35,11 @@ Record the intent behind every change and link it to requirements, principles, c
   deployment. Preserve the existing US-014 work and unrelated files.
 - Files or components: `docs/ENGINEERING-PRINCIPLES.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`,
   `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `Handoff.md`.
-- Local commit: Owner authorized the US-015 documentation commit; pending creation.
-- Remote branch / pull request: `main` → `origin/main` authorized; push pending, no pull request.
+- Local commit: `a16876f` (guidance); delivery evidence recorded in a follow-up documentation change.
+- Remote branch / pull request: `main` → `origin/main` (fast-forward push; no pull request).
 - Verification evidence: `docs/VERIFICATION.md` CHANGE-015; governance and manual source review passed.
 - Deployment status: Not applicable; documentation-only guidance.
-- Status: Verified locally; approved commit and remote delivery pending
+- Status: Verified; guidance commit pushed
 
 ### [US-014] Add a reusable feature implementation policy
 

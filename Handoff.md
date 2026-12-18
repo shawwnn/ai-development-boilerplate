@@ -17,11 +17,11 @@ This is the agent-facing current-work handoff. Agents must read it after `AGENTS
   `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `Handoff.md`.
 - Verification: Whitespace, script syntax and governance validation passed; definitions and routing were reviewed
   against the linked references. See `docs/VERIFICATION.md` CHANGE-015. Application tests are not applicable.
-- Current status: US-015 verified locally; owner authorized a commit and push to `origin/main`, both pending. US-014
-  delivery records are complete. Deployment is not applicable to either documentation change.
-- Blockers or risks: Exclude unrelated `.DS_Store` from the commit. Stop if `origin/main` moves ahead or the push cannot
-  fast-forward. The design guidance has no application-level test evidence or independent human review yet.
-- Next action: Review and commit only US-015, push it to `origin/main`, verify the remote and record delivery evidence.
+- Current status: US-015 guidance commit `a16876f` was pushed to `origin/main` by fast-forward and verified against the
+  remote ref. US-014 delivery records are complete. Deployment is not applicable to either documentation change.
+- Blockers or risks: Unrelated `.DS_Store` remains untracked. The design guidance has no application-level test
+  evidence or independent human review yet.
+- Next action: Use DP-01 through DP-07 as proportionate checks during future code work and record actual evidence.
 
 ## Handoff update format
 
