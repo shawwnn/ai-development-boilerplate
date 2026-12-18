@@ -36,11 +36,11 @@ Record the intent behind every change and link it to requirements, principles, c
   local commit and a fast-forward push to `origin/main` for this change.
 - Files or components: `docs/FEATURE-IMPLEMENTATION.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `Handoff.md`,
   `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `CHANGELOG.md`.
-- Local commit: Owner authorized; hash recorded after creation.
-- Remote branch / pull request: `main` → `origin/main` approved; push pending.
+- Local commit: `f777d25` (policy); delivery record follows in Git history.
+- Remote branch / pull request: `main` → `origin/main` (policy commit pushed; no pull request).
 - Verification evidence: `docs/VERIFICATION.md` CHANGE-014.
 - Deployment status: Not applicable; documentation-only governance update.
-- Status: Verified; local commit and push pending.
+- Status: Verified; policy commit pushed.
 
 ### [US-013] Separate agent handoffs from human change history and add bug-fix records
 

@@ -27,7 +27,7 @@ Copy this section for every update:
 
 ### 2026-12-18 — Update 016: Add continuous feature execution policy
 
-- Status: Verified; local commit and push pending.
+- Status: Verified; policy commit pushed.
 - User story: US-014 — Add a reusable feature implementation policy.
 - Scope: Add FI-01 in a dedicated document and align agent, recipe, README and governance records.
 - Requirement / issue: Avoid repeated approval requests for verified local phases within a defined feature scope.
@@ -40,7 +40,7 @@ Copy this section for every update:
 - Commit flag: `commit-sized`
 - Suggested commit message: `docs: add continuous feature implementation policy`
 - Risks / limitations: Separate approval remains required for future pushes, merges, deployments and shared-state writes.
-- Next action: Create the owner-authorized local commit and fast-forward push to `origin/main`.
+- Next action: Use FI-01 for future defined feature implementation.
 
 ### 2026-12-10 — Update 015: Add concise learning-oriented phase handoffs
 

@@ -32,11 +32,11 @@ This is the canonical change log for projects created from this boilerplate. Eve
 - Files and components: `docs/FEATURE-IMPLEMENTATION.md`, `AGENTS.md`, `PROJECT-RECIPE.md`, `README.md`, `Handoff.md`,
   `docs/USER-STORIES.md`, `docs/CHANGELOG.md`, `docs/VERIFICATION.md`, `CHANGELOG.md`
 - Estimated changed physical lines: Documentation-only governance update; source-code phase target is not applicable.
-- Local commit: Authorized by owner for this change; hash to be reported after creation.
-- Remote branch / pull request: `main` → `origin/main` approved; push pending.
+- Local commit: `f777d25` (policy); delivery record follows in Git history.
+- Remote branch / pull request: `main` → `origin/main` (policy commit pushed; no pull request).
 - Verification and evidence: See `docs/VERIFICATION.md` CHANGE-014.
 - Deployment: Not applicable; documentation-only governance update.
-- Status: Verified; local commit and push pending.
+- Status: Verified; policy commit pushed.
 - Risks, limitations and follow-up: Standing authorization applies only to local commits within defined feature scope.
 
 ### 2026-12-11 [CHANGE-013] — Separate agent handoffs from human change history and add bug-fix records

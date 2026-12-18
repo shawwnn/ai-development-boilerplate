@@ -29,17 +29,22 @@ Record actual checks for each phase. Do not claim a check that was not run.
   - `bash scripts/validate-governance.sh` — passed
   - `git fetch origin main` — passed; local `HEAD` and `origin/main` both at `72816f1` before the change
   - `git merge-base --is-ancestor origin/main HEAD` — passed; remote was not ahead before the change
+  - `git diff --cached --check` — passed; staged policy change excluded unrelated in-progress work
+  - `git commit -m "docs: add continuous feature implementation policy"` — passed; commit `f777d25`
+  - `git push origin HEAD:main` — passed; fast-forwarded `origin/main` from `72816f1` to `f777d25`
+  - `git ls-remote origin refs/heads/main` — passed; remote main reported `f777d2518c04cf39362791766cbd5eaac223c50e`
   - Application tests, lint and type checks — not applicable; documentation-only change
 - Manual checks and evidence: Reviewed the policy and changed governance text. FI-01 has a stable ID, intent,
   applicability, evidence, verification and exceptions. The approximately 50-line target remains flexible; source
   width remains 120 characters. Approval language permits verified local feature commits within defined scope and
   retains separate approval for pushes, merges, deployments, destructive actions and shared-state changes.
-- Findings and remediation: No blocking findings. The unrelated `.DS_Store` remains untracked and excluded.
+- Findings and remediation: No blocking findings. Unrelated DRY/KISS/SOLID work and `.DS_Store` were excluded from
+  the policy commit and push.
 - Remaining risks: Future agents must distinguish a defined feature request from material scope or architecture
-  decisions. If the remote moves before push, stop and review divergence rather than force-pushing.
+  decisions. Future pushes must stop on remote divergence rather than force-push.
 - Reviewer / approval: Owner requested this policy change and explicitly authorized local commit and push to
   `origin/main`. No deployment requested.
-- Status: Verified; commit and push pending.
+- Status: Verified; policy commit pushed. Delivery evidence recorded here.
 
 ### 2026-12-11 [CHANGE-013] — Separate agent handoffs from human change history and add bug-fix records
 
